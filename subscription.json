@@ -1,0 +1,150 @@
+{
+  "name": "iDuanJu内置源合集",
+  "plugins": [
+    {
+      "id": "com.idj.bundled.91porn",
+      "name": "91Porn",
+      "manifest": "91porn.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.9",
+      "description": "91Porn 视频列表、分类、搜索、详情与播放地址解析。"
+    },
+    {
+      "id": "com.idj.bundled.eporner",
+      "name": "Eporner",
+      "manifest": "eporner.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "Eporner · 官方公开 API · HLS + MP4 多画质"
+    },
+    {
+      "id": "com.idj.bundled.hanime1",
+      "name": "Hanime1",
+      "manifest": "hanime1.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "Hanime1.me · 里番 / 泡面番 / 3DCG（MP4 直链，常需 Cloudflare 验证）"
+    },
+    {
+      "id": "com.iduanju.hongguo",
+      "name": "红果短剧",
+      "manifest": "hongguo.idjplugin",
+      "type": "shortdrama",
+      "adult": false,
+      "version": "1.1.0",
+      "description": "红果免费短剧：网页榜单调目录，App 签名通道取全集播放地址"
+    },
+    {
+      "id": "com.idj.bundled.hqporner",
+      "name": "HQPorner",
+      "manifest": "hqporner.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "HQPorner · MP4 多画质（mydaddy.cc 嵌入页，需代理）"
+    },
+    {
+      "id": "com.iduanju.huangguo",
+      "name": "黄果短剧",
+      "manifest": "huangguo.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.1.0",
+      "description": "黄果 AI 短剧：AI 站 + 视频站 + App 源三路子源，含成人内容，请确认已满 18 岁"
+    },
+    {
+      "id": "com.idj.bundled.jable",
+      "name": "Jable",
+      "manifest": "jable.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "Jable.TV · HLS 直连（镜像 jable.tv / fs1.app）"
+    },
+    {
+      "id": "com.idj.bundled.jm18comic",
+      "name": "18comic 禁漫",
+      "manifest": "jm18comic.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "18comic（禁漫天堂）中文成人漫画。自动轮换镜像（发布页 jmcomicgo.org），Cloudflare 在本插件独立的隐藏网页里验证，图片分段由 App 原生还原。"
+    },
+    {
+      "id": "com.idj.bundled.komikindo",
+      "name": "Komikindo",
+      "manifest": "komikindo.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "Komikindo（印尼语）成人漫画 / 同人 / 韩漫。图片需要 Referer，插件已处理。"
+    },
+    {
+      "id": "com.idj.bundled.manga18fx",
+      "name": "Manga18fx",
+      "manifest": "manga18fx.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "Manga18fx 英文成人韩漫（Manhwa）。不需要登录。"
+    },
+    {
+      "id": "com.idj.bundled.missav",
+      "name": "MissAV",
+      "manifest": "missav.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.1",
+      "description": "MissAV · HLS 1080P/720P/480P（5 镜像自动探测，c.surrit.com 直连播放）"
+    },
+    {
+      "id": "com.idj.bundled.pornhub",
+      "name": "Pornhub",
+      "manifest": "pornhub.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "Pornhub · HLS 1080P/720P/480P（需代理）"
+    },
+    {
+      "id": "com.idj.bundled.redtube",
+      "name": "RedTube",
+      "manifest": "redtube.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "RedTube · HLS + MP4 多画质（需代理）"
+    },
+    {
+      "id": "com.idj.bundled.xnxx",
+      "name": "XNXX",
+      "manifest": "xnxx.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "XNXX · HLS 自适应 + MP4（需代理）"
+    },
+    {
+      "id": "com.idj.bundled.xvideos",
+      "name": "XVideos",
+      "manifest": "xvideos.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "XVideos · HLS 自适应 + MP4（需代理）"
+    },
+    {
+      "id": "com.idj.bundled.youporn",
+      "name": "YouPorn",
+      "manifest": "youporn.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "YouPorn · HLS + MP4 多画质（需代理）"
+    }
+  ],
+  "cms": []
+}
