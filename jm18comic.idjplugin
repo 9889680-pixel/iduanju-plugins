@@ -3,11 +3,11 @@
   "schema": 1,
   "id": "com.idj.bundled.jm18comic",
   "name": "18comic 禁漫",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
    "name": "i短剧"
   },
-  "description": "18comic（禁漫天堂）中文成人漫画。分组首页（推荐/排行/分类）+ 分类×排序筛选，详情作者/标签/状态。自动轮换镜像（发布页 jmcomicgo.org），Cloudflare 在本插件独立的隐藏网页里验证，图片分段由 App 原生还原。",
+  "description": "禁漫中文漫画",
   "type": "comic",
   "adult": true,
   "language": [

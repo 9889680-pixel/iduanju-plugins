@@ -3,11 +3,11 @@
   "schema": 1,
   "id": "com.idj.bundled.eporner",
   "name": "Eporner",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
    "name": "i短剧"
   },
-  "description": "Eporner · 官方公开 API · 热门/好评/时长排序 + 20 个中文分类，分类×排序筛选，HLS+MP4 多画质",
+  "description": "Eporner 视频",
   "type": "video",
   "adult": true,
   "language": [

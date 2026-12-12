@@ -3,11 +3,11 @@
   "schema": 1,
   "id": "com.idj.bundled.pornhub",
   "name": "Pornhub",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "author": {
    "name": "i短剧"
   },
-  "description": "Pornhub · 最新精选/最多次观看/最高分/最热门 + 39 个中文分类，分类×排序筛选，HLS 多画质（需代理）",
+  "description": "Pornhub 视频",
   "type": "video",
   "adult": true,
   "language": [

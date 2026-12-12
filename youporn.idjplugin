@@ -3,11 +3,11 @@
   "schema": 1,
   "id": "com.idj.bundled.youporn",
   "name": "YouPorn",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
    "name": "i短剧"
   },
-  "description": "YouPorn · 最新/好评排行/最多观看 + 16 个中文分类，分类筛选面板，详情简介/标签，HLS + MP4 多画质（需代理）",
+  "description": "YouPorn 视频",
   "type": "video",
   "adult": true,
   "language": [

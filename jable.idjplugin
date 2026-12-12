@@ -3,11 +3,11 @@
   "schema": 1,
   "id": "com.idj.bundled.jable",
   "name": "Jable",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
    "name": "i短剧"
   },
-  "description": "Jable.TV · HLS 直连（镜像 jable.tv / fs1.app）",
+  "description": "Jable 视频",
   "type": "video",
   "adult": true,
   "language": [

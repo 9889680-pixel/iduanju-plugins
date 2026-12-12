@@ -3,11 +3,11 @@
   "schema": 1,
   "id": "com.idj.msxhm",
   "name": "漫小肆韓漫",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": {
    "name": "Aidoku zh.msxhm 转换"
   },
-  "description": "漫小肆韓漫（中文韩漫）。由 Aidoku 源 zh.msxhm v11 转换：最近更新/最新上架/连载/完结/排行榜/题材分类、搜索、详情与章节阅读，多镜像自动轮换。",
+  "description": "中文韩漫",
   "type": "comic",
   "adult": true,
   "language": [

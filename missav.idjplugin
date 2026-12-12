@@ -3,11 +3,11 @@
   "schema": 1,
   "id": "com.idj.bundled.missav",
   "name": "MissAV",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
    "name": "i短剧"
   },
-  "description": "MissAV · HLS 1080P/720P/480P（5 镜像自动探测，c.surrit.com 直连播放）",
+  "description": "MissAV 视频",
   "type": "video",
   "adult": true,
   "language": [

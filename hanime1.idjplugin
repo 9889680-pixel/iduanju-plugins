@@ -3,11 +3,11 @@
   "schema": 1,
   "id": "com.idj.bundled.hanime1",
   "name": "Hanime1",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "author": {
    "name": "i短剧"
   },
-  "description": "Hanime1.me · 里番 / 泡面番 / Motion Anime / 3DCG / 2.5D / MMD / Cosplay 分类浏览（MP4 直链，常需 Cloudflare 验证）",
+  "description": "Hanime1 里番动画",
   "type": "video",
   "adult": true,
   "language": [

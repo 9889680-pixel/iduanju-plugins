@@ -3,11 +3,11 @@
   "schema": 1,
   "id": "com.idj.bundled.manga18fx",
   "name": "Manga18fx",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
    "name": "i短剧"
   },
-  "description": "Manga18fx 英文成人韩漫（Manhwa）。中文类型/题材分组与筛选，详情作者/状态/标签，不需要登录。",
+  "description": "Manga18fx 韩漫",
   "type": "comic",
   "adult": true,
   "language": [

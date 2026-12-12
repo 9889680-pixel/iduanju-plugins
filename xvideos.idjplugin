@@ -3,11 +3,11 @@
   "schema": 1,
   "id": "com.idj.bundled.xvideos",
   "name": "XVideos",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
    "name": "i短剧"
   },
-  "description": "XVideos · 最新/最多观看/评分/时长 + 20 个中文分类，分类×排序筛选，HLS+MP4（需代理）",
+  "description": "XVideos 视频",
   "type": "video",
   "adult": true,
   "language": [

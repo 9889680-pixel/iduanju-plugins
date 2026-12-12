@@ -3,11 +3,11 @@
   "schema": 1,
   "id": "com.idj.bundled.hqporner",
   "name": "HQPorner",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "author": {
    "name": "i短剧"
   },
-  "description": "HQPorner · 最新/热门总榜/本周/本月 + 20 个中文分类，分类×排序筛选，MP4 多画质（Cloudflare 后台验证，mydaddy.cc 嵌入页）",
+  "description": "HQPorner 视频",
   "type": "video",
   "adult": true,
   "language": [
