@@ -1,6 +1,6 @@
 # iduanju-plugins
 
-iDuanJu（i短剧）旧版内置插件合集订阅源，共 17 个插件。
+iDuanJu（i短剧）旧版内置插件合集订阅源，共 16 个插件。
 
 ## 订阅地址
 
@@ -12,7 +12,7 @@ https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/subscriptio
 
 ## 来源
 
-插件提取自 [my-name-is-alan/iDuanJu](https://github.com/my-name-is-alan/iDuanJu) v1.6b48（2026-11-29，内置源最后存在的版本；此后作者改为零内置空壳）。红果/黄果在该版本只有源码，已按相同格式补打包为 `.idjplugin`。
+插件提取自 [my-name-is-alan/iDuanJu](https://github.com/my-name-is-alan/iDuanJu) v1.6b48（2026-11-29，内置源最后存在的版本；此后作者改为零内置空壳）。红果在该版本只有源码，已按相同格式补打包为 `.idjplugin`。
 
 原项目以 GPL-3.0 发布，本仓库插件文件同样遵循 GPL-3.0。
 
@@ -25,7 +25,6 @@ https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/subscriptio
 | Hanime1 | video | 是 |
 | 红果短剧 | shortdrama | 否 |
 | HQPorner | video | 是 |
-| 黄果短剧 | shortdrama | 是 |
 | Jable | video | 是 |
 | 18comic 禁漫 | comic | 是 |
 | Komikindo | comic | 是 |

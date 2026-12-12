@@ -43,17 +43,8 @@
    "manifest": "hqporner.idjplugin",
    "type": "video",
    "adult": true,
-   "version": "1.1.0",
-   "description": "HQPorner · 最新/热门总榜/本周/本月 + 20 个中文分类，分类×排序筛选，MP4 多画质（mydaddy.cc 嵌入页，需代理）"
-  },
-  {
-   "id": "com.iduanju.huangguo",
-   "name": "黄果短剧",
-   "manifest": "huangguo.idjplugin",
-   "type": "shortdrama",
-   "adult": true,
    "version": "1.1.1",
-   "description": "黄果 AI 短剧：AI 站 + 视频站 + App 源三路子源，含成人内容，请确认已满 18 岁"
+   "description": "HQPorner · 最新/热门总榜/本周/本月 + 20 个中文分类，分类×排序筛选，MP4 多画质（Cloudflare 后台验证，mydaddy.cc 嵌入页）"
   },
   {
    "id": "com.idj.bundled.jable",
