@@ -7,7 +7,7 @@
       "manifest": "91porn.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.10",
+      "version": "1.1.0",
       "description": "91Porn 视频列表、分类、搜索、详情与播放地址解析。"
     },
     {
@@ -16,8 +16,8 @@
       "manifest": "eporner.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.1",
-      "description": "Eporner · 官方公开 API · HLS + MP4 多画质"
+      "version": "1.1.0",
+      "description": "Eporner · 官方公开 API · 热门/好评/时长排序 + 20 个中文分类，分类×排序筛选，HLS+MP4 多画质"
     },
     {
       "id": "com.idj.bundled.hanime1",
@@ -26,7 +26,7 @@
       "type": "video",
       "adult": true,
       "version": "1.1.1",
-      "description": "Hanime1.me · 里番/泡面番/Motion Anime/3DCG/2.5D/MMD/Cosplay 分类+筛选"
+      "description": "Hanime1.me · 里番 / 泡面番 / Motion Anime / 3DCG / 2.5D / MMD / Cosplay 分类浏览（MP4 直链，常需 Cloudflare 验证）"
     },
     {
       "id": "com.iduanju.hongguo",
@@ -43,8 +43,8 @@
       "manifest": "hqporner.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.1",
-      "description": "HQPorner · MP4 多画质（mydaddy.cc 嵌入页，需代理）"
+      "version": "1.1.0",
+      "description": "HQPorner · 最新/热门总榜/本周/本月 + 20 个中文分类，分类×排序筛选，MP4 多画质（mydaddy.cc 嵌入页，需代理）"
     },
     {
       "id": "com.iduanju.huangguo",
@@ -61,7 +61,7 @@
       "manifest": "jable.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.1",
+      "version": "1.1.0",
       "description": "Jable.TV · HLS 直连（镜像 jable.tv / fs1.app）"
     },
     {
@@ -70,8 +70,8 @@
       "manifest": "jm18comic.idjplugin",
       "type": "comic",
       "adult": true,
-      "version": "1.0.1",
-      "description": "18comic（禁漫天堂）中文成人漫画。自动轮换镜像（发布页 jmcomicgo.org），Cloudflare 在本插件独立的隐藏网页里验证，图片分段由 App 原生还原。"
+      "version": "1.1.0",
+      "description": "18comic（禁漫天堂）中文成人漫画。分组首页（推荐/排行/分类）+ 分类×排序筛选，详情作者/标签/状态。自动轮换镜像（发布页 jmcomicgo.org），Cloudflare 在本插件独立的隐藏网页里验证，图片分段由 App 原生还原。"
     },
     {
       "id": "com.idj.bundled.komikindo",
@@ -79,8 +79,8 @@
       "manifest": "komikindo.idjplugin",
       "type": "comic",
       "adult": true,
-      "version": "1.0.1",
-      "description": "Komikindo（印尼语）成人漫画 / 同人 / 韩漫。图片需要 Referer，插件已处理。"
+      "version": "1.1.0",
+      "description": "Komikindo（印尼语）成人漫画 / 同人 / 韩漫。中文题材分组与筛选，详情作者/状态/标签，图片需要 Referer，插件已处理。"
     },
     {
       "id": "com.idj.bundled.manga18fx",
@@ -88,8 +88,8 @@
       "manifest": "manga18fx.idjplugin",
       "type": "comic",
       "adult": true,
-      "version": "1.0.1",
-      "description": "Manga18fx 英文成人韩漫（Manhwa）。不需要登录。"
+      "version": "1.1.0",
+      "description": "Manga18fx 英文成人韩漫（Manhwa）。中文类型/题材分组与筛选，详情作者/状态/标签，不需要登录。"
     },
     {
       "id": "com.idj.bundled.missav",
@@ -97,7 +97,7 @@
       "manifest": "missav.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.2",
+      "version": "1.1.0",
       "description": "MissAV · HLS 1080P/720P/480P（5 镜像自动探测，c.surrit.com 直连播放）"
     },
     {
@@ -115,8 +115,8 @@
       "manifest": "redtube.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.1",
-      "description": "RedTube · HLS + MP4 多画质（需代理）"
+      "version": "1.1.0",
+      "description": "RedTube · 热门/最多观看/高分排行 + 16 个中文分类，分类筛选面板，详情简介/标签，HLS + MP4 多画质（需代理）"
     },
     {
       "id": "com.idj.bundled.xnxx",
@@ -124,8 +124,8 @@
       "manifest": "xnxx.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.1",
-      "description": "XNXX · HLS 自适应 + MP4（需代理）"
+      "version": "1.1.0",
+      "description": "XNXX · 今日精选/热门/上月最佳 + 20 个中文分类，分类×排序筛选，HLS+MP4（需代理）"
     },
     {
       "id": "com.idj.bundled.xvideos",
@@ -133,8 +133,8 @@
       "manifest": "xvideos.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.1",
-      "description": "XVideos · HLS 自适应 + MP4（需代理）"
+      "version": "1.1.0",
+      "description": "XVideos · 最新/最多观看/评分/时长 + 20 个中文分类，分类×排序筛选，HLS+MP4（需代理）"
     },
     {
       "id": "com.idj.bundled.youporn",
@@ -142,8 +142,8 @@
       "manifest": "youporn.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.1",
-      "description": "YouPorn · HLS + MP4 多画质（需代理）"
+      "version": "1.1.0",
+      "description": "YouPorn · 最新/好评排行/最多观看 + 16 个中文分类，分类筛选面板，详情简介/标签，HLS + MP4 多画质（需代理）"
     },
     {
       "id": "com.idj.msxhm",
