@@ -25,8 +25,8 @@
       "manifest": "hanime1.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
-      "description": "Hanime1.me · 里番 / 泡面番 / 3DCG（MP4 直链，常需 Cloudflare 验证）"
+      "version": "1.1.0",
+      "description": "Hanime1.me · 里番/泡面番/Motion Anime/3DCG/2.5D/MMD/Cosplay 分类+筛选"
     },
     {
       "id": "com.iduanju.hongguo",
