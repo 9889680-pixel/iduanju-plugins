@@ -3,7 +3,7 @@
   "schema": 1,
   "id": "com.idj.bundled.komikindo",
   "name": "Komikindo",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
    "name": "i短剧"
   },
@@ -40,6 +40,9 @@
    "pages"
   ],
   "settings": [],
+  "update": {
+   "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/komikindo.idjplugin"
+  },
   "integrity": {
    "files": {
     "main.js": "sha256-s/Apeiq61HPPT+eTanpJQ5yTEemIDxBpdZvTo2GBx80="

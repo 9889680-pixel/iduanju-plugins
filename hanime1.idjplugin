@@ -3,7 +3,7 @@
   "schema": 1,
   "id": "com.idj.bundled.hanime1",
   "name": "Hanime1",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
    "name": "i短剧"
   },
@@ -41,6 +41,9 @@
    "filterPanel"
   ],
   "settings": [],
+  "update": {
+   "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hanime1.idjplugin"
+  },
   "integrity": {
    "files": {
     "main.js": "sha256-6XRt824bxhvl9+xSqhctD8F2YJP5ASpr2ChDfxhct/k="

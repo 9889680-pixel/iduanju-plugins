@@ -3,7 +3,7 @@
   "schema": 1,
   "id": "com.idj.msxhm",
   "name": "漫小肆韓漫",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
    "name": "Aidoku zh.msxhm 转换"
   },
@@ -73,6 +73,9 @@
     "default": ""
    }
   ],
+  "update": {
+   "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/msxhm.idjplugin"
+  },
   "integrity": {
    "files": {
     "main.js": "sha256-ZWjYuv72i6qdXuf8VoKTI7tlKF7VRKtPah0E/qLGbCo="

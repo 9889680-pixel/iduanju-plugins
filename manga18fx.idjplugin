@@ -3,7 +3,7 @@
   "schema": 1,
   "id": "com.idj.bundled.manga18fx",
   "name": "Manga18fx",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
    "name": "i短剧"
   },
@@ -35,6 +35,9 @@
    "pages"
   ],
   "settings": [],
+  "update": {
+   "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/manga18fx.idjplugin"
+  },
   "integrity": {
    "files": {
     "main.js": "sha256-ahVcUJOKjeEjgnhiS+C5PccQclBAlPQIRTTwaBpNx68="

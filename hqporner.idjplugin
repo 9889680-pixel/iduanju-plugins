@@ -3,7 +3,7 @@
   "schema": 1,
   "id": "com.idj.bundled.hqporner",
   "name": "HQPorner",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
    "name": "i短剧"
   },
@@ -41,6 +41,9 @@
    "play"
   ],
   "settings": [],
+  "update": {
+   "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hqporner.idjplugin"
+  },
   "integrity": {
    "files": {
     "main.js": "sha256-a8GDkDU/5b3STmGgVlH/fver2Rd4fvaLehs8jTUex9U="

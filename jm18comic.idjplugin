@@ -3,7 +3,7 @@
   "schema": 1,
   "id": "com.idj.bundled.jm18comic",
   "name": "18comic 禁漫",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
    "name": "i短剧"
   },
@@ -67,6 +67,9 @@
     ]
    }
   ],
+  "update": {
+   "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/jm18comic.idjplugin"
+  },
   "integrity": {
    "files": {
     "main.js": "sha256-oMtF8frbiJRnzx663pPNbo1DVTbj1oYjHcB3SmzADrQ="

@@ -7,7 +7,7 @@
       "manifest": "91porn.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.9",
+      "version": "1.0.10",
       "description": "91Porn 视频列表、分类、搜索、详情与播放地址解析。"
     },
     {
@@ -16,7 +16,7 @@
       "manifest": "eporner.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Eporner · 官方公开 API · HLS + MP4 多画质"
     },
     {
@@ -25,7 +25,7 @@
       "manifest": "hanime1.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "Hanime1.me · 里番/泡面番/Motion Anime/3DCG/2.5D/MMD/Cosplay 分类+筛选"
     },
     {
@@ -34,7 +34,7 @@
       "manifest": "hongguo.idjplugin",
       "type": "shortdrama",
       "adult": false,
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "红果免费短剧：网页榜单调目录，App 签名通道取全集播放地址"
     },
     {
@@ -43,7 +43,7 @@
       "manifest": "hqporner.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "HQPorner · MP4 多画质（mydaddy.cc 嵌入页，需代理）"
     },
     {
@@ -52,7 +52,7 @@
       "manifest": "huangguo.idjplugin",
       "type": "shortdrama",
       "adult": true,
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "黄果 AI 短剧：AI 站 + 视频站 + App 源三路子源，含成人内容，请确认已满 18 岁"
     },
     {
@@ -61,7 +61,7 @@
       "manifest": "jable.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Jable.TV · HLS 直连（镜像 jable.tv / fs1.app）"
     },
     {
@@ -70,7 +70,7 @@
       "manifest": "jm18comic.idjplugin",
       "type": "comic",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "18comic（禁漫天堂）中文成人漫画。自动轮换镜像（发布页 jmcomicgo.org），Cloudflare 在本插件独立的隐藏网页里验证，图片分段由 App 原生还原。"
     },
     {
@@ -79,7 +79,7 @@
       "manifest": "komikindo.idjplugin",
       "type": "comic",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Komikindo（印尼语）成人漫画 / 同人 / 韩漫。图片需要 Referer，插件已处理。"
     },
     {
@@ -88,7 +88,7 @@
       "manifest": "manga18fx.idjplugin",
       "type": "comic",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Manga18fx 英文成人韩漫（Manhwa）。不需要登录。"
     },
     {
@@ -97,7 +97,7 @@
       "manifest": "missav.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": "MissAV · HLS 1080P/720P/480P（5 镜像自动探测，c.surrit.com 直连播放）"
     },
     {
@@ -106,7 +106,7 @@
       "manifest": "pornhub.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "Pornhub · 最新精选/最多次观看/最高分/最热门 + 39 个中文分类，分类×排序筛选，HLS 多画质（需代理）"
     },
     {
@@ -115,7 +115,7 @@
       "manifest": "redtube.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "RedTube · HLS + MP4 多画质（需代理）"
     },
     {
@@ -124,7 +124,7 @@
       "manifest": "xnxx.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "XNXX · HLS 自适应 + MP4（需代理）"
     },
     {
@@ -133,7 +133,7 @@
       "manifest": "xvideos.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "XVideos · HLS 自适应 + MP4（需代理）"
     },
     {
@@ -142,7 +142,7 @@
       "manifest": "youporn.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "YouPorn · HLS + MP4 多画质（需代理）"
     },
     {
@@ -151,7 +151,7 @@
       "manifest": "msxhm.idjplugin",
       "type": "comic",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "漫小肆韓漫（中文韩漫）。由 Aidoku 源 zh.msxhm v11 转换：最近更新/最新上架/连载/完结/排行榜/题材分类、搜索、详情与章节阅读，多镜像自动轮换。"
     }
   ],

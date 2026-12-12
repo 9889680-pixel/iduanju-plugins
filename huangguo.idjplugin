@@ -3,7 +3,7 @@
   "schema": 1,
   "id": "com.iduanju.huangguo",
   "name": "黄果短剧",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
    "name": "iDuanJu"
   },
@@ -46,6 +46,9 @@
    "detail",
    "play"
   ],
+  "update": {
+   "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/huangguo.idjplugin"
+  },
   "integrity": {
    "files": {
     "main.js": "sha256-aBa7h10e/lPsdAB4jWlMco2H7/aOMEYlFTqQWaq+6s4="

@@ -3,7 +3,7 @@
   "schema": 1,
   "id": "com.idj.bundled.missav",
   "name": "MissAV",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": {
    "name": "i短剧"
   },
@@ -48,6 +48,9 @@
    "play"
   ],
   "settings": [],
+  "update": {
+   "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/missav.idjplugin"
+  },
   "integrity": {
    "files": {
     "main.js": "sha256-QVmc29YOIDZQsz2zXZItIlTJ2mVQV6bbDjgwF0jZaKY="

@@ -3,7 +3,7 @@
   "schema": 1,
   "id": "com.idj.bundled.91porn",
   "name": "91Porn",
-  "version": "1.0.9",
+  "version": "1.0.10",
   "author": {
    "name": "syiyi"
   },
@@ -46,6 +46,9 @@
    "play"
   ],
   "settings": [],
+  "update": {
+   "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/91porn.idjplugin"
+  },
   "integrity": {
    "files": {
     "main.js": "sha256-EfezfD54MMMdkgsStbxE+GtyoQHorkDqwoI8In2Ln8I="

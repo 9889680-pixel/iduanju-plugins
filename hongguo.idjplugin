@@ -3,7 +3,7 @@
   "schema": 1,
   "id": "com.iduanju.hongguo",
   "name": "红果短剧",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
    "name": "iDuanJu"
   },
@@ -37,6 +37,9 @@
    "play",
    "danmaku"
   ],
+  "update": {
+   "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hongguo.idjplugin"
+  },
   "integrity": {
    "files": {
     "main.js": "sha256-qBwzolBd6sgp5YkMJrXtSfoGLcjaDccSYUxYvRQ4ecY="
