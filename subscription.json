@@ -7,8 +7,8 @@
    "manifest": "91porn.idjplugin",
    "type": "video",
    "adult": true,
-   "version": "1.1.1",
-   "description": "91Porn 视频列表、分类、搜索、详情与播放地址解析。"
+   "version": "1.2.0",
+   "description": "91Porn 视频列表、分类、搜索、详情与播放地址解析。支持账号登录，登录后可观看 7 天内的新视频。"
   },
   {
    "id": "com.idj.bundled.eporner",
