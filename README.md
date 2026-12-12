@@ -1,6 +1,6 @@
 # iduanju-plugins
 
-iDuanJu（i短剧）旧版内置插件合集订阅源，共 16 个插件。
+iDuanJu（i短剧）旧版内置插件合集订阅源，共 17 个插件。
 
 ## 订阅地址
 
@@ -36,7 +36,10 @@ https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/subscriptio
 | XNXX | video | 是 |
 | XVideos | video | 是 |
 | YouPorn | video | 是 |
+| 漫小肆韓漫 | comic | 是 |
 
 成人插件需在 iDuanJu「片源管理」打开成人内容开关（Face ID）后才显示。
 
 插件为 2026-11-29 的旧版，目标站域名/页面结构若已变更，个别源可能抓不到内容。
+
+漫小肆韓漫由用户提供的 Aidoku 源（zh.msxhm v11）转换而来，非 iDuanJu 旧版内置插件。

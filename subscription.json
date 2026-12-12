@@ -144,6 +144,15 @@
       "adult": true,
       "version": "1.0.0",
       "description": "YouPorn · HLS + MP4 多画质（需代理）"
+    },
+    {
+      "id": "com.idj.msxhm",
+      "name": "漫小肆韓漫",
+      "manifest": "msxhm.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.0",
+      "description": "漫小肆韓漫（中文韩漫）。由 Aidoku 源 zh.msxhm v11 转换：最近更新/最新上架/连载/完结/排行榜/题材分类、搜索、详情与章节阅读，多镜像自动轮换。"
     }
   ],
   "cms": []
