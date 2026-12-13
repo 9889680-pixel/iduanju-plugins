@@ -36,6 +36,15 @@
       "adult": true,
       "version": "1.0.1",
       "description": ""
+    },
+    {
+      "id": "com.idj.cool18",
+      "name": "禁忌书屋",
+      "manifest": "cool18.idjplugin",
+      "type": "novel",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
     }
   ],
   "cms": []
