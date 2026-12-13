@@ -146,12 +146,12 @@
    "description": "YouPorn 视频"
   },
   {
-   "id": "com.idj.alicesw",
+   "id": "com.idj.alicesw.new",
    "name": "爱丽丝书屋",
-   "manifest": "alicesw.idjplugin",
+   "manifest": "alicesw-new.idjplugin",
    "type": "novel",
    "adult": true,
-   "version": "1.0.9",
+   "version": "1.0.0",
    "description": ""
   }
  ],
