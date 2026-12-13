@@ -189,6 +189,15 @@
    "adult": true,
    "version": "1.0.0",
    "description": ""
+  },
+  {
+   "id": "com.idj.book18",
+   "name": "色文网",
+   "manifest": "book18.idjplugin",
+   "type": "novel",
+   "adult": true,
+   "version": "1.0.0",
+   "description": ""
   }
  ],
  "cms": []
