@@ -171,6 +171,15 @@
    "adult": true,
    "version": "1.0.0",
    "description": ""
+  },
+  {
+   "id": "com.idj.netflav",
+   "name": "Netflav",
+   "manifest": "netflav.idjplugin",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.0",
+   "description": ""
   }
  ],
  "cms": []
