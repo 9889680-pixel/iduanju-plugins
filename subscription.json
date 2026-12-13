@@ -146,15 +146,6 @@
    "description": "YouPorn 视频"
   },
   {
-   "id": "com.idj.chunshuge",
-   "name": "春书阁",
-   "manifest": "chunshuge.idjplugin",
-   "type": "novel",
-   "adult": true,
-   "version": "1.0.5",
-   "description": ""
-  },
-  {
    "id": "com.idj.alicesw",
    "name": "爱丽丝书屋",
    "manifest": "alicesw.idjplugin",
