@@ -9,6 +9,15 @@
    "adult": true,
    "version": "1.0.0",
    "description": ""
+  },
+  {
+   "id": "local.minis.idj.banshanren.preview",
+   "name": "搬山人小说",
+   "manifest": "banshanren.idjplugin",
+   "type": "novel",
+   "adult": true,
+   "version": "1.0.0",
+   "description": ""
   }
  ],
  "cms": []
