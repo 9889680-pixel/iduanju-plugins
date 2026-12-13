@@ -198,6 +198,15 @@
    "adult": true,
    "version": "1.0.0",
    "description": ""
+  },
+  {
+   "id": "com.idj.rouman",
+   "name": "肉漫屋",
+   "manifest": "rouman.idjplugin",
+   "type": "comic",
+   "adult": true,
+   "version": "1.0.0",
+   "description": ""
   }
  ],
  "cms": []
