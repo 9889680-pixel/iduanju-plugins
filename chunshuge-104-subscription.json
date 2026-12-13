@@ -1,0 +1,15 @@
+{
+ "name": "春书阁",
+ "plugins": [
+  {
+   "id": "com.idj.chunshuge",
+   "name": "春书阁",
+   "manifest": "chunshuge.idjplugin",
+   "type": "novel",
+   "adult": true,
+   "version": "1.0.4",
+   "description": ""
+  }
+ ],
+ "cms": []
+}
