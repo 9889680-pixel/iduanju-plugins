@@ -1,0 +1,15 @@
+{
+ "name": "爱丽丝书屋",
+ "plugins": [
+  {
+   "id": "com.idj.alicesw",
+   "name": "爱丽丝书屋",
+   "manifest": "alicesw.idjplugin",
+   "type": "novel",
+   "adult": true,
+   "version": "1.0.0",
+   "description": ""
+  }
+ ],
+ "cms": []
+}
