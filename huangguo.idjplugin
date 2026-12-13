@@ -3,9 +3,9 @@
   "schema": 1,
   "id": "com.iduanju.huangguo",
   "name": "黄果短剧",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "author": {
-   "name": "iDuanJu"
+   "name": "大佬666"
   },
   "description": "黄果 AI 短剧：AI 站 + 视频站 + App 源三路子源，含成人内容，请确认已满 18 岁",
   "type": "shortdrama",

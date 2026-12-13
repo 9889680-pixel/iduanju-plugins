@@ -3,9 +3,9 @@
   "schema": 1,
   "id": "com.idj.bundled.komikindo",
   "name": "Komikindo",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "author": {
-   "name": "i短剧"
+   "name": "大佬666"
   },
   "description": "Komikindo 漫画",
   "type": "comic",

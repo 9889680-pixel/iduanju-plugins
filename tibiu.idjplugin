@@ -3,9 +3,9 @@
   "schema": 1,
   "id": "com.idj.tibiu",
   "name": "TIBIU漫画在线",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
-   "name": "Aidoku zh.tibiu 转换"
+   "name": "大佬666"
   },
   "description": "",
   "type": "comic",
