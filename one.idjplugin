@@ -1,98 +1,98 @@
 {
- "manifest": {
-  "schema": 1,
-  "id": "com.idj.one",
-  "name": "One",
-  "version": "1.0.0",
-  "author": {
-   "name": "大佬666"
+  "manifest": {
+    "schema": 1,
+    "id": "com.idj.one",
+    "name": "One",
+    "version": "1.0.1",
+    "author": {
+      "name": "大佬666"
+    },
+    "description": "",
+    "type": "video",
+    "adult": true,
+    "language": [
+      "zh"
+    ],
+    "minAppVersion": "1.5",
+    "entry": "main.js",
+    "permissions": {
+      "http": [
+        "api.632d809.com",
+        "api.5ce3771.com",
+        "api.43b8477.com",
+        "api.35a46dd.com",
+        "api.2b37894.com",
+        "api.em1oifd0.com",
+        "api.61c76a0.com",
+        "api.3459381.com",
+        "api.j7y675.com",
+        "*.gdliren123.com",
+        "*.kzjyh.com",
+        "*.u3wwetf.com",
+        "*.m6qzbb4.com",
+        "*.mfpt8g.com",
+        "*.upmf83.com",
+        "*.scycjz.com",
+        "*.fwn9vj.com",
+        "*.k6fpusvn.com",
+        "*.4fc8gwzv.com",
+        "*.qmq85ps.com",
+        "*.47d1fc4.com",
+        "*.bdsy56.com",
+        "*.gzjsqx.com",
+        "*.k8b3rsp.com",
+        "*.hkq57tt.com"
+      ],
+      "media": [
+        "api.632d809.com",
+        "api.5ce3771.com",
+        "api.43b8477.com",
+        "api.35a46dd.com",
+        "api.2b37894.com",
+        "api.em1oifd0.com",
+        "api.61c76a0.com",
+        "api.3459381.com",
+        "api.j7y675.com",
+        "*.gdliren123.com",
+        "*.kzjyh.com",
+        "*.u3wwetf.com",
+        "*.m6qzbb4.com",
+        "*.mfpt8g.com",
+        "*.upmf83.com",
+        "*.scycjz.com",
+        "*.fwn9vj.com",
+        "*.k6fpusvn.com",
+        "*.4fc8gwzv.com",
+        "*.qmq85ps.com",
+        "*.47d1fc4.com",
+        "*.bdsy56.com",
+        "*.gzjsqx.com",
+        "*.k8b3rsp.com",
+        "*.hkq57tt.com"
+      ],
+      "cloudflare": false,
+      "storage": true,
+      "login": false
+    },
+    "capabilities": [
+      "home",
+      "category",
+      "search",
+      "detail",
+      "play",
+      "filterPanel"
+    ],
+    "settings": [],
+    "update": {
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/one.idjplugin"
+    },
+    "integrity": {
+      "files": {
+        "main.js": "sha256-Y7GgeBJCHiyc7Y4SvhUDNht5icNjk3dqJThawuIvrk8="
+      }
+    }
   },
-  "description": "",
-  "type": "video",
-  "adult": true,
-  "language": [
-   "zh"
-  ],
-  "minAppVersion": "1.5",
-  "entry": "main.js",
-  "permissions": {
-   "http": [
-    "api.632d809.com",
-    "api.5ce3771.com",
-    "api.43b8477.com",
-    "api.35a46dd.com",
-    "api.2b37894.com",
-    "api.em1oifd0.com",
-    "api.61c76a0.com",
-    "api.3459381.com",
-    "api.j7y675.com",
-    "*.gdliren123.com",
-    "*.kzjyh.com",
-    "*.u3wwetf.com",
-    "*.m6qzbb4.com",
-    "*.mfpt8g.com",
-    "*.upmf83.com",
-    "*.scycjz.com",
-    "*.fwn9vj.com",
-    "*.k6fpusvn.com",
-    "*.4fc8gwzv.com",
-    "*.qmq85ps.com",
-    "*.47d1fc4.com",
-    "*.bdsy56.com",
-    "*.gzjsqx.com",
-    "*.k8b3rsp.com",
-    "*.hkq57tt.com"
-   ],
-   "media": [
-    "api.632d809.com",
-    "api.5ce3771.com",
-    "api.43b8477.com",
-    "api.35a46dd.com",
-    "api.2b37894.com",
-    "api.em1oifd0.com",
-    "api.61c76a0.com",
-    "api.3459381.com",
-    "api.j7y675.com",
-    "*.gdliren123.com",
-    "*.kzjyh.com",
-    "*.u3wwetf.com",
-    "*.m6qzbb4.com",
-    "*.mfpt8g.com",
-    "*.upmf83.com",
-    "*.scycjz.com",
-    "*.fwn9vj.com",
-    "*.k6fpusvn.com",
-    "*.4fc8gwzv.com",
-    "*.qmq85ps.com",
-    "*.47d1fc4.com",
-    "*.bdsy56.com",
-    "*.gzjsqx.com",
-    "*.k8b3rsp.com",
-    "*.hkq57tt.com"
-   ],
-   "cloudflare": false,
-   "storage": true,
-   "login": false
-  },
-  "capabilities": [
-   "home",
-   "category",
-   "search",
-   "detail",
-   "play",
-   "filterPanel"
-  ],
-  "settings": [],
-  "update": {
-   "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/one.idjplugin"
-  },
-  "integrity": {
-   "files": {
-    "main.js": "sha256-95UW5AiqKVE6C235IcnZneDeocDv/UpHcdhS94AEzOE="
-   }
+  "files": {
+    "main.js": "\nconst NAME='One';\nconst APIS=['https://api.632d809.com','https://api.5ce3771.com','https://api.43b8477.com','https://api.35a46dd.com','https://api.2b37894.com','https://api.em1oifd0.com','https://api.61c76a0.com','https://api.3459381.com','https://api.j7y675.com'];\nconst KEY='l*bv%Ziq000Biaog',IV='8597506002939249',SIGN='m4n2hjPeYWkD6tFpqKF^3HO^h24P@idT';\nlet sess=null;\nfunction uuid(){return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,function(c){const r=Math.random()*16|0;return (c=='x'?r:(r&0x3|0x8)).toString(16);});}\nfunction md5(x){return host.crypto.md5(x);}\nfunction encForm(obj){const f=host.url.encodeForm(obj||{});return f?host.crypto.aes({op:'encrypt',key:KEY,iv:IV,data:f}):'';}\nfunction decBody(t){t=String(t||'').trim();if(t.charAt(0)==='{')return JSON.parse(t);return JSON.parse(host.crypto.aes({op:'decrypt',key:KEY,iv:IV,data:t}));}\nasync function rawReq(api,path,obj,token,userKey,uid,timeout){\n  const ts=String(Math.floor(Date.now()/1000));\n  const sign=md5(md5('0.0.0.0.3.'+ts+'.'+userKey+'.'+uid)+SIGN);\n  const r=await host.http.request({url:api+path,method:'POST',body:encForm(obj),timeout:(timeout||8)*1000,headers:{'platform':'3','uuid':uid,'timestamp':ts,'token':token||'','app-version':'2.6.4.1','sign':sign,'user-key':userKey,'ip':'0.0.0.0','Content-Type':'application/x-www-form-urlencoded'}});\n  const body=(r&&(r.body||r.text||r.data))||'';\n  return decBody(typeof body==='string'?body:JSON.stringify(body));\n}\nfunction raceFirst(tasks){\n  return new Promise(function(resolve,reject){\n    let left=tasks.length,lastErr=null,done=false;\n    if(!left)reject(new Error('no host'));\n    tasks.forEach(function(t){\n      Promise.resolve().then(t).then(function(v){\n        if(done)return;done=true;resolve(v);\n      },function(e){lastErr=e;if(--left===0&&!done)reject(lastErr||new Error('all hosts failed'));});\n    });\n  });\n}\nfunction saveSess(){try{host.storage.set('one_sess',JSON.stringify(sess));}catch(e){}}\nasync function bootstrapRace(){\n  const uid=uuid(),userKey=md5(uid);\n  // 9 个域名并行抢跑，单域名 6 秒超时，第一个成功即用，避免串行等满插件执行时限\n  const got=await raceFirst(APIS.map(function(api){return async function(){\n    const b=await rawReq(api,'/v2.5/bootstrap',{},'',userKey,uid,6);\n    if(b&&b.code===200&&b.data&&b.data.user&&b.data.user.token)\n      return {api:api,uid:uid,userKey:userKey,token:b.data.user.token,domain:b.data.domain||{},ts:Date.now()};\n    throw new Error((b&&b.message)||'bootstrap failed');\n  };}));\n  sess=got;saveSess();return sess;\n}\nasync function session(force){\n  if(sess&&!force)return sess;\n  if(!force){\n    try{const c=host.storage.get('one_sess');\n      if(c){const v=typeof c==='string'?JSON.parse(c):c;\n        if(v&&v.token&&v.api){sess=v;return sess;}}}catch(e){}\n  }\n  try{return await bootstrapRace();}\n  catch(e){throw host.error('E_NETWORK','One 连接失败：'+(e&&e.message||''));}\n}\nasync function api(path,obj){\n  let s=await session(false);\n  let r=null;\n  try{r=await rawReq(s.api,path,obj,s.token,s.userKey,s.uid,8);}\n  catch(e){\n    // 缓存域名在当前网络下不通：其余域名并行抢跑同一请求（token 通用），6 秒超时\n    try{\n      const got=await raceFirst(APIS.filter(function(a){return a!==s.api;}).map(function(api){\n        return async function(){\n          const rr=await rawReq(api,path,obj,s.token,s.userKey,s.uid,6);\n          if(rr&&rr.code===200)return {api:api,r:rr};\n          throw new Error((rr&&rr.message)||'bad code');\n        };}));\n      s.api=got.api;sess=s;saveSess();r=got.r;\n    }catch(e2){\n      // 全部不通则重建游客会话再试一次\n      s=await session(true);\n      r=await rawReq(s.api,path,obj,s.token,s.userKey,s.uid,8);\n    }\n  }\n  if(r&&(r.code===401||r.code===450||r.code===451||r.code===454)){\n    s=await session(true);\n    r=await rawReq(s.api,path,obj,s.token,s.userKey,s.uid,8);\n  }\n  if(!r||r.code!==200)throw host.error('E_PARSE','One 接口错误：'+((r&&r.message)||path));\n  return r.data;\n}\nfunction hostOf(kind,fallback){\n  const d=(sess&&sess.domain)||{};\n  const arr=d[kind]||d[fallback]||[];\n  return arr.length?String(arr[0]).replace(/\\/$/,''):'';\n}\nfunction mediaUrl(path,kind){\n  path=String(path||'');if(!path)return '';\n  if(/^https?:\\/\\//.test(path))return path;\n  const h=kind==='video'?hostOf('video','flutter_video_play'):hostOf('image','flutter_enc_img');\n  return h?h+(path.charAt(0)==='/'?path:'/'+path):path;\n}\nfunction cleanText(s){return String(s||'').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/\\s+/g,' ').trim();}\nconst MODEL={1:'图文',2:'小说',3:'视频',4:'漫画',5:'音频',6:'合集'};\nfunction toItem(a){\n  if(!a||!a.id)return null;\n  const cover=mediaUrl(a.thumbnail||a.thumb||a.video_cover||'','image');\n  return {id:String(a.id),title:cleanText(a.title)||String(a.id),cover:cover,author:cleanText(a.author||a.actor||''),\n    desc:cleanText(a.description||'').slice(0,200),tags:(MODEL[a.model_id]?[MODEL[a.model_id]]:[]),\n    meta:[a.published_at?String(a.published_at).slice(0,10):'',a.length||a.video_length||''].filter(Boolean).join(' · ')};\n}\nfunction items(arr){const seen={},out=[];(arr||[]).forEach(function(a){const it=toItem(a);if(it&&!seen[it.id]){seen[it.id]=1;out.push(it);}});return out;}\nfunction monthStr(offset){const d=new Date();d.setDate(1);d.setMonth(d.getMonth()-offset);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');}\nfunction dateStr(offset){const d=new Date(Date.now()-offset*86400000);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}\nconst CATS=[\n {id:'day',name:'今日更新',group:'推荐'},\n {id:'m3',name:'视频',group:'分类'},{id:'m6',name:'合集',group:'分类'},\n {id:'m1',name:'图文',group:'分类'},{id:'m2',name:'小说',group:'分类'},\n {id:'m4',name:'漫画',group:'分类'},{id:'m5',name:'音频',group:'分类'},\n {id:'d3',name:'国产',group:'分类'},{id:'d1',name:'欧美',group:'分类'},\n {id:'d2',name:'日本',group:'分类'},{id:'d6',name:'AI短剧',group:'分类'}];\nasync function listCat(cid,p){\n  await session(false);\n  if(cid==='day'){\n    const d=await api('/v2.5/article/day',{published_at:dateStr(p-1)});\n    return {items:items(d&&d.info),page:p,hasMore:true};\n  }\n  const isDemand=cid.charAt(0)==='d';\n  const mid=isDemand?3:Number(cid.slice(1))||3;\n  const dt=isDemand?Number(cid.slice(1)):'';\n  for(let mo=0;mo<3;mo++){\n    const d=await api('/v2.5/article/discovery',{model_id:mid,demand_tag_id:dt,published_at:monthStr(mo),page:p,size:20,sort:'published_at'});\n    const arr=Array.isArray(d)?d:[];\n    if(arr.length||p>1)return {items:items(arr),page:p,hasMore:arr.length>=20};\n  }\n  return {items:[],page:p,hasMore:false};\n}\nfunction contentBlocks(html){\n  const blocks=[];if(!html)return blocks;\n  const re=/<img[^>]+src=\"([^\"]+)\"[^>]*>|<p[^>]*>([\\s\\S]*?)<\\/p>|<h[1-6][^>]*>([\\s\\S]*?)<\\/h[1-6]>/gi;\n  let m;const seen={};\n  while((m=re.exec(html))!==null&&blocks.length<76){\n    if(m[1]){const u=mediaUrl(m[1],'image');if(u&&!seen[u]){seen[u]=1;blocks.push({type:'image',url:u});}}\n    else{const t=cleanText(m[2]||m[3]||'');if(t)blocks.push({type:'text',text:t.slice(0,2000)});}\n  }\n  if(!blocks.length){const t=cleanText(html);if(t)blocks.push({type:'text',text:t.slice(0,4000)});}\n  return blocks;\n}\nfunction streamsOf(a){\n  const out=[],seen={};\n  function add(name,path,kind){const u=mediaUrl(path,kind||'video');if(!u||seen[u])return;seen[u]=1;\n    out.push({name:name,url:u,format:/\\.m3u8(\\?|$)/i.test(u)?'hls':'mp4'});}\n  add('HLS',a.video_hls);add('H265',a.video_hls_h265);add('MP4',a.video_file);\n  if(!out.length)add('预览',a.preview_video);\n  add('音频',a.audio_hls,'video');add('音频',a.audio_file,'video');\n  return out;\n}\nexport default {\n  async home(){\n    const r=await listCat('day',1);\n    return {categories:CATS,items:r.items,hasMore:true};\n  },\n  async filterPanel(){return {rows:[{type:'category',name:'分类',selectType:'single',items:CATS.map(function(c){return{id:c.id,name:c.name};})}]};},\n  async category(arg){\n    const p=Math.max(1,Number(arg&&arg.page)||1);\n    let cid=(arg&&arg.id)||'day';\n    if(cid==='__filter'){const f=(arg&&arg.filters)||[];cid=f[0]||'day';}\n    return listCat(cid,p);\n  },\n  async search(arg){\n    const p=Math.max(1,Number(arg&&arg.page)||1);\n    const kw=String((arg&&arg.keyword)||'').trim();\n    if(!kw)return {items:[],page:p,hasMore:false};\n    await session(false);\n    const parts=await Promise.all([3,6,1,2,4,5].map(async function(mid){\n      try{const d=await api('/v2.5/article/search',{keyword:kw,model_id:mid,series_category:0,page:p,size:10});\n        return Array.isArray(d)?d:[];}catch(e){return [];}\n    }));\n    const all=[];parts.forEach(function(d){all.push.apply(all,d);});\n    const its=items(all);\n    return {items:its,page:p,hasMore:its.length>=10};\n  },\n  async detail(arg){\n    const id=String((arg&&arg.id)||'').split(':')[0];\n    await session(false);\n    const a=await api('/v2.5/article/detail',{id:id});\n    if(!a)throw host.error('E_PARSE','One 详情为空');\n    const streams=streamsOf(a);\n    const rich=contentBlocks(a.content||'');\n    let blocks=rich;\n    if(streams.length){\n      const vb=streams.slice(0,2).map(function(s,i){return {type:'video',url:s.url,format:s.format,\n        poster:mediaUrl(a.thumbnail||a.thumb||'','image'),caption:s.name+'  /  '+s.format.toUpperCase()};});\n      blocks=[{type:'text',style:'heading',text:'播放源'}].concat(vb);\n      if(rich.length){blocks.push({type:'text',style:'heading',text:'图文详情'});blocks=blocks.concat(rich);}\n      blocks=blocks.slice(0,80);\n    }\n    const tags=[];\n    if(MODEL[a.model_id])tags.push(MODEL[a.model_id]);\n    if(Array.isArray(a.tags))a.tags.forEach(function(t){const n=cleanText(t&&(t.name||t.title||t));if(n&&tags.indexOf(n)<0)tags.push(n);});\n    const desc=cleanText(a.description||'').slice(0,800);\n    return {title:cleanText(a.title)||id,cover:mediaUrl(a.thumbnail||a.thumb||'','image'),\n      author:cleanText(a.author||a.actor||''),description:desc,desc:desc,tags:tags.slice(0,16),\n      blocks:blocks,lines:streams.length?[{name:NAME,episodes:[{id:id+':0',name:'播放'}]}]:[]};\n  },\n  async play(arg){\n    const id=String((arg&&(arg.episodeId||arg.id))||'').split(':')[0];\n    await session(false);\n    const a=await api('/v2.5/article/detail',{id:id});\n    const streams=streamsOf(a||{});\n    if(!streams.length)throw host.error('E_PARSE','One 该内容暂无可播放视频，可能是图文/小说');\n    return {streams:streams};\n  }\n};\n"
   }
- },
- "files": {
-  "main.js": "\nconst NAME='One';\nconst APIS=['https://api.632d809.com','https://api.5ce3771.com','https://api.43b8477.com','https://api.35a46dd.com','https://api.2b37894.com','https://api.em1oifd0.com','https://api.61c76a0.com','https://api.3459381.com','https://api.j7y675.com'];\nconst KEY='l*bv%Ziq000Biaog',IV='8597506002939249',SIGN='m4n2hjPeYWkD6tFpqKF^3HO^h24P@idT';\nlet sess=null;\nfunction uuid(){return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,function(c){const r=Math.random()*16|0;return (c=='x'?r:(r&0x3|0x8)).toString(16);});}\nfunction md5(x){return host.crypto.md5(x);}\nfunction encForm(obj){const f=host.url.encodeForm(obj||{});return f?host.crypto.aes({op:'encrypt',key:KEY,iv:IV,data:f}):'';}\nfunction decBody(t){t=String(t||'').trim();if(t.charAt(0)==='{')return JSON.parse(t);return JSON.parse(host.crypto.aes({op:'decrypt',key:KEY,iv:IV,data:t}));}\nasync function rawReq(api,path,obj,token,userKey,uid){\n  const ts=String(Math.floor(Date.now()/1000));\n  const sign=md5(md5('0.0.0.0.3.'+ts+'.'+userKey+'.'+uid)+SIGN);\n  const r=await host.http.request({url:api+path,method:'POST',body:encForm(obj),timeout:20,headers:{'platform':'3','uuid':uid,'timestamp':ts,'token':token||'','app-version':'2.6.4.1','sign':sign,'user-key':userKey,'ip':'0.0.0.0','Content-Type':'application/x-www-form-urlencoded'}});\n  const body=(r&&(r.body||r.text||r.data))||'';\n  return decBody(typeof body==='string'?body:JSON.stringify(body));\n}\nasync function session(force){\n  if(sess&&!force)return sess;\n  try{const c=host.storage.get('one_sess');if(c&&!force){sess=typeof c==='string'?JSON.parse(c):c;if(sess&&sess.token)return sess;}}catch(e){}\n  const uid=uuid(),userKey=md5(uid);\n  let lastErr=null;\n  for(const api of APIS){\n    try{\n      const b=await rawReq(api,'/v2.5/bootstrap',{},'',userKey,uid);\n      if(b&&b.code===200&&b.data&&b.data.user&&b.data.user.token){\n        sess={api:api,uid:uid,userKey:userKey,token:b.data.user.token,domain:b.data.domain||{}};\n        try{host.storage.set('one_sess',JSON.stringify(sess));}catch(e){}\n        return sess;\n      }\n      lastErr=new Error((b&&b.message)||'bootstrap failed');\n    }catch(e){lastErr=e;}\n  }\n  throw host.error('E_NETWORK','One 连接失败：'+(lastErr&&lastErr.message||''));\n}\nasync function api(path,obj){\n  let s=await session(false);\n  let r=await rawReq(s.api,path,obj,s.token,s.userKey,s.uid);\n  if(r&&(r.code===401||r.code===450||r.code===451||r.code===454)){\n    s=await session(true);\n    r=await rawReq(s.api,path,obj,s.token,s.userKey,s.uid);\n  }\n  if(!r||r.code!==200)throw host.error('E_PARSE','One 接口错误：'+((r&&r.message)||path));\n  return r.data;\n}\nfunction hostOf(kind,fallback){\n  const d=(sess&&sess.domain)||{};\n  const arr=d[kind]||d[fallback]||[];\n  return arr.length?String(arr[0]).replace(/\\/$/,''):'';\n}\nfunction mediaUrl(path,kind){\n  path=String(path||'');if(!path)return '';\n  if(/^https?:\\/\\//.test(path))return path;\n  const h=kind==='video'?hostOf('video','flutter_video_play'):hostOf('image','flutter_enc_img');\n  return h?h+(path.charAt(0)==='/'?path:'/'+path):path;\n}\nfunction cleanText(s){return String(s||'').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/\\s+/g,' ').trim();}\nconst MODEL={1:'图文',2:'小说',3:'视频',4:'漫画',5:'音频',6:'合集'};\nfunction toItem(a){\n  if(!a||!a.id)return null;\n  const cover=mediaUrl(a.thumbnail||a.thumb||a.video_cover||'','image');\n  return {id:String(a.id),title:cleanText(a.title)||String(a.id),cover:cover,author:cleanText(a.author||a.actor||''),\n    desc:cleanText(a.description||'').slice(0,200),tags:(MODEL[a.model_id]?[MODEL[a.model_id]]:[]),\n    meta:[a.published_at?String(a.published_at).slice(0,10):'',a.length||a.video_length||''].filter(Boolean).join(' · ')};\n}\nfunction items(arr){const seen={},out=[];(arr||[]).forEach(function(a){const it=toItem(a);if(it&&!seen[it.id]){seen[it.id]=1;out.push(it);}});return out;}\nfunction monthStr(offset){const d=new Date();d.setDate(1);d.setMonth(d.getMonth()-offset);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');}\nfunction dateStr(offset){const d=new Date(Date.now()-offset*86400000);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');}\nconst CATS=[\n {id:'day',name:'今日更新',group:'推荐'},\n {id:'m3',name:'视频',group:'分类'},{id:'m6',name:'合集',group:'分类'},\n {id:'m1',name:'图文',group:'分类'},{id:'m2',name:'小说',group:'分类'},\n {id:'m4',name:'漫画',group:'分类'},{id:'m5',name:'音频',group:'分类'},\n {id:'d3',name:'国产',group:'分类'},{id:'d1',name:'欧美',group:'分类'},\n {id:'d2',name:'日本',group:'分类'},{id:'d6',name:'AI短剧',group:'分类'}];\nasync function listCat(cid,p){\n  await session(false);\n  if(cid==='day'){\n    const d=await api('/v2.5/article/day',{published_at:dateStr(p-1)});\n    return {items:items(d&&d.info),page:p,hasMore:true};\n  }\n  const isDemand=cid.charAt(0)==='d';\n  const mid=isDemand?3:Number(cid.slice(1))||3;\n  const dt=isDemand?Number(cid.slice(1)):'';\n  for(let mo=0;mo<3;mo++){\n    const d=await api('/v2.5/article/discovery',{model_id:mid,demand_tag_id:dt,published_at:monthStr(mo),page:p,size:20,sort:'published_at'});\n    const arr=Array.isArray(d)?d:[];\n    if(arr.length||p>1)return {items:items(arr),page:p,hasMore:arr.length>=20};\n  }\n  return {items:[],page:p,hasMore:false};\n}\nfunction contentBlocks(html){\n  const blocks=[];if(!html)return blocks;\n  const re=/<img[^>]+src=\"([^\"]+)\"[^>]*>|<p[^>]*>([\\s\\S]*?)<\\/p>|<h[1-6][^>]*>([\\s\\S]*?)<\\/h[1-6]>/gi;\n  let m;const seen={};\n  while((m=re.exec(html))!==null&&blocks.length<76){\n    if(m[1]){const u=mediaUrl(m[1],'image');if(u&&!seen[u]){seen[u]=1;blocks.push({type:'image',url:u});}}\n    else{const t=cleanText(m[2]||m[3]||'');if(t)blocks.push({type:'text',text:t.slice(0,2000)});}\n  }\n  if(!blocks.length){const t=cleanText(html);if(t)blocks.push({type:'text',text:t.slice(0,4000)});}\n  return blocks;\n}\nfunction streamsOf(a){\n  const out=[],seen={};\n  function add(name,path,kind){const u=mediaUrl(path,kind||'video');if(!u||seen[u])return;seen[u]=1;\n    out.push({name:name,url:u,format:/\\.m3u8(\\?|$)/i.test(u)?'hls':'mp4'});}\n  add('HLS',a.video_hls);add('H265',a.video_hls_h265);add('MP4',a.video_file);\n  if(!out.length)add('预览',a.preview_video);\n  add('音频',a.audio_hls,'video');add('音频',a.audio_file,'video');\n  return out;\n}\nexport default {\n  async home(){\n    const r=await listCat('day',1);\n    return {categories:CATS,items:r.items,hasMore:true};\n  },\n  async filterPanel(){return {rows:[{type:'category',name:'分类',selectType:'single',items:CATS.map(function(c){return{id:c.id,name:c.name};})}]};},\n  async category(arg){\n    const p=Math.max(1,Number(arg&&arg.page)||1);\n    let cid=(arg&&arg.id)||'day';\n    if(cid==='__filter'){const f=(arg&&arg.filters)||[];cid=f[0]||'day';}\n    return listCat(cid,p);\n  },\n  async search(arg){\n    const p=Math.max(1,Number(arg&&arg.page)||1);\n    const kw=String((arg&&arg.keyword)||'').trim();\n    if(!kw)return {items:[],page:p,hasMore:false};\n    await session(false);\n    const all=[];\n    for(const mid of [3,6,1,2,4,5]){\n      try{const d=await api('/v2.5/article/search',{keyword:kw,model_id:mid,series_category:0,page:p,size:10});\n        if(Array.isArray(d))all.push.apply(all,d);}catch(e){}\n    }\n    const its=items(all);\n    return {items:its,page:p,hasMore:its.length>=10};\n  },\n  async detail(arg){\n    const id=String((arg&&arg.id)||'').split(':')[0];\n    await session(false);\n    const a=await api('/v2.5/article/detail',{id:id});\n    if(!a)throw host.error('E_PARSE','One 详情为空');\n    const streams=streamsOf(a);\n    const rich=contentBlocks(a.content||'');\n    let blocks=rich;\n    if(streams.length){\n      const vb=streams.slice(0,2).map(function(s,i){return {type:'video',url:s.url,format:s.format,\n        poster:mediaUrl(a.thumbnail||a.thumb||'','image'),caption:s.name+'  /  '+s.format.toUpperCase()};});\n      blocks=[{type:'text',style:'heading',text:'播放源'}].concat(vb);\n      if(rich.length){blocks.push({type:'text',style:'heading',text:'图文详情'});blocks=blocks.concat(rich);}\n      blocks=blocks.slice(0,80);\n    }\n    const tags=[];\n    if(MODEL[a.model_id])tags.push(MODEL[a.model_id]);\n    if(Array.isArray(a.tags))a.tags.forEach(function(t){const n=cleanText(t&&(t.name||t.title||t));if(n&&tags.indexOf(n)<0)tags.push(n);});\n    const desc=cleanText(a.description||'').slice(0,800);\n    return {title:cleanText(a.title)||id,cover:mediaUrl(a.thumbnail||a.thumb||'','image'),\n      author:cleanText(a.author||a.actor||''),description:desc,desc:desc,tags:tags.slice(0,16),\n      blocks:blocks,lines:streams.length?[{name:NAME,episodes:[{id:id+':0',name:'播放'}]}]:[]};\n  },\n  async play(arg){\n    const id=String((arg&&(arg.episodeId||arg.id))||'').split(':')[0];\n    await session(false);\n    const a=await api('/v2.5/article/detail',{id:id});\n    const streams=streamsOf(a||{});\n    if(!streams.length)throw host.error('E_PARSE','One 该内容暂无可播放视频，可能是图文/小说');\n    return {streams:streams};\n  }\n};\n"
- }
 }
