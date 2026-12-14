@@ -7,7 +7,7 @@
       "manifest": "mrds.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": ""
     },
     {
@@ -16,7 +16,7 @@
       "manifest": "heiliao.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.3",
+      "version": "1.0.4",
       "description": ""
     },
     {
@@ -25,7 +25,7 @@
       "manifest": "51cg.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.2",
+      "version": "1.0.3",
       "description": ""
     }
   ],
