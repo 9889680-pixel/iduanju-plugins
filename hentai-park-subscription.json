@@ -673,7 +673,7 @@
       "manifest": "911bl.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": ""
     },
     {
@@ -682,7 +682,7 @@
       "manifest": "91hl.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": ""
     },
     {
@@ -691,7 +691,7 @@
       "manifest": "hlcgw.idjplugin",
       "type": "video",
       "adult": true,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": ""
     }
   ],
