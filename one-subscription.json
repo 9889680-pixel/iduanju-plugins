@@ -1,15 +1,15 @@
 {
-  "name": "One源合集",
-  "plugins": [
-    {
-      "id": "com.idj.one",
-      "name": "One",
-      "manifest": "one.idjplugin",
-      "type": "video",
-      "adult": true,
-      "version": "1.0.3",
-      "description": ""
-    }
-  ],
-  "cms": []
+ "name": "One源合集",
+ "plugins": [
+  {
+   "id": "com.idj.one",
+   "name": "One",
+   "manifest": "one.idjplugin",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.4",
+   "description": ""
+  }
+ ],
+ "cms": []
 }
