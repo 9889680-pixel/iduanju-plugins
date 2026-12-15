@@ -1,0 +1,1446 @@
+{
+  "name": "聚合源160",
+  "plugins": [
+    {
+      "id": "com.idj.hope.17rip",
+      "name": "17RIP",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.17rip.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.453",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.69shuba",
+      "name": "69書吧",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.69shuba.idjplugin",
+      "type": "novel",
+      "adult": false,
+      "version": "1.0.422",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.7mmtv",
+      "name": "7MMTV",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.7mmtv.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.260",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.ai2048",
+      "name": "2048AI短剧",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.ai2048.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.415",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.alicesw",
+      "name": "爱丽丝书屋",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.alicesw.idjplugin",
+      "type": "novel",
+      "adult": true,
+      "version": "1.0.472",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.av123",
+      "name": "123AV",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.av123.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.303",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.baozimh",
+      "name": "包子漫画",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.baozimh.idjplugin",
+      "type": "comic",
+      "adult": false,
+      "version": "1.0.181",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.beabox",
+      "name": "笔盒",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.beabox.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.132",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.bl911",
+      "name": "911爆料",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.bl911.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.358",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.cam4",
+      "name": "CAM4",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.cam4.idjplugin",
+      "type": "live",
+      "adult": true,
+      "version": "1.0.199",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.camwhoresbay",
+      "name": "CamwhoresBay录播",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.camwhoresbay.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.198",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.cat3movie",
+      "name": "Cat3Movie",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.cat3movie.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.279",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.chaoliu",
+      "name": "潮流AV",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.chaoliu.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.402",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.cosplaytele",
+      "name": "CosplayTele",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.cosplaytele.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.204",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.crdj91",
+      "name": "91成人短劇",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.crdj91.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.394",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.czzy",
+      "name": "廠長資源",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.czzy.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.414",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.danbooru",
+      "name": "Danbooru",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.danbooru.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.200",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.ddys",
+      "name": "低端影視",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.ddys.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.369",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.dsd",
+      "name": "帝果",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.dsd.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.395",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.duanju51",
+      "name": "51短劇",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.duanju51.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.329",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.duanju57",
+      "name": "57短劇",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.duanju57.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.328",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.duanjuhe",
+      "name": "短劇合集",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.duanjuhe.idjplugin",
+      "type": "shortdrama",
+      "adult": false,
+      "version": "1.0.333",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.duodu",
+      "name": "多读短剧",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.duodu.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.319",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.ehentai",
+      "name": "E-Hentai",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.ehentai.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.183",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.emby",
+      "name": "Emby/Jellyfin",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.emby.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.287",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.eporner",
+      "name": "Eporner",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.eporner.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.255",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.eroasmr",
+      "name": "EroASMR",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.eroasmr.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.189",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.fanqie",
+      "name": "番茄小说",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.fanqie.idjplugin",
+      "type": "novel",
+      "adult": false,
+      "version": "1.0.353",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.fenghuang",
+      "name": "鳳凰短劇",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.fenghuang.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.336",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.fourkvm",
+      "name": "4k影视",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.fourkvm.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.1.4",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.gelbooru",
+      "name": "Gelbooru",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.gelbooru.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.201",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.gimy",
+      "name": "Gimy愛劇迷",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.gimy.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.420",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.girigirilove",
+      "name": "GiriGiri愛動漫",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.girigirilove.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.411",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.gravurelab",
+      "name": "GravureLab",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.gravurelab.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.441",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.guipian",
+      "name": "鬼片",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.guipian.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.268",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.guochanheiliao",
+      "name": "国产黑料",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.guochanheiliao.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.416",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.guoguo",
+      "name": "果果短剧",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.guoguo.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.320",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.hanime1",
+      "name": "Hanime1",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.hanime1.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.134",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.hanimetv",
+      "name": "Hanime.tv",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.hanimetv.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.273",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.hanxiaoquan",
+      "name": "韩小圈",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.hanxiaoquan.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.283",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.hentaihaven",
+      "name": "HentaiHaven",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.hentaihaven.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.177",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.hgdju",
+      "name": "黃瓜短劇",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.hgdju.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.316",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.hongguo",
+      "name": "红果",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.hongguo.idjplugin",
+      "type": "shortdrama",
+      "adult": false,
+      "version": "1.0.377",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.hqporner",
+      "name": "HQPorner",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.hqporner.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.253",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.hsck123",
+      "name": "黃色倉庫",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.hsck123.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.156",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.huadu",
+      "name": "花都影视",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.huadu.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.440",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.huangdou",
+      "name": "黄豆",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.huangdou.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.317",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.huangguo-old",
+      "name": "黄果旧版",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.huangguo-old.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.396",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.huangguo-video",
+      "name": "黄果视频",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.huangguo-video.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.311",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.huangguoai",
+      "name": "黄果 AI",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.huangguoai.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.309",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.huanghuo",
+      "name": "黄火短劇",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.huanghuo.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.323",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.huangju",
+      "name": "剧果",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.huangju.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.312",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.huangtao",
+      "name": "黄桃短剧",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.huangtao.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.404",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.idj-6789ysw",
+      "name": "6789影视",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.idj-6789ysw.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.463",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.idj-anet88",
+      "name": "咕咚影院",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.idj-anet88.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.464",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.idj-feikuai",
+      "name": "飞快TV",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.idj-feikuai.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.461",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.idj-ffv1",
+      "name": "星空影院",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.idj-ffv1.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.465",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.idj-yaguo",
+      "name": "芽果",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.idj-yaguo.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.458",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.ikanbot",
+      "name": "爱看机器人",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.ikanbot.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.247",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.ixxx",
+      "name": "iXXX",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.ixxx.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.219",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.jable",
+      "name": "Jable",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.jable.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.2.12",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.jinguoduanju",
+      "name": "禁果短剧",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.jinguoduanju.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.313",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.jmcomic",
+      "name": "禁漫天堂",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.jmcomic.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.376",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.kafeizhibo",
+      "name": "咖啡體育",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.kafeizhibo.idjplugin",
+      "type": "live",
+      "adult": false,
+      "version": "1.0.344",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.kkys",
+      "name": "KKYS",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.kkys.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.282",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.komikindo",
+      "name": "Komikindo",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.komikindo.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.185",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.koreanbj",
+      "name": "KoreanBJ录播",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.koreanbj.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.300",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.libvio",
+      "name": "LIBVIO",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.libvio.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.297",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.lizhi",
+      "name": "荔枝短劇",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.lizhi.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.335",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.lvguo",
+      "name": "绿果短剧",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.lvguo.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.398",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.madou",
+      "name": "麻豆社",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.madou.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.155",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.manga18fx",
+      "name": "Manga18fx",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.manga18fx.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.188",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.mangabz",
+      "name": "MangaBz",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.mangabz.idjplugin",
+      "type": "comic",
+      "adult": false,
+      "version": "1.0.431",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.mangacopy",
+      "name": "拷貝漫畫",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.mangacopy.idjplugin",
+      "type": "comic",
+      "adult": false,
+      "version": "1.0.385",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.mangadex",
+      "name": "MangaDex",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.mangadex.idjplugin",
+      "type": "comic",
+      "adult": false,
+      "version": "1.0.397",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.manhuagui",
+      "name": "漫畫櫃",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.manhuagui.idjplugin",
+      "type": "comic",
+      "adult": false,
+      "version": "1.0.161",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.manhuaren",
+      "name": "漫畫人",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.manhuaren.idjplugin",
+      "type": "comic",
+      "adult": false,
+      "version": "1.0.439",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.mengying",
+      "name": "夢影資源社",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.mengying.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.435",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.missav",
+      "name": "MissAV",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.missav.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.445",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.mutefun",
+      "name": "MuteFun動漫",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.mutefun.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.424",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.mycomic",
+      "name": "MyComic",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.mycomic.idjplugin",
+      "type": "comic",
+      "adult": false,
+      "version": "1.0.290",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.nhentai",
+      "name": "nhentai",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.nhentai.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.166",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.nudecosplay",
+      "name": "NudeCosplay",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.nudecosplay.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.205",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.nunuyy",
+      "name": "努努影院",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.nunuyy.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.425",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.nuomi",
+      "name": "糯米短剧",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.nuomi.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.321",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.nyku",
+      "name": "女優庫",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.nyku.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.261",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.okxxx",
+      "name": "OKXXX",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.okxxx.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.393",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.pixibb",
+      "name": "PixiBB",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.pixibb.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.206",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.plex",
+      "name": "Plex",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.plex.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.286",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.popkontv",
+      "name": "PopkonTV录播",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.popkontv.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.207",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.porn91",
+      "name": "91Porn",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.porn91.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.372",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.pornhub",
+      "name": "Pornhub",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.pornhub.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.248",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.pornpics",
+      "name": "PornPics",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.pornpics.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.203",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.ppp",
+      "name": "PPP 亞洲素人",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.ppp.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.390",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.ptwxz",
+      "name": "飄天文學",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.ptwxz.idjplugin",
+      "type": "novel",
+      "adult": false,
+      "version": "1.0.421",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.qipao-tiangou",
+      "name": "气泡TV·闪电秒播",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.qipao-tiangou.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.399",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.qishui",
+      "name": "汽水短劇",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.qishui.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.337",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.redtube",
+      "name": "RedTube",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.redtube.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.252",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.rouvideo",
+      "name": "肉视频",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.rouvideo.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.208",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.ruyi",
+      "name": "如意资源",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.ruyi.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.433",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.sehuatang",
+      "name": "98堂 (色花堂)",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.sehuatang.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.466",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.selive",
+      "name": "色live",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.selive.idjplugin",
+      "type": "live",
+      "adult": true,
+      "version": "1.0.113",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.shenye",
+      "name": "深夜短劇",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.shenye.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.330",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.sooplive",
+      "name": "SOOP",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.sooplive.idjplugin",
+      "type": "live",
+      "adult": true,
+      "version": "1.0.280",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.sooprec",
+      "name": "SOOP录播",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.sooprec.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.281",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.sorani",
+      "name": "青空",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.sorani.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.264",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.spankbang",
+      "name": "SpankBang",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.spankbang.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.178",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.stripchat",
+      "name": "StripChat",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.stripchat.idjplugin",
+      "type": "live",
+      "adult": true,
+      "version": "1.0.238",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.supjav-cookie",
+      "name": "SupJAV",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.supjav-cookie.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.259",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.thdh",
+      "name": "探花视频",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.thdh.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.174",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.thumbzilla",
+      "name": "Thumbzilla",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.thumbzilla.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.257",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.tubesafari",
+      "name": "TubeSafari",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.tubesafari.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.220",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.tvlive",
+      "name": "自訂 m3u 電視直播",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.tvlive.idjplugin",
+      "type": "live",
+      "adult": false,
+      "version": "1.0.354",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.tx634",
+      "name": "634影视",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.tx634.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.173",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.webdav",
+      "name": "WebDAV",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.webdav.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.436",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.wenku8",
+      "name": "輕小說文庫",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.wenku8.idjplugin",
+      "type": "novel",
+      "adult": false,
+      "version": "1.0.423",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.wnacg",
+      "name": "绅士漫画",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.wnacg.idjplugin",
+      "type": "comic",
+      "adult": true,
+      "version": "1.0.184",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.wowxxx",
+      "name": "WOWXXX",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.wowxxx.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.325",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.xbook",
+      "name": "xbook小说",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.xbook.idjplugin",
+      "type": "novel",
+      "adult": true,
+      "version": "1.0.345",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.xhamster",
+      "name": "xHamster",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.xhamster.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.254",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.xiaokonglong",
+      "name": "恐龙短剧",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.xiaokonglong.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.322",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.xiaotang",
+      "name": "小唐短剧",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.xiaotang.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.318",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.xingbazy",
+      "name": "杏吧资源",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.xingbazy.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.444",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.xlovecam",
+      "name": "XloveCam",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.xlovecam.idjplugin",
+      "type": "live",
+      "adult": true,
+      "version": "1.0.212",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.xnxx",
+      "name": "XNXX",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.xnxx.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.301",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.xojav",
+      "name": "XOJAV",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.xojav.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.349",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.xs99",
+      "name": "99小说",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.xs99.idjplugin",
+      "type": "novel",
+      "adult": true,
+      "version": "1.0.350",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.xvideos",
+      "name": "XVideos",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.xvideos.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.249",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.xykk",
+      "name": "小鴨看看",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.xykk.idjplugin",
+      "type": "video",
+      "adult": false,
+      "version": "1.0.246",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.yeguo",
+      "name": "野果",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.yeguo.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.412",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.yeshe",
+      "name": "夜社短剧",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.yeshe.idjplugin",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.400",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.youporn",
+      "name": "YouPorn",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.youporn.idjplugin",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.251",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hope.zaimanhua",
+      "name": "再漫畫",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.hope.zaimanhua.idjplugin",
+      "type": "comic",
+      "adult": false,
+      "version": "1.0.123",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.57d5aad1f1",
+      "name": "屿溪-终章（修复版）",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.57d5aad1f1.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "0.1.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.b93fdb915f",
+      "name": "幻音音源",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.b93fdb915f.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "3.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.7d723f07b1",
+      "name": "念心音源",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.7d723f07b1.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "1.0.2",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.094d9957c5",
+      "name": "溯音音源",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.094d9957c5.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.4e0334cf08",
+      "name": "轻量音源（四平台多源并行）",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.4e0334cf08.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "2.1.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.d3d8f7cd8b",
+      "name": "非常刀",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.d3d8f7cd8b.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "5.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.8d71a38269",
+      "name": "HYWmusic_公益版",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.8d71a38269.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "1.3.2",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.cd341494c4",
+      "name": "Huibq_lxmusic源",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.cd341494c4.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "1.2.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.1839458f0c",
+      "name": "aya",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.1839458f0c.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "1.0.2",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.69e9f779c5",
+      "name": "fish_music",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.69e9f779c5.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "1.9.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.ad754fe5b2",
+      "name": "gdstudio音乐源",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.ad754fe5b2.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "1.0.1",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.4851268ec5",
+      "name": "lx-玉宁熙-Pro",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.4851268ec5.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "1.2.5",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.6c36394488",
+      "name": "新星澜音乐源",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.6c36394488.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "0.0.14",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.c07fe46ed9",
+      "name": "星澜聚合音源 (StellarWave)",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.c07fe46ed9.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "4.0.2",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.1673d7ccc3",
+      "name": "三音源融合",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.1673d7ccc3.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "9.9.9",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.0de0d60caf",
+      "name": "回避聚合 (HuiBi Aggregate)",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.0de0d60caf.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "0.0.1",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.c02b0943ce",
+      "name": "墨澜聚合音源",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.c02b0943ce.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "2.4.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.211ce2e2b1",
+      "name": "安妮独家音源 v7 洛雪版（QQ 修复）",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.211ce2e2b1.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "7.0.1",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.cef9f36118",
+      "name": "星尘音乐源",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.cef9f36118.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "1.1.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.5de6514ed5",
+      "name": "星海音乐源",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.5de6514ed5.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "3.2.23",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.b07f47cb4c",
+      "name": "杰翔聚合音源",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.b07f47cb4c.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "2.3.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.8a277af69c",
+      "name": "栖弦Dev1.1.2蛊",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.8a277af69c.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.5bb1a5261a",
+      "name": "椰子音源",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.5bb1a5261a.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.df155c1b92",
+      "name": "独家音源",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.df155c1b92.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "9.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.6379763905",
+      "name": "裤佬SVIP音源(二改整合版)",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.6379763905.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "3.1.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.853f8a7674",
+      "name": "HYWmusic_公益版",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.853f8a7674.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "1.3.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.lx.c2ff2b20be",
+      "name": "𝖧౿ᥣᥣ𝗈 Ԝ𝗈𝗋ᥣᑯ",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/hope/com.idj.lx.c2ff2b20be.idjplugin",
+      "type": "music",
+      "adult": false,
+      "version": "1.0.0",
+      "description": ""
+    }
+  ],
+  "cms": []
+}
