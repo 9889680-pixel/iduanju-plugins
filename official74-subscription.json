@@ -418,10 +418,10 @@
     {
       "id": "com.iduanju.hp.supjav",
       "name": "SupJav",
-      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-supjav.idjplugin?v=1.0.1",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-supjav.idjplugin?v=1.0.2",
       "type": "video",
       "adult": true,
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": ""
     },
     {
@@ -661,10 +661,10 @@
     {
       "id": "com.iduanju.hp.wnacg",
       "name": "绅士漫画",
-      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-wnacg.idjplugin?v=1.0.1",
+      "manifest": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/official74/hp-wnacg.idjplugin?v=1.0.2",
       "type": "comic",
       "adult": true,
-      "version": "1.0.1",
+      "version": "1.0.2",
       "description": ""
     }
   ],
