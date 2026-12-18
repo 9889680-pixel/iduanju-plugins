@@ -1,0 +1,15 @@
+{
+ "name": "麻豆视频",
+ "plugins": [
+  {
+   "id": "net.madouvide.madou",
+   "name": "麻豆视频",
+   "manifest": "madou.idjplugin",
+   "type": "video",
+   "adult": true,
+   "version": "1.0.1",
+   "description": ""
+  }
+ ],
+ "cms": []
+}
