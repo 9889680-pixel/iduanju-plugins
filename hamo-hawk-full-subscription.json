@@ -1,5 +1,5 @@
 {
-  "name": "蝴蝶影视 Hamo 全量 87",
+  "name": "蝴蝶影视 Hamo 全量 91",
   "plugins": [
     {
       "id": "com.idj.cg.chiguaquanjiatong",
@@ -779,6 +779,42 @@
       "id": "com.idj.xhamster18",
       "name": "xHamster18",
       "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/xhamster18.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.5x5x",
+      "name": "5x5x影院",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/5x5x.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hysxs",
+      "name": "H有声小说",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/hysxs.idjplugin?v=1.0.0",
+      "type": "music",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.youtubeadult",
+      "name": "YouTube成人版",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/youtube-adult.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hkdoll",
+      "name": "玩偶姐姐",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/hkdoll.idjplugin?v=1.0.0",
       "type": "video",
       "adult": true,
       "version": "1.0.0",

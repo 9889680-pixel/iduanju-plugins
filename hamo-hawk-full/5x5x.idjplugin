@@ -1,0 +1,54 @@
+{
+ "manifest": {
+  "schema": 1,
+  "id": "com.idj.hawk.5x5x",
+  "name": "5x5x影院",
+  "version": "1.0.0",
+  "author": {
+   "name": "大佬666"
+  },
+  "description": "",
+  "type": "video",
+  "adult": true,
+  "language": [
+   "zh"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "main.js",
+  "permissions": {
+   "http": [
+    "*.5w5b2gub.vip",
+    "ttikkhdgtgsjuy.com",
+    "xiahduashujkh966.com",
+    "jhfduadgiyhas.com"
+   ],
+   "media": [
+    "*.5w5b2gub.vip",
+    "jhfduadgiyhas.com",
+    "ttikkhdgtgsjuy.com"
+   ],
+   "cloudflare": false,
+   "storage": false,
+   "login": false
+  },
+  "capabilities": [
+   "home",
+   "category",
+   "search",
+   "detail",
+   "play"
+  ],
+  "settings": [],
+  "update": {
+   "url": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/5x5x.idjplugin"
+  },
+  "integrity": {
+   "files": {
+    "main.js": "sha256-InVVc1oReT94LakrNpAghxGAh9/Iz9jYh54/H7+MkJE="
+   }
+  }
+ },
+ "files": {
+  "main.js": "const SITE='https://www.5w5b2gub.vip';\nconst UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';\nconst BLOCKED=['未成年','幼女','萝莉','蘿莉','loli','强奸','強姦','迷奸','迷姦','偷拍','下药','下藥','underage','preteen','schoolgirl','rape','学生妹','女学生','初中生','小学生'];\nfunction safe(t){const s=String(t||'').toLowerCase();for(const b of BLOCKED)if(s.indexOf(b)>=0)return false;return true;}\nfunction clean(s){return String(s==null?'':s).replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'\"').replace(/&#0?39;/g,\"'\").replace(/&nbsp;/g,' ').replace(/&#(\\d+);/g,function(m,n){return String.fromCharCode(Number(n));}).replace(/&#x([0-9a-f]+);/gi,function(m,n){return String.fromCharCode(parseInt(n,16));}).replace(/\\s+/g,' ').trim();}\nfunction pageNum(p){const n=Number(p);return Number.isFinite(n)&&n>0?Math.floor(n):1;}\nfunction stripPort(u){return String(u||'').replace(/^(https:\\/\\/[^\\/:]+):\\d+(\\/.*)?$/i,'$1$2');}\nfunction abs(u){u=clean(u).replace(/\\\\\\//g,'/');if(!u||/^(data|javascript):/i.test(u))return '';if(u.indexOf('//')===0)u='https:'+u;else if(/^http:\\/\\//i.test(u))u='https://'+u.slice(7);else if(!/^https:\\/\\//i.test(u))u=host.url.resolve(SITE+'/',u);return stripPort(u);}\nasync function req(url,budget){\n  const start=Date.now();const limit=budget||12000;\n  let res;\n  try{res=await host.http.request({url:url,method:'GET',headers:{'User-Agent':UA,'Referer':SITE+'/','Accept-Language':'zh-CN,zh;q=0.9'},timeout:Math.max(3000,limit-1000)});}\n  catch(e){if(Date.now()-start>limit-3000)throw host.error('E_NETWORK','网络请求失败，请稍后重试');\n    res=await host.http.request({url:url,method:'GET',headers:{'User-Agent':UA,'Referer':SITE+'/','Accept-Language':'zh-CN,zh;q=0.9'},timeout:Math.max(3000,limit-(Date.now()-start)-500)});}\n  if(Date.now()-start>limit)throw host.error('E_TIMEOUT','站点响应太慢，请稍后重试');\n  if(res.status===404)throw host.error('E_NOT_FOUND','页面不存在');\n  if(res.status<200||res.status>=300)throw host.error('E_HTTP','HTTP '+res.status);\n  const b=String(res.body==null?'':res.body);\n  if(!b.trim())throw host.error('E_PARSE','页面正文为空');\n  return b;\n}\nfunction parseCards(html){\n  const items=[];const seen={};\n  const re=/<a href=\\/vd\\/(\\d+)\\/ class=\"card group\">([\\s\\S]*?)<\\/a>/g;\n  let m;\n  while((m=re.exec(html))!==null){\n    const id=m[1];if(seen[id])continue;\n    const block=m[2];\n    const tm=block.match(/<div class=card-title>([\\s\\S]*?)<\\/div>/);\n    const title=tm?clean(tm[1]):'';\n    if(!title||!safe(title))continue;\n    const cm=block.match(/data-src=([^\\s>]+)/);\n    seen[id]=1;\n    items.push({id:id,title:title,cover:cm?abs(cm[1]):''});\n  }\n  return items;\n}\nconst CATS=[{id:'1',name:'大陆'},{id:'2',name:'日韩'},{id:'3',name:'欧美'},{id:'4',name:'动画'},{id:'5',name:'三级'}];\nfunction streamOk(u){return /^https:\\/\\/[^\\/@]+(?::443)?\\//i.test(u);}\nasync function detailHtml(id){return req(SITE+'/vd/'+id+'/',12000);}\nfunction parsePlayer(html){\n  const m=html.match(/id=player-wrap[^>]*>/);\n  if(!m)return null;\n  const tag=m[0];\n  function attr(n){const a=tag.match(new RegExp('data-'+n+'=([^\\\\s>]+)'));return a?a[1]:'';}\n  return {m3u8:attr('m3u8'),mp4:attr('mp4'),poster:attr('poster'),dlBase:attr('dl-base')};\n}\nexport default {\n  async home(){const html=await req(SITE+'/',12000);const items=parseCards(html);\n    if(!items.length)throw host.error('E_PARSE','首页没有解析出条目');\n    return {categories:CATS,items:items.slice(0,60),hasMore:true};},\n  async category({id,page}){const p=pageNum(page);\n    const cid=CATS.some(function(c){return c.id===String(id);})?String(id):'1';\n    const url=SITE+'/category/'+cid+'/'+(p>1?'page/'+p+'/':'');\n    const html=await req(url,12000);const items=parseCards(html);\n    if(!items.length&&p===1)throw host.error('E_PARSE','分类没有解析出条目');\n    return {items:items,page:p,hasMore:items.length>=10};},\n  async search({keyword,page}){const p=pageNum(page);const kw=String(keyword||'').trim();\n    if(!kw)throw host.error('E_PARSE','请输入关键词');\n    const body=await req(SITE+'/api/search/video?keyword='+encodeURIComponent(kw)+'&page='+p,12000);\n    let data=null;try{data=JSON.parse(body);}catch(e){}\n    if(!data||data.code!==0||!data.data)throw host.error('E_PARSE','搜索接口返回异常');\n    const items=[];const seen={};\n    for(const it of data.data.list||[]){\n      const id=String(it.id||'');const title=clean(it.title);\n      if(!id||!title||seen[id]||!safe(title))continue;seen[id]=1;\n      items.push({id:id,title:title,cover:abs(it.litpic||''),remarks:clean(it.typename||'')});\n    }\n    if(!items.length&&p===1)throw host.error('E_NOT_FOUND','没有搜到相关视频');\n    return {items:items,page:p,hasMore:p<(Number(data.data.total_pages)||1)};},\n  async detail({id}){const vid=String(id).replace(/\\D/g,'');\n    const html=await detailHtml(vid);\n    const tm=html.match(/<div class=\"text-lg font-bold mb-2\">([\\s\\S]*?)<\\/div>/);\n    const title=tm?clean(tm[1]):'';\n    if(!title)throw host.error('E_PARSE','详情没有解析出标题');\n    const player=parsePlayer(html);\n    if(!player||(!player.m3u8&&!player.mp4))throw host.error('E_PARSE','详情没有播放地址');\n    const tags=[];const tre=/class=tag-badge>([^<]+)<\\/a>/g;let t;\n    while((t=tre.exec(html))!==null){const name=clean(t[1]);if(name&&safe(name)&&tags.indexOf(name)<0)tags.push(name);}\n    return {title:title,cover:abs(player.poster||''),tags:tags.slice(0,16),\n      lines:[{name:'5x5x影院',episodes:[{id:vid,name:'正片'}]}]};},\n  async play({episodeId,id}){const vid=String(episodeId||id).replace(/\\D/g,'');\n    const html=await detailHtml(vid);\n    const player=parsePlayer(html);\n    if(!player)throw host.error('E_PARSE','播放页没有解析出地址');\n    const streams=[];\n    const m3u8=abs(player.m3u8||'');\n    if(m3u8&&streamOk(m3u8))streams.push({name:'默认',url:m3u8,format:'hls',headers:{Referer:SITE+'/vd/'+vid+'/','User-Agent':UA}});\n    if(player.mp4&&player.dlBase){\n      const mp4=abs(player.dlBase.replace(/\\/?$/,'/')+player.mp4.replace(/^\\//,''));\n      if(streamOk(mp4))streams.push({name:'MP4',url:mp4,format:'mp4',headers:{Referer:SITE+'/vd/'+vid+'/','User-Agent':UA}});\n    }\n    if(!streams.length)throw host.error('E_PARSE','没有可播放的公网 HTTPS 地址');\n    return {streams:streams};}\n};\n"
+ }
+}

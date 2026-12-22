@@ -1,0 +1,67 @@
+{
+  "manifest": {
+    "schema": 1,
+    "id": "com.idj.youtubeadult",
+    "name": "YouTube成人版",
+    "version": "1.0.0",
+    "author": {
+      "name": "大佬666"
+    },
+    "description": "",
+    "type": "video",
+    "adult": true,
+    "language": [
+      "zh"
+    ],
+    "minAppVersion": "1.5",
+    "entry": "main.js",
+    "permissions": {
+      "http": [
+        "xqbbvagrr.cc",
+        "*.xqbbvagrr.cc",
+        "fntijsehyr.cc",
+        "*.fntijsehyr.cc",
+        "hfdqcn.cn",
+        "*.hfdqcn.cn",
+        "bustvg.cn",
+        "*.bustvg.cn",
+        "dnzxkvdojvh.cc",
+        "*.dnzxkvdojvh.cc"
+      ],
+      "media": [
+        "xqbbvagrr.cc",
+        "*.xqbbvagrr.cc",
+        "fntijsehyr.cc",
+        "*.fntijsehyr.cc",
+        "hfdqcn.cn",
+        "*.hfdqcn.cn",
+        "bustvg.cn",
+        "*.bustvg.cn",
+        "dnzxkvdojvh.cc",
+        "*.dnzxkvdojvh.cc"
+      ],
+      "cloudflare": false,
+      "storage": false,
+      "login": false
+    },
+    "capabilities": [
+      "home",
+      "category",
+      "search",
+      "detail",
+      "play"
+    ],
+    "settings": [],
+    "update": {
+      "url": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/youtube-adult.idjplugin"
+    },
+    "integrity": {
+      "files": {
+        "main.js": "sha256-p9bhat6Pn+T50Ej+oXtCvOhaVVVhB/OCVWXf+iEtYak="
+      }
+    }
+  },
+  "files": {
+    "main.js": "const BLOCKED=['未成年','幼女','萝莉','蘿莉','loli','强奸','強姦','迷奸','偷拍','underage','preteen','schoolgirl','rape','催眠'];\nfunction safe(t){const s=String(t||'').toLowerCase();for(const b of BLOCKED)if(s.indexOf(b)>=0)return false;return true;}\nfunction clean(s){return String(s==null?'':s).replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'\"').replace(/&#0?39;/g,\"'\").replace(/&nbsp;/g,' ').replace(/\\s+/g,' ').trim();}\nfunction pageNum(p){const n=Number(p);return Number.isFinite(n)&&n>0?Math.floor(n):1;}\n\nconst APIS=['https://api4.xqbbvagrr.cc/api.php','https://api4.fntijsehyr.cc/api.php'];\nconst UA='Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1';\nconst REFERER='https://w6.dnzxkvdojvh.cc/';\nconst KEY='3ef437d981515946';const IV='824d375733b6245e';const SECRET='03d20341be99573e4c497a02d7eee40a';\nconst CATS=[{id:'hot',name:'热门'},{id:'favorite',name:'最多收藏'},{id:'comment',name:'最多评论'}];\nfunction aes(op,data,input,output){return host.crypto.aes({op:op,mode:'cbc',padding:'pkcs7',key:KEY,keyEncoding:'utf8',iv:IV,ivEncoding:'utf8',data:data,in:input,out:output});}\nasync function api(path,params){\n  const oauthRaw=host.crypto.randomHex(8)+'_'+Date.now();\n  const bodyParams={bundleId:'com.pwa.wyll',version:'2.1.1',language:'zh',via:'pwa',oauth_id:host.crypto.md5(oauthRaw,{in:'utf8',out:'hex'}),oauth_type:'web'};\n  Object.assign(bodyParams,params||{});\n  bodyParams.support_webp=1;bodyParams.new_hash=0;\n  const data=aes('encrypt',JSON.stringify(bodyParams),'utf8','base64');\n  const ts=Math.floor(Date.now()/1000);\n  const signSrc='_ver=v2&client=pwa&data='+data+'&timestamp='+ts+SECRET;\n  const sign=host.crypto.md5(host.crypto.sha256(signSrc,{in:'utf8',out:'hex'}),{in:'utf8',out:'hex'});\n  const body='client=pwa&timestamp='+ts+'&data='+data+'&sign='+sign+'&_ver=v2';\n  let last=null;\n  for(const base of APIS){\n    try{\n      const res=await host.http.request({url:base+path,method:'POST',timeout:10000,bodyType:'text',body:body,headers:{'User-Agent':UA,'Referer':REFERER,'Origin':'https://w6.dnzxkvdojvh.cc','Content-Type':'application/x-www-form-urlencoded'}});\n      const text=String(res&&res.body!=null?res.body:'');\n      if(!res||res.status<200||res.status>=300){last=host.error('E_HTTP','HTTP '+(res&&res.status));continue;}\n      const outer=JSON.parse(text);\n      if(!outer||typeof outer.data!=='string')throw host.error('E_PARSE','接口返回异常');\n      const inner=JSON.parse(aes('decrypt',outer.data,'base64','utf8'));\n      if(!inner||inner.status!==1)throw host.error('E_PARSE','接口返回：'+clean(inner&&inner.msg||'未知错误'));\n      return inner.data;\n    }catch(e){last=e;if(e&&e.code==='E_PARSE')throw e;}\n  }\n  throw host.error('E_NETWORK','接口请求失败'+(last&&last.message?'：'+last.message:''));\n}\nfunction coverOf(it){\n  const raw=it&&(it.cover_horizontal||it.cover_vertical);\n  if(!raw)return'';\n  if(typeof raw==='object')return String(raw['360']||raw.ori||'');\n  try{const o=JSON.parse(raw);return String(o['360']||o.ori||'');}catch(e){return /^https:\\/\\//.test(raw)?raw:'';}\n}\nfunction fullUrl(it){return String((it&&it.source_240_hevc)||'');}\nfunction toItems(list){\n  const items=[];const seen={};\n  for(const it of list||[]){\n    if(!it||!it.id||seen[it.id])continue;\n    const title=clean(it.title);if(!title||!safe(title+' '+clean(it.tags)))continue;\n    if(!fullUrl(it))continue;\n    seen[it.id]=1;\n    const actors=clean(it.actors)?clean(it.actors).split(/[,，、\\/]/).map(clean).filter(Boolean).slice(0,3):[];\n    items.push({id:String(it.id),title:title.slice(0,200),cover:coverOf(it),remarks:it.duration?Math.floor(it.duration/60)+'分钟':'',actors:actors});\n  }\n  return items;\n}\nasync function discover(sort,page){\n  const data=await api('/api/mv/discover',{sort:sort,page:page,limit:50});\n  const items=toItems(Array.isArray(data)?data:[]);\n  return{items:items,page:page,hasMore:items.length>=5};\n}\nexport default{\n  async home(){const r=await discover('hot',1);if(!r.items.length)throw host.error('E_PARSE','首页没有可直接播放的条目');return{categories:CATS,items:r.items,hasMore:true};},\n  async category(args){const id=String((args&&args.id)||'hot');const sort=CATS.some(function(c){return c.id===id;})?id:'hot';const r=await discover(sort,pageNum(args&&args.page));if(!r.items.length)throw host.error('E_NOT_FOUND','该分类暂无可直接播放的条目');return r;},\n  async search(args){\n    const kw=clean(args&&args.keyword);const page=pageNum(args&&args.page);\n    if(!kw)throw host.error('E_PARSE','请输入关键词');\n    if(!safe(kw))throw host.error('E_NOT_FOUND','没有搜到相关视频');\n    let items=[];\n    for(let pg=page;pg<page+3&&items.length<20;pg++){\n      const data=await api('/api/mv/search',{page:pg,limit:50,word:kw,type:1});\n      items=items.concat(toItems(Array.isArray(data)?data:[]));\n    }\n    if(!items.length)throw host.error('E_NOT_FOUND','没有搜到可直接播放的视频（其余结果需登录/VIP，仅有预览）');\n    return{items:items,page:page,hasMore:items.length>=5};\n  },\n  async detail(args){\n    const id=String((args&&args.id)||'').replace(/\\D/g,'');\n    if(!id)throw host.error('E_NOT_FOUND','视频编号无效');\n    const data=await api('/api/mv/getDetail',{id:Number(id)});\n    const det=data&&data.detail?data.detail:data;\n    if(!det||!det.id)throw host.error('E_PARSE','详情解析失败');\n    const title=clean(det.title)||('视频 '+id);\n    if(!safe(title+' '+clean(det.tags)))throw host.error('E_NOT_FOUND','该条目已被过滤');\n    if(!fullUrl(det))throw host.error('E_NOT_FOUND','该视频需登录/VIP，游客仅有预览');\n    const tags=(det.tag_list||[]).map(clean).filter(function(t){return t&&safe(t);}).slice(0,16);\n    const actors=clean(det.actors)?clean(det.actors).split(/[,，、\\/]/).map(clean).filter(Boolean).slice(0,8):[];\n    return{title:title.slice(0,200),cover:coverOf(det),actors:actors,tags:tags,lines:[{name:'默认',episodes:[{id:id,name:'正片',duration:Number(det.duration)||0}]}]};\n  },\n  async play(args){\n    const id=String((args&&(args.episodeId||args.id))||'').replace(/\\D/g,'');\n    if(!id)throw host.error('E_NOT_FOUND','视频编号无效');\n    const data=await api('/api/mv/getDetail',{id:Number(id)});\n    const det=data&&data.detail?data.detail:data;\n    const url=fullUrl(det);\n    if(!/^https:\\/\\/[^\\/@]+(?::443)?\\//i.test(url))throw host.error('E_NOT_FOUND','该视频需登录/VIP，游客仅有预览');\n    return{streams:[{name:'默认',url:url,format:'hls',headers:{Referer:REFERER,'User-Agent':UA}}]};\n  }\n};\n"
+  }
+}
