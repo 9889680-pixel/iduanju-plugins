@@ -1,0 +1,84 @@
+{
+  "manifest": {
+    "schema": 1,
+    "id": "com.idj.hawk.uuhuangzhan",
+    "name": "UU黄站",
+    "version": "1.0.0",
+    "author": {
+      "name": "大佬666"
+    },
+    "description": "",
+    "type": "video",
+    "adult": true,
+    "language": [
+      "zh"
+    ],
+    "minAppVersion": "1.5",
+    "entry": "main.js",
+    "permissions": {
+      "http": [
+        "*.uuhz7.fit",
+        "uuhz7.fit",
+        "*.uuhz4.best",
+        "uuhz4.best"
+      ],
+      "media": [
+        "*.uuhz7.fit",
+        "*.jkuntubrwjbe.com",
+        "155p261111.com",
+        "*.omutf.com",
+        "jpxjpg14.cyou",
+        "jp98jpg4.bar",
+        "*.lbp261111.top",
+        "*.lj261214.top",
+        "*.dadi260522.top",
+        "sbzytpimg12.com",
+        "*.fhp261111.top",
+        "jpxjpg13.cyou",
+        "*.xbp261111.top",
+        "guzwiayz.com",
+        "thjpg20.cyou",
+        "fqjpg12.top",
+        "*.xiangerwa.com",
+        "*.olshaonv.com",
+        "*.huangzhanefo.com",
+        "*.souavzyw.vip",
+        "thjpg23.cyou",
+        "ckzyjpg.vip",
+        "*.xbp261216.top",
+        "*.slp261028.top",
+        "*.cctv05.com",
+        "kumjnmajn.com",
+        "*.gumeixiao.com",
+        "thjpg19.cyou",
+        "jpxjpg12.cyou",
+        "uqetyzxa.com",
+        "sghiwygwns.com",
+        "*.piaozhanwam.com",
+        "*.ufshuiyin.com"
+      ],
+      "cloudflare": true,
+      "storage": false,
+      "login": false
+    },
+    "capabilities": [
+      "home",
+      "category",
+      "search",
+      "detail",
+      "play"
+    ],
+    "settings": [],
+    "integrity": {
+      "files": {
+        "main.js": "sha256-GxFlWqg8hDNwXLrRTlNMb2smHNto546jPHqsNpBdQ54="
+      }
+    },
+    "update": {
+      "url": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/uuhuangzhan.idjplugin"
+    }
+  },
+  "files": {
+    "main.js": "\nconst __cf_real_host__ = globalThis.host;\nconst __cf_strip_ua__ = false;\nconst __cf_state__ = { challenged: {}, failedUntil: {} };\nfunction __cf_is_browser_ua__(v) {\n  const s = String(v || '');\n  return /^Mozilla\\/5\\.0/.test(s) && s.indexOf('AppleWebKit') >= 0 && !/(NeteaseMusic|QQMusic|Kugou|Kuwo|MusicFree|okhttp|Dalvik)/i.test(s);\n}\nfunction __cf_clean_headers__(headers, strip) {\n  const out = {};\n  for (const k of Object.keys(headers || {})) {\n    if (strip && k.toLowerCase() === 'user-agent' && __cf_is_browser_ua__(headers[k])) continue;\n    out[k] = headers[k];\n  }\n  return out;\n}\nfunction __cf_is_true_challenge__(r) {\n  if (!r) return false;\n  const h = r.headers || {};\n  for (const k of Object.keys(h)) {\n    if (k.toLowerCase() === 'cf-mitigated' && String(h[k]).trim().toLowerCase() === 'challenge') return true;\n  }\n  if (typeof r.body !== 'string') {\n    // JSON mode: HTML interstitial fails JSON parsing and comes back null.\n    let ct = '';\n    for (const k of Object.keys(h)) if (k.toLowerCase() === 'content-type') ct = String(h[k]).toLowerCase();\n    return (r.body == null) && ct.indexOf('text/html') >= 0 && [403, 503, 429].indexOf(Number(r.status)) >= 0;\n  }\n  const head = r.body.slice(0, 8000).toLowerCase();\n  const m = head.match(/<title[^>]*>([^<]*)<\\/title>/);\n  const title = m ? m[1] : '';\n  if (/just a moment|请稍候|請稍候|attention required|please wait|un instant|einen moment|しばらくお待ちください|잠시만 기다리/.test(title)) return true;\n  return head.indexOf('window._cf_chl_opt') >= 0 || head.indexOf('id=\"challenge-form\"') >= 0 ||\n    head.indexOf(\"id='challenge-form'\") >= 0 || head.indexOf('cf-browser-verification') >= 0 ||\n    head.indexOf('id=\"challenge-stage\"') >= 0;\n}\nasync function __cf_request__(o) {\n  o = o || {};\n  const url = String(o.url || '');\n  const hm = url.match(/^https?:\\/\\/([^\\/:?#]+)/i);\n  const hostName = hm ? hm[1].toLowerCase() : '';\n  const strip = __cf_strip_ua__ || !!__cf_state__.challenged[hostName];\n  const req = Object.assign({}, o, { headers: __cf_clean_headers__(o.headers, strip) });\n  if (o.cloudflare === false || String(o.cloudflare || '').toLowerCase() === 'off') {\n    return __cf_real_host__.http.request(req);\n  }\n  // First pass never pops: host also treats plain 403/503 from a Cloudflare-fronted\n  // API (small JSON/text error) as a challenge, which made verification sheets\n  // appear again and again for errors verification cannot fix.\n  const first = await __cf_real_host__.http.request(Object.assign({}, req, { cloudflare: 'off' }));\n  if (!__cf_is_true_challenge__(first)) return first;\n  if (hostName) __cf_state__.challenged[hostName] = 1;\n  const now = Date.now();\n  if (hostName && __cf_state__.failedUntil[hostName] > now) return first;\n  try {\n    // Real interstitial: one verification attempt, with browser UA removed so the\n    // clearance cookie (bound to the verification WebView UA) stays valid afterwards.\n    const second = await __cf_real_host__.http.request(Object.assign({}, req, {\n      headers: __cf_clean_headers__(o.headers, true), cloudflare: 'auto'\n    }));\n    if (__cf_is_true_challenge__(second) && hostName) __cf_state__.failedUntil[hostName] = now + 600000;\n    return second;\n  } catch (e) {\n    if (e && e.code === 'E_CF_REQUIRED' && hostName) __cf_state__.failedUntil[hostName] = now + 600000;\n    throw e;\n  }\n}\nconst __cf_host__ = Object.assign({}, __cf_real_host__, {\n  http: Object.assign({}, __cf_real_host__.http, {\n    request: __cf_request__,\n    get: (url, o) => __cf_request__(Object.assign({}, o || {}, { url: String(url) })),\n    post: (url, body, o) => __cf_request__(Object.assign({}, o || {}, { url: String(url), method: 'POST', body: body }))\n  })\n});\nfunction __cf_wrap__(host) {\nconst BLOCKED = [\n  'underage','under age','minor ','minors','preteen','pre-teen','child','kid ','kids','loli','shota',\n  'schoolgirl','school girl','jailbait','rape','raped','forced','non-consensual','nonconsensual','non consent',\n  'drugged','unconscious','sleeping','passed out','hidden cam','hidden camera','spy cam','upskirt',\n  '未成年','幼女','萝莉','蘿莉','中学生','中學生','小学生','小學生','强奸','強姦','强暴','迷奸','迷姦','偷拍','下药','下藥'\n];\nfunction safeTitle(t) {\n  const s = ' ' + String(t || '').toLowerCase() + ' ';\n  for (let i = 0; i < BLOCKED.length; i++) if (s.indexOf(BLOCKED[i]) >= 0) return false;\n  return true;\n}\nfunction unescapeHtml(s) {\n  return String(s || '')\n    .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')\n    .replace(/&quot;/g, '\"').replace(/&#0?39;/g, \"'\").replace(/&#x27;/gi, \"'\")\n    .replace(/&nbsp;/g, ' ').replace(/\\\\\\//g, '/');\n}\nfunction cleanText(s) {\n  return unescapeHtml(String(s || '').replace(/<[^>]*>/g, ' ')).replace(/\\s+/g, ' ').trim();\n}\nfunction absUrl(base, u) {\n  u = unescapeHtml(u).trim();\n  if (!u || /^(?:data|javascript|about):/i.test(u)) return '';\n  if (u.startsWith('//')) return 'https:' + u;\n  if (/^http:\\/\\//i.test(u)) return 'https://' + u.slice(7);\n  if (/^https:\\/\\//i.test(u)) return u;\n  return host.url.resolve(base.endsWith('/') ? base : base + '/', u);\n}\nfunction pageNum(p) { const n = Number(p); return Number.isFinite(n) && n > 0 ? Math.floor(n) : 1; }\nfunction balancedArray(marker, h) {\n  const idx = h.indexOf(marker);\n  if (idx < 0) return null;\n  const open = h.indexOf('[', idx + marker.length);\n  if (open < 0) return null;\n  let depth = 0, inStr = false, esc = false;\n  for (let i = open; i < h.length; i++) {\n    const c = h[i];\n    if (inStr) {\n      if (esc) esc = false;\n      else if (c === '\\\\') esc = true;\n      else if (c === '\"') inStr = false;\n    } else if (c === '\"') inStr = true;\n    else if (c === '[') depth++;\n    else if (c === ']') { depth--; if (depth === 0) return h.slice(open, i + 1); }\n  }\n  return null;\n}\nfunction fmtPage(tpl, page) {\n  const parts = tpl.split('|');\n  const s = page <= 1 ? parts[0] : (parts.length > 1 ? parts[1] : parts[0]);\n  return s.replace(/\\{p0\\}/g, String(Math.max(0, page - 1))).replace(/\\{p\\}/g, String(Math.max(1, page)));\n}\nfunction lastMonth() {\n  const d = new Date();\n  d.setUTCMonth(d.getUTCMonth() - 1);\n  const m = String(d.getUTCMonth() + 1).padStart(2, '0');\n  return d.getUTCFullYear() + '-' + m;\n}\n\nconst UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Safari/605.1.15';\nfunction deadline(ms){ return Date.now()+ms; }\nfunction checkDeadline(dl){ if(Date.now()>dl) throw host.error('E_TIMEOUT','请求超时，请重试'); }\nasync function req(url, dl, extra){\n  checkDeadline(dl);\n  const left = Math.max(1000, Math.min(15000, dl-Date.now()));\n  let res;\n  try{ res = await host.http.request(Object.assign({url, headers:{'User-Agent':UA,'Referer':REFERER}, timeout:left}, extra||{})); }\n  catch(e){ throw host.error(Date.now()>=dl?'E_TIMEOUT':'E_NETWORK','站点请求失败，请重试'); }\n  if(!res || res.status<200 || res.status>=300) throw host.error('E_NETWORK','站点返回 HTTP '+((res&&res.status)||0));\n  return res;\n}\nfunction og(h, prop){\n  const m = h.match(new RegExp('property=\"og:'+prop+'\"[^>]*content=\"([^\"]+)\"','i')) || h.match(new RegExp('content=\"([^\"]+)\"[^>]*property=\"og:'+prop+'\"','i'));\n  return m ? unescapeHtml(m[1]) : '';\n}\nfunction pageTitle(h){ const m=h.match(/<title[^>]*>([^<]+)<\\/title>/i); return m?cleanText(m[1]):''; }\nfunction streamOk(u){ return /^https:\\/\\/[^\\/:?#@]+(\\/[^?#]*)?(\\?[^#]*)?$/.test(u||''); }\n\nconst BASES=['https://vcg.uuhz7.fit','https://eir.uuhz4.best'];\nconst REFERER=BASES[0]+'/cn/';\nconst CATS=[[22,'热门黑料'],[26,'亚洲无码'],[27,'日韩精品'],[21,'麻豆原创'],[37,'特色剧情'],[29,'邻家人妻'],[38,'成人AI短剧'],[25,'精选字幕'],[28,'角色扮演'],[24,'福利主播'],[20,'华语自拍'],[36,'伦理三级'],[32,'多人淫乱'],[34,'欧美无码'],[35,'二次元动漫'],[33,'捆绑调教'],[23,'寻花实录']];\nasync function getPath(path,dl){\n  let lastErr=null;\n  for(const base of BASES){\n    try{\n      const r=await req(base+path,dl,{headers:{'User-Agent':UA,'Referer':base+'/cn/'}});\n      return {body:String(r.body||''),base,url:r.url||(base+path)};\n    }catch(e){ lastErr=e; if(Date.now()>dl) break; }\n  }\n  throw lastErr||host.error('E_NETWORK','UU黄站无法访问');\n}\nfunction parseList(h){\n  const items=[],seen={};\n  const re=/href=\"[^\"]*\\/vod\\/play\\/id\\/(\\d+)\\/sid\\/(\\d+)\\/nid\\/(\\d+)\\.html\\s*\"[^>]*title=\"([^\"]+)\"/gi;\n  let m;\n  while((m=re.exec(h)) && items.length<120){\n    const vid=m[1]; if(seen[vid]) continue;\n    const title=cleanText(m[4]);\n    if(!title||!safeTitle(title)) continue;\n    const after=h.slice(m.index,m.index+900);\n    const cm=after.match(/(?:lay-src|data-original|src)=\"(https:\\/\\/[^\"]+\\.(?:jpg|png|webp)[^\"]*)\"/i);\n    seen[vid]=1;\n    items.push({id:vid,title,cover:cm?unescapeHtml(cm[1]):'',remarks:''});\n  }\n  return items;\n}\nfunction parsePlayer(h){\n  const m=String(h).match(/player_data\\s*=\\s*(\\{[\\s\\S]*?\\})\\s*<\\/script>/);\n  if(!m) return null;\n  try{ return JSON.parse(m[1]); }catch(e){ return null; }\n}\nfunction decodeUrl(pd){\n  if(!pd||!pd.url) return '';\n  let u=String(pd.url);\n  const enc=Number(pd.encrypt||0);\n  try{\n    if(enc===1) u=host.codec.base64Decode(u);\n    else if(enc===2) u=decodeURIComponent(host.codec.base64Decode(decodeURIComponent(u)));\n  }catch(e){}\n  return unescapeHtml(u);\n}\nasync function fetchPlay(vid,sid,nid,dl){\n  return getPath('/cn/home/web/index.php/vod/play/id/'+vid+'/sid/'+sid+'/nid/'+nid+'.html',dl);\n}\nreturn {\n  async home(){\n    const dl=deadline(12000);\n    const r=await getPath('/cn/',dl);\n    const items=parseList(r.body);\n    if(!items.length) throw host.error('E_PARSE','UU黄站首页列表为空');\n    return {categories:CATS.map(c=>({id:String(c[0]),name:c[1]})),items,hasMore:false};\n  },\n  async category({id,page}){\n    const p=pageNum(page);\n    const cat=CATS.find(c=>String(c[0])===String(id))||CATS[0];\n    const dl=deadline(12000);\n    const r=await getPath('/cn/home/web/index.php/vod/show/id/'+cat[0]+'/page/'+p+'.html',dl);\n    const items=parseList(r.body);\n    return {items,page:p,hasMore:items.length>=20};\n  },\n  async search({keyword,page}){\n    const p=pageNum(page);\n    const q=String(keyword||'').trim();\n    if(!q) return {items:[],page:p,hasMore:false};\n    const dl=deadline(12000);\n    const path=p<=1?('/cn/home/web/index.php/vod/search.html?wd='+encodeURIComponent(q))\n                    :('/cn/home/web/index.php/vod/search/page/'+p+'/wd/'+encodeURIComponent(q)+'.html');\n    const r=await getPath(path,dl);\n    const items=parseList(r.body);\n    return {items,page:p,hasMore:items.length>=20};\n  },\n  async detail({id}){\n    const vid=String(id||'').match(/\\d+/)[0];\n    const dl=deadline(12000);\n    const r=await fetchPlay(vid,1,1,dl);\n    const pd=parsePlayer(r.body);\n    const title=(pd&&pd.vod_name)?cleanText(pd.vod_name):pageTitle(r.body).replace(/^在线播放/,'').replace(/\\s*第\\d+集.*$/,'');\n    const cover=pd&&pd.pic?unescapeHtml(pd.pic):og(r.body,'image');\n    const epsMap={}; const linesMap={};\n    const re=/\\/vod\\/play\\/id\\/(\\d+)\\/sid\\/(\\d+)\\/nid\\/(\\d+)\\.html/g; let m;\n    while((m=re.exec(r.body))){\n      if(m[1]!==vid) continue;\n      const key=m[2]+'-'+m[3];\n      if(epsMap[key]) continue; epsMap[key]=1;\n      if(!linesMap[m[2]]) linesMap[m[2]]=[];\n      linesMap[m[2]].push({sid:Number(m[2]),nid:Number(m[3])});\n    }\n    let sids=Object.keys(linesMap).map(Number).sort((a,b)=>a-b);\n    if(!sids.length){ linesMap[1]=[{sid:1,nid:1}]; sids=[1]; }\n    const lines=sids.map(sid=>({\n      name:'线路 '+sid,\n      episodes:linesMap[sid].sort((a,b)=>a.nid-b.nid).map(e=>({id:vid+'-'+e.sid+'-'+e.nid,name:'第'+e.nid+'集'}))\n    }));\n    return {title:title||vid,cover,lines};\n  },\n  async play({episodeId,id}){\n    const parts=String(episodeId||'').split('-');\n    const vid=parts[0]||String(id||'').match(/\\d+/)[0];\n    const sid=parts[1]||'1', nid=parts[2]||'1';\n    const dl=deadline(18000);\n    const r=await fetchPlay(vid,sid,nid,dl);\n    const pd=parsePlayer(r.body);\n    const u=decodeUrl(pd);\n    if(!streamOk(u)) throw host.error('E_PARSE','UU黄站播放地址不可用');\n    return {streams:[{name:'UU黄站 · HLS',url:u,format:/\\.mp4(\\?|$)/i.test(u)?'mp4':'hls',headers:{'Referer':r.url,'User-Agent':UA}}]};\n  }\n};\n\n}\nexport default __cf_wrap__(__cf_host__);\n"
+  }
+}

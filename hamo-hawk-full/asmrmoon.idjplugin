@@ -1,0 +1,52 @@
+{
+ "manifest": {
+  "schema": 1,
+  "id": "com.idj.asmrmoon",
+  "name": "ASMR月亮",
+  "version": "1.0.0",
+  "author": {
+   "name": "大佬666"
+  },
+  "description": "",
+  "type": "music",
+  "adult": true,
+  "language": [
+   "zh"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "main.js",
+  "permissions": {
+   "http": [
+    "asmrmoon.com",
+    "*.asmrmoon.com"
+   ],
+   "media": [
+    "asmrmoon.com",
+    "*.asmrmoon.com"
+   ],
+   "cloudflare": false,
+   "storage": false,
+   "login": false
+  },
+  "capabilities": [
+   "charts",
+   "playlists",
+   "playlistDetail",
+   "search",
+   "daily",
+   "play"
+  ],
+  "settings": [],
+  "update": {
+   "url": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/asmrmoon.idjplugin"
+  },
+  "integrity": {
+   "files": {
+    "main.js": "sha256-it4/fPFnifGIyET2RnZcKE7iyW7bOPyvuTA3XI+GOvY="
+   }
+  }
+ },
+ "files": {
+  "main.js": "// ASMR月亮 (ASMR MOON, AList 音声库) - iDuanJu idj1 music plugin\nconst SITE = 'https://asmrmoon.com';\nconst UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36';\nconst FEEDS = [\n  { id: '/中文音声', name: '中文音声' },\n  { id: '/日韩音声', name: '日韩音声' },\n  { id: '/English', name: 'English' }\n];\nconst AUDIO_RE = /\\.(mp3|m4a|wav|flac|ogg|opus|aac)$/i;\nfunction clean(v) { return String(v == null ? '' : v).replace(/\\s+/g, ' ').trim(); }\nfunction pageNo(v) { const n = Number(v); return Number.isFinite(n) && n > 0 ? Math.floor(n) : 1; }\nasync function postJson(path, payload, deadline) {\n  if (Date.now() > deadline) throw host.error('E_TIMEOUT', '请求超时，请稍后重试');\n  let res;\n  try {\n    res = await host.http.request({\n      url: SITE + path, method: 'POST', timeout: 10000,\n      headers: { 'user-agent': UA, 'content-type': 'application/json', accept: 'application/json', referer: SITE + '/' },\n      body: JSON.stringify(payload)\n    });\n  } catch (e) {\n    if (e && e.code) throw e;\n    throw host.error('E_NETWORK', '网络请求失败：' + clean(e && e.message || e));\n  }\n  const status = res && res.status ? Number(res.status) : 200;\n  if (status >= 400) throw host.error('E_NETWORK', '接口返回 HTTP ' + status);\n  const body = res && (res.body != null ? res.body : (res.text != null ? res.text : res.data));\n  let data = body;\n  if (typeof body === 'string') {\n    try { data = JSON.parse(body); } catch (e) { throw host.error('E_PARSE', '接口返回不是 JSON'); }\n  }\n  if (!data || data.code !== 200) {\n    throw host.error('E_NETWORK', '接口错误：' + clean(data && data.message || '未知'));\n  }\n  return data.data || {};\n}\nasync function listDir(path, deadline) {\n  const data = await postJson('/api/fs/list', {\n    path: path, password: '', page: 1, per_page: 200, refresh: false\n  }, deadline);\n  return data.content || [];\n}\nfunction trackOf(path, name, thumb) {\n  const title = clean(name).replace(AUDIO_RE, '').slice(0, 200);\n  const parts = path.split('/').filter(Boolean);\n  return {\n    id: 'path:' + encodeURIComponent(path), title: title,\n    artist: parts.length > 2 ? parts[parts.length - 2] : 'ASMR月亮',\n    album: parts.length > 1 ? parts.slice(0, -1).join(' / ') : 'ASMR月亮',\n    cover: thumb && /^https:\\/\\//.test(thumb) ? thumb : '', duration: 0\n  };\n}\n// 限深限量收集音轨：最多访问 14 个目录、收集 80 首，保证单次调用预算\nasync function collect(root, deadline, maxTracks) {\n  const tracks = [];\n  const queue = [root];\n  let visited = 0;\n  while (queue.length && visited < 14 && tracks.length < maxTracks) {\n    if (Date.now() > deadline) break;\n    const dir = queue.shift();\n    visited++;\n    let entries;\n    try { entries = await listDir(dir, deadline); } catch (e) { if (!tracks.length && visited === 1) throw e; continue; }\n    for (const e of entries) {\n      if (!e || !e.name) continue;\n      const p = (dir === '/' ? '' : dir) + '/' + e.name;\n      if (e.is_dir) { if (queue.length < 40) queue.push(p); }\n      else if (AUDIO_RE.test(e.name)) {\n        tracks.push(trackOf(p, e.name, e.thumb));\n        if (tracks.length >= maxTracks) break;\n      }\n    }\n  }\n  return tracks;\n}\nexport default {\n  async charts() {\n    return { feeds: FEEDS.map(f => ({ id: f.id, name: f.name })) };\n  },\n  async playlists({ feedId, page }) {\n    const feed = FEEDS.some(f => f.id === feedId) ? feedId : FEEDS[0].id;\n    if (pageNo(page) > 1) return { items: [], hasMore: false };\n    const entries = await listDir(feed, Date.now() + 12000);\n    const items = entries.filter(e => e && e.is_dir).slice(0, 200).map(e => ({\n      id: feed + '/' + e.name, title: clean(e.name).slice(0, 200),\n      cover: e.thumb && /^https:\\/\\//.test(e.thumb) ? e.thumb : '',\n      artist: 'ASMR月亮', trackCount: 0\n    }));\n    if (!items.length) throw host.error('E_PARSE', '目录列表为空');\n    host.log('asmrmoon playlists ' + items.length + ' ' + feed);\n    return { items: items, hasMore: false };\n  },\n  async playlistDetail({ id }) {\n    const path = String(id || '');\n    if (!path || path[0] !== '/') throw host.error('E_NOT_FOUND', '目录路径无效');\n    const tracks = await collect(path, Date.now() + 12000, 200);\n    if (!tracks.length) throw host.error('E_NOT_FOUND', '该目录下没有可播放音轨');\n    host.log('asmrmoon tracks ' + tracks.length + ' ' + path);\n    return {\n      id: path, title: clean(path.split('/').filter(Boolean).pop() || 'ASMR月亮'),\n      cover: tracks[0].cover || '', artist: 'ASMR月亮', tracks: tracks.slice(0, 500)\n    };\n  },\n  async search({ keyword, page }) {\n    const kw = clean(keyword);\n    if (!kw) throw host.error('E_NOT_FOUND', '请输入搜索关键词');\n    const data = await postJson('/api/fs/search', {\n      parent: '/', keywords: kw, scope: 2, page: pageNo(page), per_page: 60\n    }, Date.now() + 12000);\n    const list = (data.content || []).filter(e => e && !e.is_dir && AUDIO_RE.test(e.name || ''));\n    if (!list.length) throw host.error('E_NOT_FOUND', '没有找到相关音轨');\n    host.log('asmrmoon search ' + list.length + ' ' + kw);\n    return {\n      items: list.slice(0, 200).map(e => trackOf(\n        (e.parent === '/' ? '' : String(e.parent || '')) + '/' + e.name, e.name, e.thumb)),\n      hasMore: list.length >= 60\n    };\n  },\n  async daily() {\n    const tracks = await collect(FEEDS[0].id, Date.now() + 12000, 30);\n    if (!tracks.length) throw host.error('E_PARSE', '音轨列表为空');\n    return { items: tracks };\n  },\n  async play({ id }) {\n    const raw = String(id || '');\n    if (raw.indexOf('path:') !== 0) throw host.error('E_NOT_FOUND', '音轨路径无效');\n    let path = '';\n    try { path = decodeURIComponent(raw.slice(5)); } catch (e) { path = raw.slice(5); }\n    const data = await postJson('/api/fs/get', { path: path, password: '' }, Date.now() + 18000);\n    const url = String(data.raw_url || '');\n    if (!/^https:\\/\\//.test(url)) throw host.error('E_PARSE', '未取得播放地址');\n    return { url: url, headers: { referer: SITE + '/', 'user-agent': UA } };\n  }\n};\n"
+ }
+}
