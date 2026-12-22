@@ -1,5 +1,5 @@
 {
-  "name": "蝴蝶影视 Hamo 全量 91",
+  "name": "蝴蝶影视 Hamo 全量 157",
   "plugins": [
     {
       "id": "com.idj.cg.chiguaquanjiatong",
@@ -815,6 +815,600 @@
       "id": "com.idj.hkdoll",
       "name": "玩偶姐姐",
       "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/hkdoll.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.ai2048duanju",
+      "name": "2048成人短剧",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/2048duanju.idjplugin?v=1.0.0",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.51anwang",
+      "name": "51暗网",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/51anwang.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.zaixian66",
+      "name": "66在线",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/66zaixian.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.91hub",
+      "name": "91Hub",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/91hub.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.rebao91",
+      "name": "91热爆",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/91rebao.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.yinghuadongman",
+      "name": "樱花动漫",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/91yhdm.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.9g8xx",
+      "name": "9G8XX",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/9g8xx.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.airav",
+      "name": "AirAV",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/airav.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.aniget",
+      "name": "觅番社动漫",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/aniget.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.anyemitao",
+      "name": "暗夜蜜桃",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/anyemitao.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.badnews",
+      "name": "BadNews",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/badnews.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.bainianzhibo",
+      "name": "百年直播",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/bainianzhibo.idjplugin?v=1.0.0",
+      "type": "live",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.bantangzhibo",
+      "name": "半糖直播",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/bantangzhibo.idjplugin?v=1.0.0",
+      "type": "live",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.bbysb",
+      "name": "BB影速播",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/bbysb.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.blibli",
+      "name": "B里B里",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/blibli.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.cartoonporn",
+      "name": "成人卡通",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/cartoonporn.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.chaturbate",
+      "name": "Chaturbate直播",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/chaturbate.idjplugin?v=1.0.0",
+      "type": "live",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.chaturbate2",
+      "name": "Chaturbate2直播",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/chaturbate2.idjplugin?v=1.0.0",
+      "type": "live",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.chx",
+      "name": "CHX站",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/chx.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.ddmf",
+      "name": "蛋蛋魔法影视",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/ddmf.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.fcjav",
+      "name": "FCJAV",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/fcjav.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.fengmaoav",
+      "name": "疯猫AV",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/fengmaoav.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.fi11",
+      "name": "Fi11",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/fi11.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.fikfap",
+      "name": "FikFap",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/fikfap.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.fushengyingyuan",
+      "name": "浮生影院",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/fushengyingyuan.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.gaokaomoni",
+      "name": "高考模拟",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/gaokaomoni.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.hanxiucuo",
+      "name": "含羞草新版",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/hanxiucuo.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.hjd2048",
+      "name": "2048核基地",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/hjd2048.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.hongdoucm",
+      "name": "红豆传媒",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/hongdoucm.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.hongguohuangju",
+      "name": "红果黄剧",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/hongguohuangju.idjplugin?v=1.0.0",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.huajieyingyuan",
+      "name": "花街影院",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/huajieyingyuan.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.huangguovideo",
+      "name": "黄果短剧场",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/huangguo-video.idjplugin?v=1.0.0",
+      "type": "shortdrama",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.hudieyingyuan",
+      "name": "蝴蝶影院",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/hudieyingyuan.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.ibbs",
+      "name": "情色小说论坛",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/ibbs.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.jingdianlaopian",
+      "name": "经典老片",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/jingdianlaopian.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.jiuheyi",
+      "name": "九合一",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/jiuheyi.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.jiujiuwang",
+      "name": "久久网",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/jiujiuwang.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.kuaimao",
+      "name": "快猫视频",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/kuaimao.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.lissavcn",
+      "name": "LissAV国产区",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/lissav-cn.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.lissavjp",
+      "name": "LissAV日产区",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/lissav-jp.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.luanlunyidianyuan",
+      "name": "乱伦伊甸园",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/luanlunyidianyuan.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.luolidao",
+      "name": "萝莉岛",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/luolidao.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.luolishe",
+      "name": "萝莉社",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/luolishe.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.missavcn",
+      "name": "MissAVCN",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/missavcn.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.myfreecams",
+      "name": "Myfreecams直播",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/myfreecams.idjplugin?v=1.0.0",
+      "type": "live",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.onejapanese",
+      "name": "OneJapanese",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/onejapanese.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.selifan",
+      "name": "涩里番",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/selifan.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.sezhibojuhe",
+      "name": "色直播聚合",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/sezhibojuhe.idjplugin?v=1.0.0",
+      "type": "live",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.shenmidianying",
+      "name": "神秘电影",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/shenmidianying.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.smsemanshipin",
+      "name": "SM涩漫视频",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/smsemanshipin.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.sweetporn",
+      "name": "SweetPorn",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/sweetporn.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.taoluyingshi",
+      "name": "套路影视",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/taoluyingshi.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.thisav",
+      "name": "ThisAV",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/thisav.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.twitterjingxuan",
+      "name": "Twitter精选",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/twitter-jingxuan.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.vfsijilaopian",
+      "name": "VF四级老片",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/vfsijilaopian.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.virtualtaboo",
+      "name": "VirtualTaboo",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/virtualtaboo.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.wuyeyingyuan",
+      "name": "午夜影院",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/wuyeyingyuan.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.xanimu",
+      "name": "Xanimu卡通",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/xanimu.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.xiaochunv",
+      "name": "小处女",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/xiaochunv.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.xifanacg",
+      "name": "稀饭动漫",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/xifanacg.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.youwubaike",
+      "name": "尤物百科",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/youwubaike.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.yuhuojuhe",
+      "name": "欲火聚合直播",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/yuhuojuhe.idjplugin?v=1.0.0",
+      "type": "live",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.zhiboluping",
+      "name": "直播录屏",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/zhiboluping.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.zhuboshipin",
+      "name": "主播视频",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/zhuboshipin.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.zukongshe",
+      "name": "足控社",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/zukongshe.idjplugin?v=1.0.0",
+      "type": "video",
+      "adult": true,
+      "version": "1.0.0",
+      "description": ""
+    },
+    {
+      "id": "com.idj.hawk.zxcys",
+      "name": "ZXC影视",
+      "manifest": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/zxcys.idjplugin?v=1.0.0",
       "type": "video",
       "adult": true,
       "version": "1.0.0",

@@ -1,0 +1,52 @@
+{
+ "manifest": {
+  "schema": 1,
+  "id": "com.idj.hawk.airav",
+  "name": "AirAV",
+  "version": "1.0.0",
+  "author": {
+   "name": "大佬666"
+  },
+  "description": "",
+  "type": "video",
+  "adult": true,
+  "language": [
+   "zh"
+  ],
+  "minAppVersion": "1.5",
+  "entry": "main.js",
+  "permissions": {
+   "http": [
+    "airav.io",
+    "*.airav.io",
+    "*.iiooxx.rocks"
+   ],
+   "media": [
+    "airav.io",
+    "*.airav.io"
+   ],
+   "cloudflare": true,
+   "storage": false,
+   "login": false
+  },
+  "capabilities": [
+   "home",
+   "category",
+   "search",
+   "detail",
+   "play"
+  ],
+  "settings": [],
+  "update": {
+   "url": "https://cdn.jsdelivr.net/gh/9889680-pixel/iduanju-plugins@main/hamo-hawk-full/airav.idjplugin"
+  },
+  "integrity": {
+   "files": {
+    "main.js": "sha256-2NZVtdUz0kmxeLa8BhpgaXoUXW2Mz7xsyIaXqr0lMpc="
+   }
+  }
+ },
+ "files": {
+  "main.js": "\nconst __cf_real_host__ = globalThis.host;\nconst __cf_strip_ua__ = false;\nconst __cf_state__ = { challenged: {}, failedUntil: {} };\nfunction __cf_is_browser_ua__(v) {\n  const s = String(v || '');\n  return /^Mozilla\\/5\\.0/.test(s) && s.indexOf('AppleWebKit') >= 0 && !/(NeteaseMusic|QQMusic|Kugou|Kuwo|MusicFree|okhttp|Dalvik)/i.test(s);\n}\nfunction __cf_clean_headers__(headers, strip) {\n  const out = {};\n  for (const k of Object.keys(headers || {})) {\n    if (strip && k.toLowerCase() === 'user-agent' && __cf_is_browser_ua__(headers[k])) continue;\n    out[k] = headers[k];\n  }\n  return out;\n}\nfunction __cf_is_true_challenge__(r) {\n  if (!r) return false;\n  const h = r.headers || {};\n  for (const k of Object.keys(h)) {\n    if (k.toLowerCase() === 'cf-mitigated' && String(h[k]).trim().toLowerCase() === 'challenge') return true;\n  }\n  if (typeof r.body !== 'string') {\n    // JSON mode: HTML interstitial fails JSON parsing and comes back null.\n    let ct = '';\n    for (const k of Object.keys(h)) if (k.toLowerCase() === 'content-type') ct = String(h[k]).toLowerCase();\n    return (r.body == null) && ct.indexOf('text/html') >= 0 && [403, 503, 429].indexOf(Number(r.status)) >= 0;\n  }\n  const head = r.body.slice(0, 8000).toLowerCase();\n  const m = head.match(/<title[^>]*>([^<]*)<\\/title>/);\n  const title = m ? m[1] : '';\n  if (/just a moment|请稍候|請稍候|attention required|please wait|un instant|einen moment|しばらくお待ちください|잠시만 기다리/.test(title)) return true;\n  return head.indexOf('window._cf_chl_opt') >= 0 || head.indexOf('id=\"challenge-form\"') >= 0 ||\n    head.indexOf(\"id='challenge-form'\") >= 0 || head.indexOf('cf-browser-verification') >= 0 ||\n    head.indexOf('id=\"challenge-stage\"') >= 0;\n}\nasync function __cf_request__(o) {\n  o = o || {};\n  const url = String(o.url || '');\n  const hm = url.match(/^https?:\\/\\/([^\\/:?#]+)/i);\n  const hostName = hm ? hm[1].toLowerCase() : '';\n  const strip = __cf_strip_ua__ || !!__cf_state__.challenged[hostName];\n  const req = Object.assign({}, o, { headers: __cf_clean_headers__(o.headers, strip) });\n  if (o.cloudflare === false || String(o.cloudflare || '').toLowerCase() === 'off') {\n    return __cf_real_host__.http.request(req);\n  }\n  // First pass never pops: host also treats plain 403/503 from a Cloudflare-fronted\n  // API (small JSON/text error) as a challenge, which made verification sheets\n  // appear again and again for errors verification cannot fix.\n  const first = await __cf_real_host__.http.request(Object.assign({}, req, { cloudflare: 'off' }));\n  if (!__cf_is_true_challenge__(first)) return first;\n  if (hostName) __cf_state__.challenged[hostName] = 1;\n  const now = Date.now();\n  if (hostName && __cf_state__.failedUntil[hostName] > now) return first;\n  try {\n    // Real interstitial: one verification attempt, with browser UA removed so the\n    // clearance cookie (bound to the verification WebView UA) stays valid afterwards.\n    const second = await __cf_real_host__.http.request(Object.assign({}, req, {\n      headers: __cf_clean_headers__(o.headers, true), cloudflare: 'auto'\n    }));\n    if (__cf_is_true_challenge__(second) && hostName) __cf_state__.failedUntil[hostName] = now + 600000;\n    return second;\n  } catch (e) {\n    if (e && e.code === 'E_CF_REQUIRED' && hostName) __cf_state__.failedUntil[hostName] = now + 600000;\n    throw e;\n  }\n}\nconst __cf_host__ = Object.assign({}, __cf_real_host__, {\n  http: Object.assign({}, __cf_real_host__.http, {\n    request: __cf_request__,\n    get: (url, o) => __cf_request__(Object.assign({}, o || {}, { url: String(url) })),\n    post: (url, body, o) => __cf_request__(Object.assign({}, o || {}, { url: String(url), method: 'POST', body: body }))\n  })\n});\nfunction __cf_wrap__(host){\nconst UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';\nconst BLOCKED=['未成年','幼女','幼童','萝莉','蘿莉','loli','强奸','強姦','强暴','迷奸','迷姦','偷拍','下药','下藥','中学生','中學生','小学生','小學生','学生妹','校服','underage','preteen','pre-teen','schoolgirl','school girl','jailbait','rape','raped','non-consensual','nonconsensual','drugged','hidden cam','upskirt','shota'];\nfunction safe(t){const s=String(t||'').toLowerCase();for(const b of BLOCKED)if(s.indexOf(b)>=0)return false;return true;}\nfunction clean(s){return String(s==null?'':s).replace(/<[^>]*>/g,' ').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'\"').replace(/&#0?39;/g,\"'\").replace(/&nbsp;/g,' ').replace(/&#(\\d+);/g,function(m,n){return String.fromCharCode(Number(n));}).replace(/&#x([0-9a-f]+);/gi,function(m,n){return String.fromCharCode(parseInt(n,16));}).replace(/\\s+/g,' ').trim();}\nfunction pageNum(p){const n=Number(p);return Number.isFinite(n)&&n>0?Math.floor(n):1;}\nfunction og(html,prop){let m=html.match(new RegExp('property=\"og:'+prop+'\"[^>]*content=\"([^\"]*)\"','i'))||html.match(new RegExp('content=\"([^\"]*)\"[^>]*property=\"og:'+prop+'\"','i'));return m?clean(m[1]):'';}\nasync function req(url,opts,budget){\n  const start=Date.now();const limit=budget||12000;const o=opts||{};\n  const mk=function(t){return {url:url,method:o.method||'GET',headers:Object.assign({'User-Agent':UA,'Referer':o.referer||SITE+'/','Accept-Language':'zh-CN,zh;q=0.9,en;q=0.7'},o.headers||{}),body:o.body,bodyType:o.bodyType,timeout:Math.max(3000,t)};};\n  let res;\n  try{res=await host.http.request(mk(limit-1000));}\n  catch(e){if(Date.now()-start>limit-4000)throw host.error('E_NETWORK','网络请求失败，请稍后重试');\n    res=await host.http.request(mk(limit-(Date.now()-start)-500));}\n  if(Date.now()-start>limit)throw host.error('E_TIMEOUT','站点响应太慢，请稍后重试');\n  if(res.status===404)throw host.error('E_NOT_FOUND','页面不存在');\n  if(res.status<200||res.status>=300)throw host.error('E_HTTP','HTTP '+res.status+'（站点可能拦截了当前网络）');\n  return res;\n}\nasync function getText(url,referer,budget){const r=await req(url,{referer:referer},budget||12000);const b=String(r.body==null?'':r.body);if(!b.trim())throw host.error('E_PARSE','页面正文为空');return b;}\nfunction streamOk(u){return /^https:\\/\\/[^\\s\\/@]+(?::443)?\\//i.test(u);}\nconst SITE='https://airav.io';\nfunction parseCards(html){\n  const items=[];const seen={};\n  const chunks=html.split('oneVideo');\n  for(const c of chunks){\n    const m=c.match(/\\/video\\?hid=([A-Za-z0-9-]+)/);if(!m||seen[m[1]])continue;\n    const img=c.match(/<img[^>]+src=\"([^\"]+)\"/);\n    const h5=c.match(/<h5>([\\s\\S]*?)<\\/h5>/);\n    const alt=c.match(/<img[^>]+alt=\"([^\"]*)\"/);\n    const title=clean(h5?h5[1]:(alt?alt[1]:''));\n    if(!title||!safe(title))continue;\n    seen[m[1]]=1;\n    items.push({id:m[1],title:title.slice(0,200),cover:img?clean(img[1]):('https://airav.io/storage/cover/big/'+m[1]+'.jpg')});\n  }\n  return items;\n}\nconst CATS=[{id:'list',name:'最新发行'},{id:'sort5',name:'大家都在看'},{id:'tid47',name:'个撮'},{id:'tid49',name:'兔女郎'}];\nfunction catUrl(id,page){\n  if(id==='sort5')return SITE+'/list?sort=5&page='+page;\n  if(id==='tid47')return SITE+'/tag?tid=47&page='+page;\n  if(id==='tid49')return SITE+'/tag?tid=49&page='+page;\n  return SITE+'/list?page='+page;\n}\nasync function listPage(url,page){\n  const html=await getText(url);\n  const items=parseCards(html);\n  if(!items.length&&page===1)throw host.error('E_PARSE','没有解析出条目');\n  return {items:items,page:page,hasMore:items.length>=12};\n}\nfunction detailUrl(id){return SITE+'/video?hid='+encodeURIComponent(id);}\nfunction extractStream(html){\n  let m=html.match(/\"contentUrl\"\\s*:\\s*\"([^\"]+\\.m3u8[^\"]*)\"/);\n  if(m)return clean(m[1]);\n  m=html.match(/https?:\\/\\/[^\\s\"'<>]+\\.m3u8[^\\s\"'<>]*/);\n  return m?clean(m[0]):'';\n}\nreturn {\n  async home(){const r=await listPage(catUrl('list',1),1);return {categories:CATS,items:r.items,hasMore:true};},\n  async category({id,page}){const p=pageNum(page);return listPage(catUrl(id,p),p);},\n  async search({keyword,page}){const p=pageNum(page);const kw=String(keyword||'').trim();if(!kw)throw host.error('E_PARSE','请输入关键词');\n    const r=await listPage(SITE+'/search_result?kw='+encodeURIComponent(kw)+'&page='+p,p);\n    if(!r.items.length&&p===1)throw host.error('E_NOT_FOUND','没有搜到相关视频');return r;},\n  async detail({id}){\n    const html=await getText(detailUrl(id));\n    const title=og(html,'title').replace(/\\s*-\\s*airav\\.io$/i,'')||String(id);\n    if(!safe(title))throw host.error('E_NOT_FOUND','该条目已被过滤');\n    const actors=[];const tags=[];\n    for(const m of html.matchAll(/href=\"\\/actor\\?id=\\d+\"[^>]*>([^<]{1,30})<\\/a>/g)){const n=clean(m[1]);if(n&&actors.indexOf(n)<0)actors.push(n);}\n    for(const m of html.matchAll(/href=\"\\/tag\\?tid=\\d+\"[^>]*>([^<]{1,30})<\\/a>/g)){const n=clean(m[1]);if(n&&safe(n)&&tags.indexOf(n)<0)tags.push(n);}\n    return {title:title,cover:og(html,'image')||('https://airav.io/storage/cover/big/'+id+'.jpg'),desc:og(html,'description').slice(0,2000),actors:actors.slice(0,8),tags:tags.slice(0,16),lines:[{name:'AirAV',episodes:[{id:String(id),name:'正片'}]}]};\n  },\n  async play({episodeId,id}){\n    const hid=String(episodeId||id||'');\n    const html=await getText(detailUrl(hid),SITE+'/',18000);\n    const u=extractStream(html);\n    if(!u||!streamOk(u))throw host.error('E_PARSE','播放地址不可用');\n    return {streams:[{name:'HLS',url:u,format:'hls',headers:{'Referer':detailUrl(hid),'User-Agent':UA}}]};\n  }\n};\n\n}\nexport default __cf_wrap__(__cf_host__);\n"
+ }
+}
