@@ -2,16 +2,16 @@
   "format": 1,
   "title": "ONE一个 扩展",
   "description": "ONE一个（游客免登录）：最新/热门/分区小组件（网格、横滑、轮播）、列表、搜索、详情与完整 MP4 多线路播放。",
-  "updated": "2026-12-30T00:55:00Z",
+  "updated": "2026-12-30T01:10:00Z",
   "packages": [
     {
       "id": "conflux.one",
       "title": "ONE一个",
       "description": "ONE一个（游客免登录）：最新/热门/分区、搜索、详情与多 CDN 线路播放",
       "author": "大佬666",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "engine": 1,
-      "changelog": "修复 Conflux ctx.http.post 兼容性：自动适配 2 参/3 参调用；失败时页面直接显示诊断信息，避免空白和 412 弹窗。",
+      "changelog": "封面改用缩略图代理（400px 宽，约 10–30KB），列表只下发 poster，详情使用 500/900px 两档，解决原图单张数 MB 导致封面加载慢。",
       "types": [
         "widget",
         "list",
@@ -19,7 +19,7 @@
         "detail",
         "playback"
       ],
-      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/conflux/one-1.0.2.js"
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/conflux/one-1.0.3.js"
     }
   ]
 }

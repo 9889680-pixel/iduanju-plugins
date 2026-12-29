@@ -6,7 +6,7 @@
  * 提供：最新/热门/分区小组件、全屏列表、搜索、详情与多 CDN 播放线路。
  */
 
-var VERSION = "1.0.2";
+var VERSION = "1.0.3";
 
 /* ---------- Conflux ctx -> ONE core host 适配层 ---------- */
 var __ctx = null;
@@ -2027,13 +2027,21 @@ var plugin = {
 
 
 /* ---------- 映射 ---------- */
+function cfCover(u, w) {
+  u = String(u || "").replace(/^http:\/\//i, "https://").trim();
+  if (!u) return "";
+  if (u.indexOf("wsrv.nl") >= 0 || u.indexOf("picsum.photos") >= 0) return u;
+  return "https://wsrv.nl/?url=" + encodeURIComponent(u) + "&output=jpg&w=" + (w || 360) + "&q=72";
+}
+
 function cfItem(it) {
   if (!it) return null;
   var id = String(it.id == null ? "" : it.id);
   var title = String(it.title == null ? "" : it.title).trim();
   if (!id || !title) return null;
   var tags = Array.isArray(it.tags) ? it.tags.filter(Boolean) : [];
-  var poster = String(it.coverUrl || it.posterUrl || it.cover || "").replace(/^http:\/\//i, "https://");
+  var rawCover = it.coverUrl || it.posterUrl || it.cover || "";
+  var poster = cfCover(rawCover, 360);
   var item = {
     ref: { source: "custom", id: id, mediaType: "movie" },
     title: title
@@ -2044,7 +2052,7 @@ function cfItem(it) {
   if (sub.length) item.subtitle = sub.join(" · ");
   if (it.desc) item.description = String(it.desc).slice(0, 300);
   if (tags.length) item.genre = tags.slice(0, 2).join(" / ");
-  if (poster) item.images = { poster: poster, cover: poster, backdrop: poster };
+  if (poster) item.images = { poster: poster };
   return item;
 }
 
@@ -2214,7 +2222,9 @@ async function detailLoad(ctx, input) {
       };
     }
     var tags = Array.isArray(d.tags) ? d.tags : [];
-    var poster = String(d.cover || "").replace(/^http:\/\//i, "https://");
+    var rawPoster = d.cover || "";
+    var poster = cfCover(rawPoster, 500);
+    var wide = cfCover(rawPoster, 900);
     var detail = {
       ref: { source: "custom", id: id, mediaType: "movie" },
       title: d.title || ("ONE #" + id),
@@ -2228,7 +2238,7 @@ async function detailLoad(ctx, input) {
         return { id: "one-tag-" + i, title: name };
       });
     }
-    if (poster) detail.images = { poster: poster, cover: poster, backdrop: poster, detailPoster: poster };
+    if (poster) detail.images = { poster: poster, cover: poster, backdrop: wide || poster, detailPoster: poster };
     return detail;
   });
 }
@@ -2293,7 +2303,8 @@ var NETWORK_ORIGINS = [
   "https://img807.hkq57tt.com",
   "https://imgsu807.hkq57tt.com",
   "https://46e9nz.mfpt8g.com",
-  "https://f86xxm.upmf83.com"
+  "https://f86xxm.upmf83.com",
+  "https://wsrv.nl"
 ];
 
 /* ---------- 扩展包 ---------- */
