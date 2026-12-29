@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "title": "ONE一个 扩展",
+  "description": "ONE一个（游客免登录）：最新/热门/分区小组件（网格、横滑、轮播）、列表、搜索、详情与完整 MP4 多线路播放。",
+  "updated": "2026-12-30T00:40:00Z",
+  "packages": [
+    {
+      "id": "conflux.one",
+      "title": "ONE一个",
+      "description": "ONE一个（游客免登录）：最新/热门/分区、搜索、详情与多 CDN 线路播放",
+      "author": "大佬666",
+      "version": "1.0.1",
+      "engine": 1,
+      "changelog": "修复新装环境首次 bootstrap 失败：优先直连当前可用 API 域名；加载失败时直接显示原因，不再只显示空白。",
+      "types": [
+        "widget",
+        "list",
+        "search",
+        "detail",
+        "playback"
+      ],
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/conflux/one.js"
+    }
+  ]
+}
