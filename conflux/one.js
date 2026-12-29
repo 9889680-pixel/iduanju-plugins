@@ -6,11 +6,19 @@
  * 提供：最新/热门/分区小组件、全屏列表、搜索、详情与多 CDN 播放线路。
  */
 
-var VERSION = "1.0.1";
+var VERSION = "1.0.2";
 
 /* ---------- Conflux ctx -> ONE core host 适配层 ---------- */
 var __ctx = null;
 var __lastHttpError = "";
+var __diag = [];
+function __note(msg) {
+  msg = String(msg == null ? "" : msg).replace(/\s+/g, " ").slice(0, 200);
+  if (!msg) return;
+  __diag.push(msg);
+  if (__diag.length > 6) __diag.shift();
+  try { console.error("[ONE] " + msg); } catch (e) {}
+}
 var __memStore = {};
 var __queue = Promise.resolve();
 
@@ -71,6 +79,28 @@ function __convError(code, message) {
   return err;
 }
 
+function __respText(res) {
+  var data = res ? (res.data !== undefined ? res.data : (res.body !== undefined ? res.body : res.text)) : "";
+  if (data === undefined || data === null) return "";
+  if (typeof data === "string") return data;
+  try { return JSON.stringify(data); } catch (e) { return String(data); }
+}
+function __respBad(res, text) {
+  if (!res) return true;
+  var st = (res && res.status) || 0;
+  if (st === 0 || st >= 400) return true;
+  var t = String(text || "").replace(/^\s+/, "");
+  if (!t) return true;
+  if (t.charAt(0) === "<") return true;
+  if (t.charAt(0) === "{") {
+    try {
+      var j = JSON.parse(t);
+      if (j && j.code !== undefined && j.code !== 200) return true;
+    } catch (e) {}
+  }
+  return false;
+}
+
 var host = {
   storage: {
     get: function (k) { return __storageGet(k); },
@@ -83,35 +113,54 @@ var host = {
       o = o || {};
       var method = String(o.method || "GET").toUpperCase();
       var timeoutMs = Math.min(Math.max(parseInt(o.timeout, 10) || 8000, 1000), 20000);
-      var res;
-      try {
-        if (method === "POST") {
-          res = await __ctx.http.post(o.url, {
-            headers: o.headers || {},
-            body: o.body === undefined || o.body === null ? "" : o.body,
-            timeoutMs: timeoutMs
-          });
-        } else {
-          res = await __ctx.http.get(o.url, {
-            headers: o.headers || {},
-            timeoutMs: timeoutMs
-          });
+      var hostName = String(o.url || "").replace(/^https?:\/\//, "").split("/")[0];
+      var res = null;
+      if (method === "POST") {
+        var body = o.body === undefined || o.body === null ? "" : o.body;
+        var headers = o.headers || {};
+        var err1 = null;
+        try {
+          res = await __ctx.http.post(o.url, { headers: headers, body: body, timeoutMs: timeoutMs });
+        } catch (e1) { err1 = e1; }
+        var text1 = __respText(res);
+        if (!res || err1 || __respBad(res, text1)) {
+          __note("POST 2参" + (err1 ? "异常" : "异常响应") + "，尝试3参重试");
+          try {
+            var res2 = await __ctx.http.post(o.url, body, { headers: headers, timeoutMs: timeoutMs });
+            var text2 = __respText(res2);
+            if (res2 && (!__respBad(res2, text2) || !res)) res = res2;
+          } catch (e2) {
+            if (!res) {
+              var em2 = e2 && e2.message ? e2.message : String(e2);
+              __lastHttpError = method + " " + hostName + " → " + em2;
+              __note("HTTP_ERR " + __lastHttpError);
+              throw __convError("E_NETWORK", em2 || "网络请求失败");
+            }
+          }
         }
-      } catch (e) {
-        var em = e && e.message ? e.message : String(e);
-        __lastHttpError = method + " " + String(o.url || "").replace(/^https?:\/\//, "").split("/")[0] + " → " + em;
-        console.error("[ONE] http error: " + __lastHttpError);
-        throw __convError("E_NETWORK", em || "网络请求失败");
+        if (!res) {
+          var em1 = err1 && err1.message ? err1.message : "网络请求失败";
+          __lastHttpError = method + " " + hostName + " → " + em1;
+          __note("HTTP_ERR " + __lastHttpError);
+          throw __convError("E_NETWORK", em1);
+        }
+      } else {
+        try {
+          res = await __ctx.http.get(o.url, { headers: o.headers || {}, timeoutMs: timeoutMs });
+        } catch (e) {
+          var em = e && e.message ? e.message : String(e);
+          __lastHttpError = method + " " + hostName + " → " + em;
+          __note("HTTP_ERR " + __lastHttpError);
+          throw __convError("E_NETWORK", em || "网络请求失败");
+        }
       }
-      var data = res ? (res.data !== undefined ? res.data : (res.body !== undefined ? res.body : res.text)) : "";
-      var text;
-      if (data === undefined || data === null) text = "";
-      else if (typeof data === "string") text = data;
-      else { try { text = JSON.stringify(data); } catch (e2) { text = String(data); } }
+      if (!res) __note(method + " 空响应");
+      else if (res.data === undefined && res.body === undefined && res.text === undefined) __note(method + " 响应字段=" + Object.keys(res).join(","));
+      var text = __respText(res);
       var st = (res && res.status) || 0;
       if (st >= 400) {
-        __lastHttpError = method + " " + String(o.url || "").replace(/^https?:\/\//, "").split("/")[0] + " → HTTP " + st;
-        console.error("[ONE] http status: " + __lastHttpError);
+        __lastHttpError = method + " " + hostName + " → HTTP " + st;
+        __note("HTTP_" + st + " " + hostName + " " + text.slice(0, 60));
       }
       return { status: st, body: text, text: text, data: text };
     }
@@ -682,7 +731,13 @@ async function postRaw(host, path, params, token) {
   var url = host + "/v2.5/" + path;
   var resp = await Widget.http.post(url, body, { headers: buildHeaders(token) });
   var text = resp && (resp.data !== undefined ? resp.data : resp);
-  return parsePayload(text);
+  var parsed = parsePayload(text);
+  if (!parsed) {
+    __note("解析失败 len=" + String(text == null ? "" : text).length + " head=" + String(text == null ? "" : text).slice(0, 40));
+  } else if (parsed.code !== 200) {
+    __note("接口 " + parsed.code + " " + String(parsed.message || "").slice(0, 60));
+  }
+  return parsed;
 }
 async function reqAny(hosts, path, params, token) {
   hosts = (hosts || []).slice(0, 6);
@@ -704,8 +759,10 @@ async function reqAny(hosts, path, params, token) {
       else if (r.json) lastErr = new Error("ONE " + r.json.code + " " + (r.json.message || ""));
     }
   }
-  if (saw401) throw new Error("401");
-  throw lastErr || new Error("ONE 请求失败");
+  if (saw401) { __note("需要重新获取游客 tk"); throw new Error("401"); }
+  var fe = lastErr || new Error("ONE 请求失败");
+  __note("请求失败 " + String(fe && fe.message || fe).slice(0, 80));
+  throw fe;
 }
 async function call(path, params, opts) {
   opts = opts || {};
@@ -2019,6 +2076,17 @@ function mapPage(result, page) {
   return out;
 }
 
+function diagCard() {
+  var why = __diag.slice(-3).join(" || ");
+  if (!why) why = __lastHttpError || "未知错误";
+  return {
+    ref: { source: "custom", id: "diag", mediaType: "movie" },
+    title: "ONE 加载失败：" + why.slice(0, 90),
+    subtitle: "点开查看诊断，截图发我",
+    description: why.slice(0, 300)
+  };
+}
+
 async function loadCat(ctx, catId, page) {
   return runWithCtx(ctx, async function () {
     try {
@@ -2030,28 +2098,14 @@ async function loadCat(ctx, catId, page) {
         if (item) items.push(item);
       }
       if (!items.length) {
-        var why = __lastHttpError ? __lastHttpError : "接口返回 0 条（可能游客 tk 失效或网络受限）";
-        console.error("[ONE] category " + catId + " returned 0 items: " + why);
-        return {
-          items: [{
-            ref: { source: "custom", id: "0", mediaType: "movie" },
-            title: "加载失败：" + why.slice(0, 110),
-            subtitle: "请截图反馈此提示"
-          }]
-        };
+        __note("分类 " + catId + " 返回 0 条");
+        return { items: [diagCard()] };
       }
       return { items: items };
     } catch (e) {
       var msg = (e && e.message) ? e.message : String(e);
-      if (__lastHttpError) msg = __lastHttpError + " | " + msg;
-      console.error("[ONE] category " + catId + " failed: " + msg);
-      return {
-        items: [{
-          ref: { source: "custom", id: "0", mediaType: "movie" },
-          title: "加载失败：" + msg.slice(0, 120),
-          subtitle: "请截图反馈此提示"
-        }]
-      };
+      __note("分类异常 " + msg.slice(0, 100));
+      return { items: [diagCard()] };
     }
   });
 }
@@ -2132,9 +2186,33 @@ async function searchHandler(ctx, input) {
 async function detailLoad(ctx, input) {
   var ref = (input && input.ref) || {};
   var id = String(ref.id || "").split(":")[0];
+  if (id === "diag") {
+    var dtxt = __diag.length ? __diag.join("\n") : (__lastHttpError || "暂无诊断信息");
+    return {
+      ref: { source: "custom", id: "diag", mediaType: "movie" },
+      title: "ONE 加载诊断",
+      overview: dtxt,
+      description: dtxt,
+      subtitle: "截图此页发我"
+    };
+  }
   if (!/^\d+$/.test(id)) throw __convError("E_PARSE", "无效的 ONE 条目 ID");
   return await runWithCtx(ctx, async function () {
-    var d = await plugin.detail({ id: id });
+    var d;
+    try {
+      d = await plugin.detail({ id: id });
+    } catch (e) {
+      var dm = (e && e.message) ? e.message : String(e);
+      __note("详情失败 id=" + id + " " + dm.slice(0, 90));
+      var dmsg = "ID: " + id + "\n" + __diag.join("\n");
+      return {
+        ref: { source: "custom", id: "diag", mediaType: "movie" },
+        title: "ONE 详情失败",
+        subtitle: dm,
+        overview: dmsg,
+        description: dmsg
+      };
+    }
     var tags = Array.isArray(d.tags) ? d.tags : [];
     var poster = String(d.cover || "").replace(/^http:\/\//i, "https://");
     var detail = {
