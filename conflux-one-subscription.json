@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "title": "ONE一个 扩展",
+  "description": "ONE一个（游客免登录）：最新/热门/分区小组件（网格、横滑、轮播）、列表、搜索、详情与完整 MP4 多线路播放。",
+  "updated": "2026-12-30T00:30:00Z",
+  "packages": [
+    {
+      "id": "conflux.one",
+      "title": "ONE一个",
+      "description": "ONE一个（游客免登录）：最新/热门/分区、搜索、详情与多 CDN 线路播放",
+      "author": "大佬666",
+      "version": "1.0.0",
+      "engine": 1,
+      "changelog": "首发：PORT ONE 一个 iDuanJu 1.0.59 数据层；游客 tk 自动获取、完整 MP4 直连、自动探测可达 CDN 线路；含最新/热门/分区/轮播小组件与全屏列表。",
+      "types": [
+        "widget",
+        "list",
+        "search",
+        "detail",
+        "playback"
+      ],
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/conflux-one.js"
+    }
+  ]
+}
