@@ -2,7 +2,7 @@
   "format": 1,
   "title": "糖心Vlog 三方站 扩展",
   "description": "糖心Vlog 三方站（免登录/免中转/免 TK）：1798 部作品索引、标签/博主频道、搜索、详情与完整 HLS 播放。",
-  "updated": "2026-12-30T13:05:00Z",
+  "updated": "2026-12-30T13:20:00Z",
   "packages": [
     {
       "id": "conflux.tangxinsite",
@@ -10,9 +10,9 @@
       "description": "糖心Vlog 三方站（免登录/免中转/免 TK）：1798 部作品索引、标签/博主频道、搜索、详情与完整 HLS 播放",
       "author": "Doubao",
       "icon": "https://aka.doubaocdn.com/s/VHv0QldtTW",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "engine": 1,
-      "changelog": "HLS 线路启用 nativeRemoteHLS（AVPlayer 直接拉远程 m3u8），让 Referer/UA 跟随密钥和分片请求，修复一直转圈；继续保留 requestRules 和跳过重定向探测。",
+      "changelog": "与 ONE 同因：手机对这些 CDN 的 443 拒绝连接，HLS 改为 80 端口 HTTP 直连（t.5gcdn.xyz），配 v3 IPA 明文放行；保留 Referer/UA 与 requestRules。",
       "types": [
         "widget",
         "list",
@@ -20,7 +20,7 @@
         "detail",
         "playback"
       ],
-      "url": "https://aka.doubaocdn.com/s/vfvZ8N4abU"
+      "url": "https://aka.doubaocdn.com/s/yp17M5LJUh"
     }
   ]
 }
