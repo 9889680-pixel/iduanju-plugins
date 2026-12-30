@@ -6,7 +6,7 @@
  * 提供：最新/热门/分区小组件、全屏列表、搜索、详情与多 CDN 播放线路。
  */
 
-var VERSION = "1.0.5";
+var VERSION = "1.0.6";
 
 /* ---------- Conflux ctx -> ONE core host 适配层 ---------- */
 var __ctx = null;
@@ -2129,7 +2129,7 @@ function cfItem(it) {
 }
 
 function pageNumber(value) {
-  if (value && value.type === "page" && typeof value.page === "number" && value.page >= 1) {
+  if (value && typeof value.page === "number" && value.page >= 1) {
     return Math.floor(value.page);
   }
   return 1;
@@ -2151,7 +2151,7 @@ function mapPage(result, page) {
   }
   var out = { items: items };
   if (result && result.hasMore && items.length > 0) {
-    out.next = { type: "page", page: page + 1 };
+    out.next = { page: page + 1 };
   }
   return out;
 }
@@ -2183,7 +2183,7 @@ async function loadCat(ctx, catId, page) {
         return { items: [diagCard()] };
       }
       var out = { items: items };
-      if (r && r.hasMore && items.length) out.next = { type: "page", page: page + 1 };
+      if (r && r.hasMore && items.length) out.next = { page: page + 1 };
       return out;
     } catch (e) {
       var msg = (e && e.message) ? e.message : String(e);

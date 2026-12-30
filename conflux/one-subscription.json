@@ -2,16 +2,16 @@
   "format": 1,
   "title": "ONE一个 扩展",
   "description": "ONE一个（游客免登录）：最新/热门/分区小组件（网格、横滑、轮播）、列表、搜索、详情与完整 MP4 多线路播放。",
-  "updated": "2026-12-30T02:05:00Z",
+  "updated": "2026-12-30T02:20:00Z",
   "packages": [
     {
       "id": "conflux.one",
       "title": "ONE一个",
       "description": "ONE一个（游客免登录）：最新/热门/分区、搜索、详情与多 CDN 线路播放",
       "author": "大佬666",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "engine": 1,
-      "changelog": "列表改为按月连续翻页：最新/热门/日本/国产/欧美都能持续下滑加载更多；修复列表只显示固定 20 条与分区只显示 1–17 条的问题；修复直播提示卡点击报错。",
+      "changelog": "修复翻页未生效：Conflux 传入的 page 是 {page:N}，上一版只认 {type:'page',page:N} 导致每次都返回第 1 页；next 也改成 Conflux 要求的 {page:N}，现在最新/热门/分区可正常下滑加载更多。",
       "types": [
         "widget",
         "list",
