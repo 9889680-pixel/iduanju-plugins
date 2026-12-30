@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "title": "糖心Vlog 三方站 扩展",
+  "description": "糖心Vlog 三方站（免登录/免中转/免 TK）：1798 部作品索引、标签/博主频道、搜索、详情与完整 HLS 播放。",
+  "updated": "2026-12-30T15:10:00Z",
+  "packages": [
+    {
+      "id": "conflux.tangxinsite",
+      "title": "糖心Vlog 三方站",
+      "description": "糖心Vlog 三方站（免登录/免中转/免 TK）：1798 部作品索引、标签/博主频道、搜索、详情与完整 HLS 播放",
+      "author": "Doubao",
+      "icon": "https://aka.doubaocdn.com/s/VHv0QldtTW",
+      "version": "1.5.0",
+      "engine": 1,
+      "changelog": "配合 v4 IPA：本机 127.0.0.1:39999 代理补齐 Referer/Origin/UA 并改写 m3u8 密钥与分片地址，完全不走云端。",
+      "types": [
+        "widget",
+        "list",
+        "search",
+        "detail",
+        "playback"
+      ],
+      "url": "https://aka.doubaocdn.com/s/g6a8xtfdIe"
+    }
+  ]
+}
