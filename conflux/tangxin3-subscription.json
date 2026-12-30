@@ -2,7 +2,7 @@
   "format": 1,
   "title": "糖心Vlog 三方站 扩展",
   "description": "糖心Vlog 三方站（免登录/免中转/免 TK）：1798 部作品索引、标签/博主频道、搜索、详情与完整 HLS 播放。",
-  "updated": "2026-12-30T13:55:00Z",
+  "updated": "2026-12-30T14:45:00Z",
   "packages": [
     {
       "id": "conflux.tangxinsite",
@@ -10,9 +10,9 @@
       "description": "糖心Vlog 三方站（免登录/免中转/免 TK）：1798 部作品索引、标签/博主频道、搜索、详情与完整 HLS 播放",
       "author": "Doubao",
       "icon": "https://aka.doubaocdn.com/s/VHv0QldtTW",
-      "version": "1.4.2",
+      "version": "1.4.3",
       "engine": 1,
-      "changelog": "走 AetherEngine 的 live-ingest HLS 路径（options.isLive=true），引擎日志明确该路径每次取 m3u8/enc.key/ts 都带请求头；保留云端备用线路。",
+      "changelog": "实测 CDN 认 Origin: http://tangxinvlog.pro（200 对 m3u8/enc.key/seg0.ts）；补 Origin 请求头并走 AVPlayer 远端 HLS，避开 AVFoundation 丢弃 Referer 的问题。",
       "types": [
         "widget",
         "list",
@@ -20,7 +20,7 @@
         "detail",
         "playback"
       ],
-      "url": "https://aka.doubaocdn.com/s/6LUve7qDV9"
+      "url": "https://aka.doubaocdn.com/s/zxkTKRGsye"
     }
   ]
 }
