@@ -6,7 +6,7 @@
  * 提供：最新/热门/分区小组件、全屏列表、搜索、详情与多 CDN 播放线路。
  */
 
-var VERSION = "1.0.9";
+var VERSION = "1.1.0";
 
 /* ---------- Conflux ctx -> ONE core host 适配层 ---------- */
 var __ctx = null;
@@ -1937,16 +1937,16 @@ async function idjListPage(catId, page) {
 }
 
 var PROBE_CACHE = {};
-async function idjProbeStream(url, headers) {
+async function idjProbeStream(url, headers, timeoutMs) {
   var now = Date.now();
   var c = PROBE_CACHE[url];
-  if (c && now - c.ts < 60000) return c.ok;
+  if (c && now - c.ts < 15000) return c.ok;
   var ok = false;
   try {
     var h = {};
     for (var k in headers) h[k] = headers[k];
     h["Range"] = "bytes=0-1023";
-    var r = await host.http.request({ url: url, method: "GET", headers: h, timeout: 2200 });
+    var r = await host.http.request({ url: url, method: "GET", headers: h, timeout: timeoutMs || 2200 });
     var st = r && r.status;
     ok = st === 200 || st === 206;
   } catch (e) { ok = false; }
@@ -2078,12 +2078,23 @@ var plugin = {
       });
     }
     if (!cands.length) throw host.error("E_NOT_FOUND", "未解析到可用播放地址");
-    // 不再用 2.2 秒的扩展探活过滤 MP4：手机上 CDN 握手慢/探活超时会误杀全部 MP4 线路，
-    // 只剩无法解密的 HLS。直接全部交给宿主播放器按线路尝试。
-    var use = cands;
+    // 预先探活（HTTP 线路，最长 4.5 秒），把能 200/206 响应的线路排到最前面，
+    // 默认线路就是检测通过的；如果全部探活失败，仍把所有线路交给播放器手选。
+    var flags = [];
+    try {
+      flags = await Promise.all(cands.map(function (st) {
+        return idjProbeStream(st.url, st.headers, 4500).catch(function () { return false; });
+      }));
+    } catch (pe) { flags = []; }
+    var good = [], bad = [];
+    for (var pi = 0; pi < cands.length; pi++) {
+      if (flags[pi]) good.push(cands[pi]); else bad.push(cands[pi]);
+    }
+    var use = good.length ? good.concat(bad) : cands;
     var streams = use.map(function (st, idx) {
+      var tested = flags.length ? (idx < good.length) : false;
       return {
-        name: idx === 0 ? "默认线路" : ("备用线路 " + (idx + 1)),
+        name: idx === 0 ? (tested ? "默认线路（已检测可用）" : "默认线路") : ("备用线路 " + (idx + 1) + (tested ? "（已检测可用）" : "")),
         url: st.url,
         format: st.format,
         headers: st.headers
@@ -2388,6 +2399,13 @@ var NETWORK_ORIGINS = [
   "https://ftdlmk.t556wzr.com",
   "https://vd.qmq85ps.com",
   "https://vd.47d1fc4.com",
+  "http://j22d4b11v16d.wa3aejz5.com",
+  "http://ppzq9d11v16d.jkn6tnhm.com",
+  "http://rzu2de11v16d.bh85uc6e.com",
+  "http://h6kt4u11v16d.jkn6tnhm.com",
+  "http://ftdlmk.t556wzr.com",
+  "http://vd.qmq85ps.com",
+  "http://vd.47d1fc4.com",
   "https://ydp25q92808jv.gdliren123.com",
   "https://8bgg5z92803jp.gdliren123.com",
   "https://9gveb3ty1130jp.kzjyh.com",
