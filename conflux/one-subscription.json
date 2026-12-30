@@ -2,16 +2,16 @@
   "format": 1,
   "title": "ONE一个 扩展",
   "description": "ONE一个（游客免登录）：最新/热门/分区小组件（网格、横滑、轮播）、列表、搜索、详情与完整 MP4 多线路播放。",
-  "updated": "2026-12-30T02:55:00Z",
+  "updated": "2026-12-30T02:35:00Z",
   "packages": [
     {
       "id": "conflux.one",
       "title": "ONE一个",
       "description": "ONE一个（游客免登录）：最新/热门/分区、搜索、详情与多 CDN 线路播放",
       "author": "大佬666",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "engine": 1,
-      "changelog": "修复播放失败：不再用 2.2 秒探活误杀 MP4 线路（手机上会被全部过滤只剩无法解密的 HLS）；恢复 jkn6tnhm 线路并优先尝试，全部 7 条 MP4 直连线路交给播放器，有 MP4 时不再塞加密 HLS 列表。",
+      "changelog": "修复 MP4 CDN 在部分地区 443 被拒导致全部线路不能播：MP4 播放地址改用 HTTP（80 端口）直连；宿主已允许任意 HTTP 加载。",
       "types": [
         "widget",
         "list",

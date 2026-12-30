@@ -6,7 +6,7 @@
  * 提供：最新/热门/分区小组件、全屏列表、搜索、详情与多 CDN 播放线路。
  */
 
-var VERSION = "1.0.8";
+var VERSION = "1.0.9";
 
 /* ---------- Conflux ctx -> ONE core host 适配层 ---------- */
 var __ctx = null;
@@ -1505,10 +1505,13 @@ function videoLines(a) {
     if (!path) return;
     var p = String(path);
     for (var i = 0; i < hosts.length && i < 8; i++) {
-      var url = /^https?:\/\//.test(p) ? p : hosts[i] + (p.charAt(0) === "/" ? "" : "/") + p;
+      // 这些 MP4 CDN 的 443 在部分地区会直接 refused，80 端口可正常 206；
+      // 宿主已开启 NSAllowsArbitraryLoads，改用 HTTP 直连避开 TLS/443 拦截。
+      var base = String(hosts[i]).replace(/^https:\/\//i, "http://");
+      var url = /^https?:\/\//.test(p) ? p.replace(/^https:\/\//i, "http://") : base + (p.charAt(0) === "/" ? "" : "/") + p;
       lines.push({
         name: label + " · 线路 " + (i + 1) + (/h265/i.test(p) ? "（H.265）" : ""),
-        description: desc,
+        description: desc + " · HTTP 直连",
         url: url
       });
     }
