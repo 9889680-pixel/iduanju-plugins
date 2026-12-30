@@ -6,7 +6,7 @@
  * 提供：最新/热门/分区小组件、全屏列表、搜索、详情与多 CDN 播放线路。
  */
 
-var VERSION = "1.0.3";
+var VERSION = "1.0.4";
 
 /* ---------- Conflux ctx -> ONE core host 适配层 ---------- */
 var __ctx = null;
@@ -724,44 +724,29 @@ function parsePayload(text) {
   if (!plain) return null;
   try { return JSON.parse(plain); } catch (e) { return null; }
 }
-async function postRaw(host, path, params, token) {
-  var body = "";
-  var qs = encQuery(params);
-  if (qs) body = aesEncryptCbcBase64(APP_KEY, APP_IV, qs);
-  var url = host + "/v2.5/" + path;
-  var resp = await Widget.http.post(url, body, { headers: buildHeaders(token) });
-  var text = resp && (resp.data !== undefined ? resp.data : resp);
+// Conflux 10.0.0 的 ctx.http.post 无法发送原始 base64 字符串 body（会被丢弃成空 body，
+// 服务端返回 412 缺少参数 published_at）。改由 Netlify 中转完成加密 POST，扩展只发 GET。
+var RELAY_BASE = "https://willowy-flan-5b45e1.netlify.app/one";
+async function relayPost(path, params) {
+  var url = RELAY_BASE + "?path=" + encodeURIComponent(path) + "&data=" + encodeURIComponent(JSON.stringify(params || {}));
+  var resp = await host.http.request({ url: url, method: "GET", headers: {}, timeout: 12000 });
+  var text = __respText(resp);
   var parsed = parsePayload(text);
   if (!parsed) {
-    __note("解析失败 len=" + String(text == null ? "" : text).length + " head=" + String(text == null ? "" : text).slice(0, 40));
-  } else if (parsed.code !== 200) {
+    __note("中转解析失败 len=" + String(text == null ? "" : text).length + " head=" + String(text == null ? "" : text).slice(0, 40));
+    throw new Error("中转返回异常");
+  }
+  if (parsed.code !== 200) {
     __note("接口 " + parsed.code + " " + String(parsed.message || "").slice(0, 60));
   }
   return parsed;
 }
 async function reqAny(hosts, path, params, token) {
-  hosts = (hosts || []).slice(0, 6);
-  var saw401 = false, lastErr = null;
-  for (var start = 0; start < hosts.length; start += 3) {
-    var batch = hosts.slice(start, start + 3);
-    var rs = await Promise.all(batch.map(function (h) {
-      return postRaw(h, path, params, token).then(function (json) {
-        return { host: h, json: json };
-      }).catch(function (e) {
-        return { host: h, err: e };
-      });
-    }));
-    for (var i = 0; i < rs.length; i++) {
-      var r = rs[i];
-      if (r.json && r.json.code === 200) return { host: r.host, json: r.json };
-      if (r.json && r.json.code === 401) saw401 = true;
-      else if (r.err) lastErr = r.err;
-      else if (r.json) lastErr = new Error("ONE " + r.json.code + " " + (r.json.message || ""));
-    }
-  }
-  if (saw401) { __note("需要重新获取游客 tk"); throw new Error("401"); }
-  var fe = lastErr || new Error("ONE 请求失败");
-  __note("请求失败 " + String(fe && fe.message || fe).slice(0, 80));
+  var parsed = await relayPost(path, params);
+  if (parsed && parsed.code === 200) return { host: "relay", json: parsed };
+  if (parsed && parsed.code === 401) { __note("需要重新获取游客 tk"); throw new Error("401"); }
+  var fe = new Error("ONE " + (parsed && parsed.code) + " " + ((parsed && parsed.message) || "请求失败"));
+  __note("请求失败 " + String(fe.message || fe).slice(0, 80));
   throw fe;
 }
 async function call(path, params, opts) {
@@ -2304,7 +2289,8 @@ var NETWORK_ORIGINS = [
   "https://imgsu807.hkq57tt.com",
   "https://46e9nz.mfpt8g.com",
   "https://f86xxm.upmf83.com",
-  "https://wsrv.nl"
+  "https://wsrv.nl",
+  "https://willowy-flan-5b45e1.netlify.app"
 ];
 
 /* ---------- 扩展包 ---------- */

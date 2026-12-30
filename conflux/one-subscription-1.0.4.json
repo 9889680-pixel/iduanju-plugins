@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "title": "ONE一个 扩展",
+  "description": "ONE一个（游客免登录）：最新/热门/分区小组件（网格、横滑、轮播）、列表、搜索、详情与完整 MP4 多线路播放。",
+  "updated": "2026-12-30T01:25:00Z",
+  "packages": [
+    {
+      "id": "conflux.one",
+      "title": "ONE一个",
+      "description": "ONE一个（游客免登录）：最新/热门/分区、搜索、详情与多 CDN 线路播放",
+      "author": "大佬666",
+      "version": "1.0.4",
+      "engine": 1,
+      "changelog": "修复列表/首页加载失败：Conflux 10.0.0 的 POST 发送原始字符串 body 会被丢弃，改走 Netlify 中转完成加密请求（需先更新中转站）。",
+      "types": [
+        "widget",
+        "list",
+        "search",
+        "detail",
+        "playback"
+      ],
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/conflux/one-1.0.4.js"
+    }
+  ]
+}
