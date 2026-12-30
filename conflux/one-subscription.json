@@ -2,16 +2,16 @@
   "format": 1,
   "title": "ONE一个 扩展",
   "description": "ONE一个（游客免登录）：最新/热门/分区小组件（网格、横滑、轮播）、列表、搜索、详情与完整 MP4 多线路播放。",
-  "updated": "2026-12-30T02:35:00Z",
+  "updated": "2026-12-30T02:55:00Z",
   "packages": [
     {
       "id": "conflux.one",
       "title": "ONE一个",
       "description": "ONE一个（游客免登录）：最新/热门/分区、搜索、详情与多 CDN 线路播放",
       "author": "大佬666",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "engine": 1,
-      "changelog": "修复搜索无结果与首页小组件解码失败：Conflux 的搜索/小组件返回类型是 WidgetContent，next 必须是 PageToken（{type:'page',page:N}），小组件直接去掉 next；列表仍用 {page:N}。",
+      "changelog": "修复播放失败：不再用 2.2 秒探活误杀 MP4 线路（手机上会被全部过滤只剩无法解密的 HLS）；恢复 jkn6tnhm 线路并优先尝试，全部 7 条 MP4 直连线路交给播放器，有 MP4 时不再塞加密 HLS 列表。",
       "types": [
         "widget",
         "list",

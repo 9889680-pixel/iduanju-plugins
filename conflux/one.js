@@ -6,7 +6,7 @@
  * 提供：最新/热门/分区小组件、全屏列表、搜索、详情与多 CDN 播放线路。
  */
 
-var VERSION = "1.0.7";
+var VERSION = "1.0.8";
 
 /* ---------- Conflux ctx -> ONE core host 适配层 ---------- */
 var __ctx = null;
@@ -1468,8 +1468,8 @@ function isPreviewOnly(a) {
 // 播放线路的 CDN 域名池：按官方 MediaResolver 的 filePlay 顺序
 // （flutter_video_play → flutter_video_download → audio_download → audio），再并上 video 老键。
 // 同一路径在这几个域名上都能取（实测 vd.qmq85ps.com 与 46e9nz.mfpt8g.com 同片同大小）。
-var VIDEO_BAD = ["jkn6tnhm.com"];
-var VIDEO_PREFER = ["wa3aejz5.com", "bh85uc6e.com", "gdliren123.com", "kzjyh.com", "t556wzr.com", "qmq85ps.com", "47d1fc4.com"];
+var VIDEO_BAD = [];
+var VIDEO_PREFER = ["jkn6tnhm.com", "wa3aejz5.com", "bh85uc6e.com", "gdliren123.com", "kzjyh.com", "t556wzr.com", "qmq85ps.com", "47d1fc4.com"];
 function hostIsBad(h) {
   h = String(h || "");
   for (var i = 0; i < BAD_HOSTS.length; i++) if (h.indexOf(BAD_HOSTS[i]) >= 0) return true;
@@ -1504,7 +1504,7 @@ function videoLines(a) {
   function pushMp4(path, label, desc) {
     if (!path) return;
     var p = String(path);
-    for (var i = 0; i < hosts.length && i < 5; i++) {
+    for (var i = 0; i < hosts.length && i < 8; i++) {
       var url = /^https?:\/\//.test(p) ? p : hosts[i] + (p.charAt(0) === "/" ? "" : "/") + p;
       lines.push({
         name: label + " · 线路 " + (i + 1) + (/h265/i.test(p) ? "（H.265）" : ""),
@@ -1521,8 +1521,9 @@ function videoLines(a) {
   } else if (previewOnly) {
     pushMp4(a.video_file, "预告 MP4", "ONE 直连 · 预告片（非完整版）");
   }
-  // HLS 清单是 /encry/ 加密 m3u8（二进制密文，端上解密），公开可播性差，只在没有 MP4 时兜底
-  if (!lines.length || previewOnly) {
+  // HLS 清单是 /encry/ 加密 m3u8（二进制密文，只有 ONE 官方 App 能解密），
+  // 原生播放器拿到会报 Invalid data；所以有 MP4 时不再塞 HLS 线路。
+  if (!lines.length) {
     if (a.video_hls) {
       lines.push({ name: "HLS 备用", description: "ONE HLS · 加密清单，可能无法直接播放", url: absVideo(a.video_hls, "hls") });
     }
@@ -2074,15 +2075,9 @@ var plugin = {
       });
     }
     if (!cands.length) throw host.error("E_NOT_FOUND", "未解析到可用播放地址");
-    var okFlags = [];
-    try {
-      okFlags = await Promise.all(cands.map(function (st) {
-        return idjProbeStream(st.url, st.headers);
-      }));
-    } catch (pe) { okFlags = []; }
-    var good = [];
-    for (var gi = 0; gi < cands.length; gi++) if (okFlags[gi]) good.push(cands[gi]);
-    var use = good.length ? good : cands;
+    // 不再用 2.2 秒的扩展探活过滤 MP4：手机上 CDN 握手慢/探活超时会误杀全部 MP4 线路，
+    // 只剩无法解密的 HLS。直接全部交给宿主播放器按线路尝试。
+    var use = cands;
     var streams = use.map(function (st, idx) {
       return {
         name: idx === 0 ? "默认线路" : ("备用线路 " + (idx + 1)),
