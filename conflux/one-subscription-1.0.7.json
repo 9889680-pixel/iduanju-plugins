@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "title": "ONE一个 扩展",
+  "description": "ONE一个（游客免登录）：最新/热门/分区小组件（网格、横滑、轮播）、列表、搜索、详情与完整 MP4 多线路播放。",
+  "updated": "2026-12-30T02:35:00Z",
+  "packages": [
+    {
+      "id": "conflux.one",
+      "title": "ONE一个",
+      "description": "ONE一个（游客免登录）：最新/热门/分区、搜索、详情与多 CDN 线路播放",
+      "author": "大佬666",
+      "version": "1.0.7",
+      "engine": 1,
+      "changelog": "修复搜索无结果与首页小组件解码失败：Conflux 的搜索/小组件返回类型是 WidgetContent，next 必须是 PageToken（{type:'page',page:N}），小组件直接去掉 next；列表仍用 {page:N}。",
+      "types": [
+        "widget",
+        "list",
+        "search",
+        "detail",
+        "playback"
+      ],
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/conflux/one-1.0.7.js"
+    }
+  ]
+}

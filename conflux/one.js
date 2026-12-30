@@ -6,7 +6,7 @@
  * 提供：最新/热门/分区小组件、全屏列表、搜索、详情与多 CDN 播放线路。
  */
 
-var VERSION = "1.0.6";
+var VERSION = "1.0.7";
 
 /* ---------- Conflux ctx -> ONE core host 适配层 ---------- */
 var __ctx = null;
@@ -2222,15 +2222,21 @@ function sampleItems(prefix) {
 }
 
 /* ---------- 列表 / 搜索 / 详情 / 播放 ---------- */
+// 小组件返回 WidgetContent（next 是 PageToken 枚举，带 type/page 字段）；
+// 小组件本身不翻页，直接去掉 next，避免宿主解码失败。
+async function loadWidgetCat(ctx, catId, page) {
+  var r = await loadCat(ctx, catId, page);
+  return { items: (r && r.items) || [] };
+}
 async function loadHomeWidget(ctx, input) {
-  return await loadCat(ctx, "newest", inputPage(input));
+  return await loadWidgetCat(ctx, "newest", inputPage(input));
 }
 async function loadHotWidget(ctx, input) {
-  return await loadCat(ctx, "hot", inputPage(input));
+  return await loadWidgetCat(ctx, "hot", inputPage(input));
 }
 async function loadChannelWidget(ctx, input) {
   var params = (input && input.params) || {};
-  return await loadCat(ctx, String(params.category || "jp"), inputPage(input));
+  return await loadWidgetCat(ctx, String(params.category || "jp"), inputPage(input));
 }
 
 function browseTabs(ctx, input) {
@@ -2262,7 +2268,12 @@ async function searchHandler(ctx, input) {
   if (!q) return { items: [] };
   return await runWithCtx(ctx, async function () {
     var r = await plugin.search({ keyword: q, page: page });
-    return mapPage(r, page);
+    var out = mapPage(r, page);
+    // 搜索返回 WidgetContent，next 必须是 PageToken（{"type":"page","page":N}）
+    if (out.next && typeof out.next.page === "number") {
+      out.next = { type: "page", page: out.next.page };
+    }
+    return out;
   });
 }
 
