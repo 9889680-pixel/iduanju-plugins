@@ -6,7 +6,7 @@
  * 提供：最新/热门/分区小组件、全屏列表、搜索、详情与多 CDN 播放线路。
  */
 
-var VERSION = "1.0.4";
+var VERSION = "1.0.5";
 
 /* ---------- Conflux ctx -> ONE core host 适配层 ---------- */
 var __ctx = null;
@@ -809,7 +809,8 @@ function tagLink(id, title) { return "one://t/" + id + "/" + encodeURIComponent(
 // 所以分区不再靠 tag 过滤，改为「按月扫描 model 6 长视频 + model 3 视频的完整视频流 + 本地地区分类」，
 // 这样能一直往下刷到站点最早的内容。
 // model 6 = 长视频库/直播合集（旧协议下 video_download 是完整片），model 3 = 视频库
-var VIDEO_MODELS = [6, 3];
+// model 6 在当前 2.6.4 协议下只发 4 分钟预告（video_file == preview_video），只扫 model 3 正片库
+var VIDEO_MODELS = [3];
 var TILE_TAGS = [1, 2, 3];
 var PARTITIONS = [
   { id: "jp", tag: 2, title: "日本" },
@@ -1030,33 +1031,57 @@ async function regionItems(part, page, size, startOff) {
   var st = PALL[part.id];
   if (!st) {
     st = { items: [], seen: {}, off: 0, emptyRun: 0, done: false, cover: "" };
+    var cachedP = listCacheGet(part.id);
+    if (cachedP) {
+      st.items = cachedP.items || [];
+      st.seen = listCacheSeen(st.items);
+      st.off = cachedP.off || 0;
+      st.done = !!cachedP.done;
+      st.emptyRun = cachedP.emptyRun || 0;
+      st.cover = cachedP.cover || "";
+    }
     PALL[part.id] = st;
   }
   var start = parseInt(startOff, 10) || 0;
   if (start > 0 && !st.items.length) st.off = start;
   if (!st.cover) {
-    try { st.cover = await partitionCover(part); } catch (e) { st.cover = ""; }
+    // 封面只从当月取；不要为封面串行扫十几月
+    try {
+      var covArr = await partitionFeed(part, 0);
+      for (var ci = 0; ci < covArr.length; ci++) {
+        var cu = bestImage(covArr[ci]);
+        if (cu) { st.cover = cu; break; }
+      }
+    } catch (e) { st.cover = ""; }
   }
   while (st.items.length < need && !st.done && st.off < 400) {
-    var arr = await partitionFeed(part, st.off);
-    if (!arr.length) {
-      st.emptyRun++;
-      st.off++;
-      if (st.emptyRun >= 8) st.done = true;
-      continue;
+    // 一次并行取 4 个月，避免日本等稀疏分区逐月串行等十几秒
+    var batch = [];
+    for (var k = 0; k < 6 && st.off + k < 400; k++) batch.push(st.off + k);
+    var arrs = await Promise.all(batch.map(function (off) {
+      return partitionFeed(part, off).catch(function () { return []; });
+    }));
+    for (var bi = 0; bi < batch.length; bi++) {
+      var arr = arrs[bi] || [];
+      if (!arr.length) {
+        st.emptyRun++;
+        if (st.emptyRun >= 8) st.done = true;
+        continue;
+      }
+      st.emptyRun = 0;
+      var label = monthLabel(batch[bi]);
+      for (var i = 0; i < arr.length; i++) {
+        var key = String(arr[i].id);
+        if (st.seen[key]) continue;
+        st.seen[key] = 1;
+        var it = articleItem(arr[i], st.cover);
+        it.description = label + " · " + it.description;
+        st.items.push(it);
+      }
     }
-    st.emptyRun = 0;
-    var label = monthLabel(st.off);
-    for (var i = 0; i < arr.length; i++) {
-      var key = String(arr[i].id);
-      if (st.seen[key]) continue;
-      st.seen[key] = 1;
-      var it = articleItem(arr[i], st.cover);
-      it.description = label + " · " + it.description;
-      st.items.push(it);
-    }
-    st.off++;
+    st.off = batch[batch.length - 1] + 1;
   }
+  listCacheSet(part.id, st);
   var from = (page - 1) * size;
   return st.items.slice(from, from + size);
 }
@@ -1068,10 +1093,58 @@ async function partitionItems(part, page, size, startOff) {
   return await regionItems(part, page, size, startOff);
 }
 
+// 列表状态缓存：Conflux 每次回调都会重新进入 JS 上下文，靠 ctx.storage 保存已扫过的月份，
+// 否则日本等稀疏分区第 2 页会把前面的月份全部重扫一遍。
+var LIST_CACHE_TTL = 15 * 60 * 1000;
+function listCacheGet(key) {
+  try {
+    var raw = __storageGet("one:list:v105:" + key);
+    if (!raw) return null;
+    var o = typeof raw === "string" ? JSON.parse(raw) : raw;
+    if (!o || !o.items || !o.items.length) return null;
+    if (Date.now() - (o.ts || 0) > LIST_CACHE_TTL) return null;
+    return o;
+  } catch (e) { return null; }
+}
+function listCacheSet(key, st) {
+  try {
+    var items = (st.items || []).slice(-120);
+    var off = st.off;
+    if ((st.items || []).length > items.length) {
+      // 缓存只保留尾部 120 条时，页码基准会变，直接不写，避免错页
+      return;
+    }
+    __storageSet("one:list:v105:" + key, JSON.stringify({
+      ts: Date.now(),
+      items: items,
+      off: off,
+      done: !!st.done,
+      emptyRun: st.emptyRun || 0,
+      cover: st.cover || ""
+    }));
+  } catch (e) {}
+}
+function listCacheSeen(items) {
+  var seen = {};
+  for (var i = 0; i < (items || []).length; i++) seen[String(items[i].id)] = 1;
+  return seen;
+}
+
 // 最新视频：全库按月倒序（model 6 长视频 + model 3 视频），一直能往前翻
-var NEWEST = { items: [], seen: {}, off: 0, emptyRun: 0, done: false };
+var NEWEST = { items: [], seen: {}, off: 0, emptyRun: 0, done: false, loaded: false };
 async function newestItems(page, size) {
   var need = page * size;
+  if (!NEWEST.loaded) {
+    NEWEST.loaded = true;
+    var cached = listCacheGet("newest");
+    if (cached) {
+      NEWEST.items = cached.items || [];
+      NEWEST.seen = listCacheSeen(NEWEST.items);
+      NEWEST.off = cached.off || 0;
+      NEWEST.done = !!cached.done;
+      NEWEST.emptyRun = cached.emptyRun || 0;
+    }
+  }
   while (NEWEST.items.length < need && !NEWEST.done && NEWEST.off < 400) {
     var arr = await monthFeed(NEWEST.off);
     if (!arr.length) {
@@ -1092,6 +1165,7 @@ async function newestItems(page, size) {
     }
     NEWEST.off++;
   }
+  listCacheSet("newest", NEWEST);
   var start = (page - 1) * size;
   return fillCovers(NEWEST.items.slice(start, start + size));
 }
@@ -1127,9 +1201,20 @@ async function hotMonth(offset) {
   HOTMONTH[key] = { ts: Date.now(), arr: arr };
   return arr;
 }
-var HOT = { items: [], seen: {}, off: 0, emptyRun: 0, done: false };
+var HOT = { items: [], seen: {}, off: 0, emptyRun: 0, done: false, loaded: false };
 async function hotItems(page, size) {
   var need = page * size;
+  if (!HOT.loaded) {
+    HOT.loaded = true;
+    var cachedH = listCacheGet("hot");
+    if (cachedH) {
+      HOT.items = cachedH.items || [];
+      HOT.seen = listCacheSeen(HOT.items);
+      HOT.off = cachedH.off || 0;
+      HOT.done = !!cachedH.done;
+      HOT.emptyRun = cachedH.emptyRun || 0;
+    }
+  }
   while (HOT.items.length < need && !HOT.done && HOT.off < 400) {
     var arr = await hotMonth(HOT.off);
     if (!arr.length) {
@@ -1150,6 +1235,7 @@ async function hotItems(page, size) {
     }
     HOT.off++;
   }
+  listCacheSet("hot", HOT);
   var start = (page - 1) * size;
   return fillCovers(HOT.items.slice(start, start + size));
 }
@@ -1834,15 +1920,16 @@ async function idjListPage(catId, page) {
   var cnt = String(catId || "newest");
   var arr = [];
   if (cnt === "hot") {
-    arr = await fastHot(p, size);
+    arr = await hotItems(p, size);
   } else if (cnt === "jp" || cnt === "cn" || cnt === "us" || cnt === "live") {
     var part = partitionById(cnt);
     if (!part) part = { id: "jp", tag: 2, title: "日本" };
-    arr = await fastPartition(part, p, size);
+    arr = await partitionItems(part, p, size);
   } else {
-    arr = await fastLatest(p, size);
+    arr = await newestItems(p, size);
   }
-  return { items: idjItems(arr), page: p, hasMore: arr.length >= 10, nextOffset: p + 1 };
+  var items = idjItems(arr);
+  return { items: items, page: p, hasMore: items.length >= size, nextOffset: p + 1 };
 }
 
 var PROBE_CACHE = {};
@@ -2091,10 +2178,13 @@ async function loadCat(ctx, catId, page) {
         if (item) items.push(item);
       }
       if (!items.length) {
+        if (page > 1) return { items: [] };
         __note("分类 " + catId + " 返回 0 条");
         return { items: [diagCard()] };
       }
-      return { items: items };
+      var out = { items: items };
+      if (r && r.hasMore && items.length) out.next = { type: "page", page: page + 1 };
+      return out;
     } catch (e) {
       var msg = (e && e.message) ? e.message : String(e);
       __note("分类异常 " + msg.slice(0, 100));
@@ -2178,7 +2268,17 @@ async function searchHandler(ctx, input) {
 
 async function detailLoad(ctx, input) {
   var ref = (input && input.ref) || {};
-  var id = String(ref.id || "").split(":")[0];
+  var refId = String(ref.id || "");
+  if (refId === "one://notice") {
+    return {
+      ref: { source: "custom", id: "one://notice", mediaType: "movie" },
+      title: "ONE 直播回放需要登录账号",
+      subtitle: "游客仅能获取直播预告",
+      overview: "ONE 直播回放为长视频合集，接口对未登录用户只下发 4 分钟预告，完整回放需登录 ONE 账号。",
+      description: "ONE 直播回放为长视频合集，接口对未登录用户只下发 4 分钟预告，完整回放需登录 ONE 账号。"
+    };
+  }
+  var id = refId.split(":")[0];
   if (id === "diag") {
     var dtxt = __diag.length ? __diag.join("\n") : (__lastHttpError || "暂无诊断信息");
     return {
@@ -2230,7 +2330,9 @@ async function detailLoad(ctx, input) {
 
 async function playbackSources(ctx, input) {
   var ref = (input && input.ref) || {};
-  var id = String(ref.id || "").split(":")[0];
+  var refId = String(ref.id || "");
+  if (refId === "one://notice") return [];
+  var id = refId.split(":")[0];
   if (!/^\d+$/.test(id)) throw __convError("E_PARSE", "无效的 ONE 条目 ID");
   return await runWithCtx(ctx, async function () {
     var r = await plugin.play({ episodeId: id, id: id });

@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "title": "ONE一个 扩展",
+  "description": "ONE一个（游客免登录）：最新/热门/分区小组件（网格、横滑、轮播）、列表、搜索、详情与完整 MP4 多线路播放。",
+  "updated": "2026-12-30T02:05:00Z",
+  "packages": [
+    {
+      "id": "conflux.one",
+      "title": "ONE一个",
+      "description": "ONE一个（游客免登录）：最新/热门/分区、搜索、详情与多 CDN 线路播放",
+      "author": "大佬666",
+      "version": "1.0.5",
+      "engine": 1,
+      "changelog": "列表改为按月连续翻页：最新/热门/日本/国产/欧美都能持续下滑加载更多；修复列表只显示固定 20 条与分区只显示 1–17 条的问题；修复直播提示卡点击报错。",
+      "types": [
+        "widget",
+        "list",
+        "search",
+        "detail",
+        "playback"
+      ],
+      "url": "https://raw.githubusercontent.com/9889680-pixel/iduanju-plugins/main/conflux/one-1.0.5.js"
+    }
+  ]
+}
