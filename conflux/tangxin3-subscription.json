@@ -2,7 +2,7 @@
   "format": 1,
   "title": "糖心Vlog 三方站 扩展",
   "description": "糖心Vlog 三方站（免登录/免中转/免 TK）：1798 部作品索引、标签/博主频道、搜索、详情与完整 HLS 播放。",
-  "updated": "2026-12-30T07:50:00Z",
+  "updated": "2026-12-30T12:50:00Z",
   "packages": [
     {
       "id": "conflux.tangxinsite",
@@ -10,9 +10,9 @@
       "description": "糖心Vlog 三方站（免登录/免中转/免 TK）：1798 部作品索引、标签/博主频道、搜索、详情与完整 HLS 播放",
       "author": "Doubao",
       "icon": "https://aka.doubaocdn.com/s/VHv0QldtTW",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "engine": 1,
-      "changelog": "播放改为优先走 Netlify 同源 HLS 中转（云端线路），由云端补 Referer/浏览器 UA 并改写 m3u8 分片与密钥；另保留直连线路备用。",
+      "changelog": "改为直连优先且不再走云端：播放源直接返回 t.5gcdn.xyz HLS，带 Referer/浏览器 UA 并跳过重定向探测；包级 requestRules 给 5gcdn 与 tangxinvlog 的所有请求补同一套请求头。",
       "types": [
         "widget",
         "list",
@@ -20,7 +20,7 @@
         "detail",
         "playback"
       ],
-      "url": "https://aka.doubaocdn.com/s/490Gj5pHk7"
+      "url": "https://aka.doubaocdn.com/s/iPXakZ5LOY"
     }
   ]
 }
