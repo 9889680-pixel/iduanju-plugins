@@ -2,16 +2,16 @@
   "format": 1,
   "title": "ONE一个 扩展",
   "description": "ONE一个（游客免登录）：最新/热门/分区小组件（网格、横滑、轮播）、列表、搜索、详情与完整 MP4 多线路播放。",
-  "updated": "2026-12-30T12:50:00Z",
+  "updated": "2026-12-30T13:05:00Z",
   "packages": [
     {
       "id": "conflux.one",
       "title": "ONE一个",
       "description": "ONE一个（游客免登录）：最新/热门/分区、搜索、详情与多 CDN 线路播放",
       "author": "大佬666",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "engine": 1,
-      "changelog": "播放线路统一改为 HTTPS 直连（CDN 证书今天已生效），去掉 HTTP 明文并被播放器拒绝的问题；源线路加 skipRedirectProbe，绕过探测直接起播；仍保持 7 条 CDN 自动探活排序。",
+      "changelog": "手机网络 443 会拒连这些 CDN，恢复 HTTP 直连并继续用自动探活筛出可连线路；配合 v3 IPA 的媒体明文放行，默认线路可直接打开。",
       "types": [
         "widget",
         "list",
@@ -19,7 +19,7 @@
         "detail",
         "playback"
       ],
-      "url": "https://aka.doubaocdn.com/s/8ZfAi240eX"
+      "url": "https://aka.doubaocdn.com/s/qHOeeNt1NE"
     }
   ]
 }
